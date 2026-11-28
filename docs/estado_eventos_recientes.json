@@ -110317,7 +110317,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-837",
     "fecha_primera_recepcion": "2026-11-28T13:31:04.405458+00:00",
-    "fecha_ultima_observacion": "2026-11-28T19:41:19.307863+00:00"
+    "fecha_ultima_observacion": "2026-11-28T19:46:32.245731+00:00"
   },
   "EMSC:20261128_0000187": {
     "id": "20261128_0000187",
@@ -110864,5 +110864,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261128_0000304",
     "fecha_primera_recepcion": "2026-11-28T19:36:11.352431+00:00",
     "fecha_ultima_observacion": "2026-11-28T19:41:19.307863+00:00"
+  },
+  "EMSC:20261128_0000307": {
+    "id": "20261128_0000307",
+    "fecha_hora_utc": "2026-11-28T19:43:04.750000+00:00",
+    "magnitud": 3.4,
+    "profundidad_km": 11.7,
+    "latitud": 33.8468,
+    "longitud": -118.4895,
+    "pais": "",
+    "ciudad_referencia": "SANTA MONICA BAY, CALIFORNIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261128_0000307",
+    "fecha_primera_recepcion": "2026-11-28T19:46:32.245731+00:00",
+    "fecha_ultima_observacion": "2026-11-28T19:46:32.245731+00:00"
+  },
+  "USGS:ci41581520": {
+    "id": "ci41581520",
+    "fecha_hora_utc": "2026-11-28T19:43:04.750000+00:00",
+    "magnitud": 3.42,
+    "profundidad_km": 11.68,
+    "latitud": 33.84683,
+    "longitud": -118.4895,
+    "pais": "",
+    "ciudad_referencia": "8 km WSW of Manhattan Beach, CA",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581520",
+    "fecha_primera_recepcion": "2026-11-28T19:46:32.245731+00:00",
+    "fecha_ultima_observacion": "2026-11-28T19:46:32.245731+00:00"
   }
 }
