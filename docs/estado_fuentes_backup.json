@@ -1,56 +1,56 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-11-29T02:06:13.965194+00:00",
+  "actualizado_utc": "2026-11-29T02:11:30.882119+00:00",
   "periodo_mundial_dias": 10,
-  "igp_historico": 148,
+  "igp_historico": 149,
   "actualizacion_minutos": 5,
-  "igp": 148,
-  "emsc": 2253,
-  "usgs": 512,
+  "igp": 149,
+  "emsc": 2251,
+  "usgs": 511,
   "duplicados_eliminados": 454,
-  "eventos_publicados": 2459,
+  "eventos_publicados": 2457,
   "evento_mas_reciente_utc": "2026-11-29T02:01:19.580000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 148,
-      "eventos_recibidos": 30,
+      "eventos_validos": 149,
+      "eventos_recibidos": 31,
       "invalidos_rechazados": 0,
-      "evento_mas_reciente_utc": "2026-11-28T17:45:44+00:00",
-      "antiguedad_evento_mas_reciente_min": 500.5
+      "evento_mas_reciente_utc": "2026-11-28T23:28:50+00:00",
+      "antiguedad_evento_mas_reciente_min": 162.7
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2253,
-      "eventos_recibidos": 2254,
+      "eventos_validos": 2251,
+      "eventos_recibidos": 2252,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-11-29T02:01:19.580000+00:00",
-      "antiguedad_evento_mas_reciente_min": 4.9
+      "antiguedad_evento_mas_reciente_min": 10.2
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 512,
-      "eventos_recibidos": 514,
+      "eventos_validos": 511,
+      "eventos_recibidos": 513,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-11-29T02:01:19.580000+00:00",
-      "antiguedad_evento_mas_reciente_min": 4.9
+      "antiguedad_evento_mas_reciente_min": 10.2
     }
   },
   "ultimo_evento": {
     "igp": {
-      "id": "2026-838",
-      "fecha_hora_utc": "2026-11-28T17:45:44+00:00",
-      "magnitud": 4.5,
-      "profundidad_km": 24.0,
-      "latitud": -7.28,
-      "longitud": -81.01,
+      "id": "2026-839",
+      "fecha_hora_utc": "2026-11-28T23:28:50+00:00",
+      "magnitud": 3.6,
+      "profundidad_km": 39.0,
+      "latitud": -14.92,
+      "longitud": -75.17,
       "pais": "Perú",
-      "ciudad_referencia": "128 km al O de Pimentel, Chiclayo - Lambayeque",
+      "ciudad_referencia": "27 km al O de Nasca, Nasca - Ica",
       "fuente": "IGP",
-      "url": "https://ultimosismo.igp.gob.pe/evento/2026-838"
+      "url": "https://ultimosismo.igp.gob.pe/evento/2026-839"
     },
     "emsc": {
       "id": "20261129_0000024",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-11-29T02:06:13.965194+00:00"
+    "hora_consulta_utc": "2026-11-29T02:11:30.882119+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-11-29T02:06:13.965194+00:00",
-  "combined_after_dedup": 2459
+  "updated_utc": "2026-11-29T02:11:30.882119+00:00",
+  "combined_after_dedup": 2457
 }
