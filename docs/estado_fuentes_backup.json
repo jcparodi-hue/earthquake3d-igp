@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-11-29T13:26:15.808063+00:00",
+  "actualizado_utc": "2026-11-29T13:31:37.810989+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 151,
   "actualizacion_minutos": 5,
   "igp": 151,
-  "emsc": 2203,
+  "emsc": 2204,
   "usgs": 512,
   "duplicados_eliminados": 457,
-  "eventos_publicados": 2409,
-  "evento_mas_reciente_utc": "2026-11-29T13:08:18+00:00",
+  "eventos_publicados": 2410,
+  "evento_mas_reciente_utc": "2026-11-29T13:25:31+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 29,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-11-29T05:02:07+00:00",
-      "antiguedad_evento_mas_reciente_min": 504.1
+      "antiguedad_evento_mas_reciente_min": 509.5
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2203,
-      "eventos_recibidos": 2204,
+      "eventos_validos": 2204,
+      "eventos_recibidos": 2205,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-11-29T13:08:18+00:00",
-      "antiguedad_evento_mas_reciente_min": 18.0
+      "evento_mas_reciente_utc": "2026-11-29T13:25:31+00:00",
+      "antiguedad_evento_mas_reciente_min": 6.1
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 514,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-11-29T12:37:26.820000+00:00",
-      "antiguedad_evento_mas_reciente_min": 48.8
+      "antiguedad_evento_mas_reciente_min": 54.2
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-841"
     },
     "emsc": {
-      "id": "20261129_0000168",
-      "fecha_hora_utc": "2026-11-29T13:08:18+00:00",
-      "magnitud": 2.7,
-      "profundidad_km": 81.5,
-      "latitud": -37.7,
-      "longitud": -72.0,
+      "id": "20261129_0000170",
+      "fecha_hora_utc": "2026-11-29T13:25:31+00:00",
+      "magnitud": 3.9,
+      "profundidad_km": 53.1,
+      "latitud": -30.9,
+      "longitud": -71.32,
       "pais": "",
-      "ciudad_referencia": "BIO-BIO, CHILE",
+      "ciudad_referencia": "COQUIMBO, CHILE",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261129_0000168"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261129_0000170"
     },
     "usgs": {
       "id": "pr71540348",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-11-29T13:26:15.808063+00:00"
+    "hora_consulta_utc": "2026-11-29T13:31:37.810989+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-11-29T13:26:15.808063+00:00",
-  "combined_after_dedup": 2409
+  "updated_utc": "2026-11-29T13:31:37.810989+00:00",
+  "combined_after_dedup": 2410
 }
