@@ -111507,7 +111507,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-839",
     "fecha_primera_recepcion": "2026-11-29T02:11:30.882119+00:00",
-    "fecha_ultima_observacion": "2026-11-29T07:51:00.251271+00:00"
+    "fecha_ultima_observacion": "2026-11-29T07:56:12.854232+00:00"
   },
   "USGS:aka2026xpjtiq": {
     "id": "aka2026xpjtiq",
@@ -112001,16 +112001,30 @@
   },
   "EMSC:20261129_0000104": {
     "id": "20261129_0000104",
-    "fecha_hora_utc": "2026-11-29T07:35:01.240000+00:00",
-    "magnitud": 5.2,
-    "profundidad_km": 13.0,
-    "latitud": 8.3401,
-    "longitud": -39.4698,
+    "fecha_hora_utc": "2026-11-29T07:34:59.746000+00:00",
+    "magnitud": 5.3,
+    "profundidad_km": 10.0,
+    "latitud": 8.2395,
+    "longitud": -39.5199,
     "pais": "",
     "ciudad_referencia": "CENTRAL MID-ATLANTIC RIDGE",
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261129_0000104",
     "fecha_primera_recepcion": "2026-11-29T07:46:31.428715+00:00",
-    "fecha_ultima_observacion": "2026-11-29T07:51:00.251271+00:00"
+    "fecha_ultima_observacion": "2026-11-29T07:56:12.854232+00:00"
+  },
+  "USGS:us6000uea9": {
+    "id": "us6000uea9",
+    "fecha_hora_utc": "2026-11-29T07:34:59.746000+00:00",
+    "magnitud": 5.3,
+    "profundidad_km": 10.0,
+    "latitud": 8.2395,
+    "longitud": -39.5199,
+    "pais": "",
+    "ciudad_referencia": "central Mid-Atlantic Ridge",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uea9",
+    "fecha_primera_recepcion": "2026-11-29T07:56:12.854232+00:00",
+    "fecha_ultima_observacion": "2026-11-29T07:56:12.854232+00:00"
   }
 }
