@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-11-29T23:36:34.870021+00:00",
+  "actualizado_utc": "2026-11-29T23:41:35.555885+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 151,
   "actualizacion_minutos": 5,
   "igp": 151,
-  "emsc": 2195,
+  "emsc": 2194,
   "usgs": 510,
   "duplicados_eliminados": 457,
-  "eventos_publicados": 2399,
-  "evento_mas_reciente_utc": "2026-11-29T23:31:29+00:00",
+  "eventos_publicados": 2398,
+  "evento_mas_reciente_utc": "2026-11-29T23:37:46.500000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 28,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-11-29T05:02:07+00:00",
-      "antiguedad_evento_mas_reciente_min": 1114.5
+      "antiguedad_evento_mas_reciente_min": 1119.5
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2195,
-      "eventos_recibidos": 2196,
+      "eventos_validos": 2194,
+      "eventos_recibidos": 2195,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-11-29T23:31:29+00:00",
-      "antiguedad_evento_mas_reciente_min": 5.1
+      "antiguedad_evento_mas_reciente_min": 10.1
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -35,8 +35,8 @@
       "eventos_validos": 510,
       "eventos_recibidos": 512,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-11-29T22:36:13.190000+00:00",
-      "antiguedad_evento_mas_reciente_min": 60.4
+      "evento_mas_reciente_utc": "2026-11-29T23:37:46.500000+00:00",
+      "antiguedad_evento_mas_reciente_min": 3.8
     }
   },
   "ultimo_evento": {
@@ -65,24 +65,24 @@
       "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261129_0000283"
     },
     "usgs": {
-      "id": "pr2026333000",
-      "fecha_hora_utc": "2026-11-29T22:36:13.190000+00:00",
-      "magnitud": 3.52,
-      "profundidad_km": 21.0,
-      "latitud": 19.1795,
-      "longitud": -68.7806,
+      "id": "nc75471581",
+      "fecha_hora_utc": "2026-11-29T23:37:46.500000+00:00",
+      "magnitud": 3.25,
+      "profundidad_km": 23.0799999237061,
+      "latitud": 40.3639984130859,
+      "longitud": -125.240501403809,
       "pais": "",
-      "ciudad_referencia": "35 km NE of Miches, Dominican Republic",
+      "ciudad_referencia": "81 km W of Petrolia, CA",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026333000"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75471581"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-11-29T23:36:34.870021+00:00"
+    "hora_consulta_utc": "2026-11-29T23:41:35.555885+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-11-29T23:36:34.870021+00:00",
-  "combined_after_dedup": 2399
+  "updated_utc": "2026-11-29T23:41:35.555885+00:00",
+  "combined_after_dedup": 2398
 }
