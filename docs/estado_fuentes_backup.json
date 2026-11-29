@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-11-29T09:56:31.674559+00:00",
+  "actualizado_utc": "2026-11-29T10:01:08.260404+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 149,
   "actualizacion_minutos": 5,
@@ -9,7 +9,7 @@
   "usgs": 518,
   "duplicados_eliminados": 460,
   "eventos_publicados": 2443,
-  "evento_mas_reciente_utc": "2026-11-29T09:53:56.680000+00:00",
+  "evento_mas_reciente_utc": "2026-11-29T09:53:56.640000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 28,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-11-28T23:28:50+00:00",
-      "antiguedad_evento_mas_reciente_min": 627.7
+      "antiguedad_evento_mas_reciente_min": 632.3
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,8 +26,8 @@
       "eventos_validos": 2236,
       "eventos_recibidos": 2237,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-11-29T09:53:56.680000+00:00",
-      "antiguedad_evento_mas_reciente_min": 2.6
+      "evento_mas_reciente_utc": "2026-11-29T09:53:56.640000+00:00",
+      "antiguedad_evento_mas_reciente_min": 7.2
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 520,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-11-29T08:42:39.450000+00:00",
-      "antiguedad_evento_mas_reciente_min": 73.9
+      "antiguedad_evento_mas_reciente_min": 78.5
     }
   },
   "ultimo_evento": {
@@ -54,11 +54,11 @@
     },
     "emsc": {
       "id": "20261129_0000135",
-      "fecha_hora_utc": "2026-11-29T09:53:56.680000+00:00",
+      "fecha_hora_utc": "2026-11-29T09:53:56.640000+00:00",
       "magnitud": 2.5,
-      "profundidad_km": 11.4,
-      "latitud": 33.8503,
-      "longitud": -118.4662,
+      "profundidad_km": 12.4,
+      "latitud": 33.8537,
+      "longitud": -118.4687,
       "pais": "",
       "ciudad_referencia": "SANTA MONICA BAY, CALIFORNIA",
       "fuente": "EMSC",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-11-29T09:56:31.674559+00:00"
+    "hora_consulta_utc": "2026-11-29T10:01:08.260404+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-11-29T09:56:31.674559+00:00",
+  "updated_utc": "2026-11-29T10:01:08.260404+00:00",
   "combined_after_dedup": 2443
 }
