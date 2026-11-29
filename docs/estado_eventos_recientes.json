@@ -111507,7 +111507,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-839",
     "fecha_primera_recepcion": "2026-11-29T02:11:30.882119+00:00",
-    "fecha_ultima_observacion": "2026-11-29T02:41:03.529654+00:00"
+    "fecha_ultima_observacion": "2026-11-29T02:46:34.946569+00:00"
   },
   "USGS:aka2026xpjtiq": {
     "id": "aka2026xpjtiq",
@@ -111526,7 +111526,7 @@
   "EMSC:20261129_0000028": {
     "id": "20261129_0000028",
     "fecha_hora_utc": "2026-11-29T02:25:10+00:00",
-    "magnitud": 3.3,
+    "magnitud": 3.2,
     "profundidad_km": 233.5,
     "latitud": -21.94,
     "longitud": -67.69,
@@ -111535,6 +111535,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261129_0000028",
     "fecha_primera_recepcion": "2026-11-29T02:31:20.674340+00:00",
-    "fecha_ultima_observacion": "2026-11-29T02:41:03.529654+00:00"
+    "fecha_ultima_observacion": "2026-11-29T02:46:34.946569+00:00"
+  },
+  "USGS:us6000ue8s": {
+    "id": "us6000ue8s",
+    "fecha_hora_utc": "2026-11-29T02:27:59.301000+00:00",
+    "magnitud": 5.1,
+    "profundidad_km": 10.0,
+    "latitud": -35.9585,
+    "longitud": 178.4101,
+    "pais": "",
+    "ciudad_referencia": "182 km N of Hicks Bay, New Zealand",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8s",
+    "fecha_primera_recepcion": "2026-11-29T02:46:34.946569+00:00",
+    "fecha_ultima_observacion": "2026-11-29T02:46:34.946569+00:00"
   }
 }
