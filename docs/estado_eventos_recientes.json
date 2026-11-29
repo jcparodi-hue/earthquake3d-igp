@@ -112207,7 +112207,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-841",
     "fecha_primera_recepcion": "2026-11-29T10:21:32.708647+00:00",
-    "fecha_ultima_observacion": "2026-11-29T23:26:14.452999+00:00"
+    "fecha_ultima_observacion": "2026-11-29T23:31:22.810279+00:00"
   },
   "EMSC:20261129_0000137": {
     "id": "20261129_0000137",
@@ -113131,6 +113131,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261129_0000278",
     "fecha_primera_recepcion": "2026-11-29T22:41:20.232956+00:00",
-    "fecha_ultima_observacion": "2026-11-29T23:26:14.452999+00:00"
+    "fecha_ultima_observacion": "2026-11-29T23:31:22.810279+00:00"
+  },
+  "USGS:pr2026333000": {
+    "id": "pr2026333000",
+    "fecha_hora_utc": "2026-11-29T22:36:13.190000+00:00",
+    "magnitud": 3.52,
+    "profundidad_km": 21.0,
+    "latitud": 19.1795,
+    "longitud": -68.7806,
+    "pais": "",
+    "ciudad_referencia": "35 km NE of Miches, Dominican Republic",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026333000",
+    "fecha_primera_recepcion": "2026-11-29T23:31:22.810279+00:00",
+    "fecha_ultima_observacion": "2026-11-29T23:31:22.810279+00:00"
   }
 }
