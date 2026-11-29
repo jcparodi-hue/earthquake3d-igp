@@ -112207,7 +112207,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-841",
     "fecha_primera_recepcion": "2026-11-29T10:21:32.708647+00:00",
-    "fecha_ultima_observacion": "2026-11-29T12:11:41.722272+00:00"
+    "fecha_ultima_observacion": "2026-11-29T12:16:32.585664+00:00"
   },
   "EMSC:20261129_0000137": {
     "id": "20261129_0000137",
@@ -112348,5 +112348,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261129_0000156",
     "fecha_primera_recepcion": "2026-11-29T12:11:41.722272+00:00",
     "fecha_ultima_observacion": "2026-11-29T12:11:41.722272+00:00"
+  },
+  "EMSC:20261129_0000157": {
+    "id": "20261129_0000157",
+    "fecha_hora_utc": "2026-11-29T12:12:56.922099+00:00",
+    "magnitud": 3.1,
+    "profundidad_km": 14.3,
+    "latitud": 61.647,
+    "longitud": -149.942,
+    "pais": "",
+    "ciudad_referencia": "SOUTHERN ALASKA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261129_0000157",
+    "fecha_primera_recepcion": "2026-11-29T12:16:32.585664+00:00",
+    "fecha_ultima_observacion": "2026-11-29T12:16:32.585664+00:00"
+  },
+  "USGS:aka2026xqdsfj": {
+    "id": "aka2026xqdsfj",
+    "fecha_hora_utc": "2026-11-29T12:12:56.922000+00:00",
+    "magnitud": 3.1,
+    "profundidad_km": 14.3,
+    "latitud": 61.647,
+    "longitud": -149.942,
+    "pais": "",
+    "ciudad_referencia": "6 km WNW of Houston, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xqdsfj",
+    "fecha_primera_recepcion": "2026-11-29T12:16:32.585664+00:00",
+    "fecha_ultima_observacion": "2026-11-29T12:16:32.585664+00:00"
   }
 }
