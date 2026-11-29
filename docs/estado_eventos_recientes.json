@@ -112207,7 +112207,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-841",
     "fecha_primera_recepcion": "2026-11-29T10:21:32.708647+00:00",
-    "fecha_ultima_observacion": "2026-11-29T13:06:28.535332+00:00"
+    "fecha_ultima_observacion": "2026-11-29T13:11:34.899231+00:00"
   },
   "EMSC:20261129_0000137": {
     "id": "20261129_0000137",
@@ -112403,6 +112403,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261129_0000165",
     "fecha_primera_recepcion": "2026-11-29T13:06:28.535332+00:00",
-    "fecha_ultima_observacion": "2026-11-29T13:06:28.535332+00:00"
+    "fecha_ultima_observacion": "2026-11-29T13:11:34.899231+00:00"
+  },
+  "USGS:pr71540348": {
+    "id": "pr71540348",
+    "fecha_hora_utc": "2026-11-29T12:37:26.820000+00:00",
+    "magnitud": 3.17,
+    "profundidad_km": 6.73,
+    "latitud": 19.1056666666667,
+    "longitud": -65.6788333333333,
+    "pais": "",
+    "ciudad_referencia": "76 km NNE of Suárez, Puerto Rico",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540348",
+    "fecha_primera_recepcion": "2026-11-29T13:11:34.899231+00:00",
+    "fecha_ultima_observacion": "2026-11-29T13:11:34.899231+00:00"
   }
 }
