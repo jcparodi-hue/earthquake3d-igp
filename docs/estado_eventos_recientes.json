@@ -111507,7 +111507,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-839",
     "fecha_primera_recepcion": "2026-11-29T02:11:30.882119+00:00",
-    "fecha_ultima_observacion": "2026-11-29T07:31:23.079233+00:00"
+    "fecha_ultima_observacion": "2026-11-29T07:35:56.229149+00:00"
   },
   "USGS:aka2026xpjtiq": {
     "id": "aka2026xpjtiq",
@@ -111955,7 +111955,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540328",
     "fecha_primera_recepcion": "2026-11-29T07:01:44.133996+00:00",
-    "fecha_ultima_observacion": "2026-11-29T07:31:23.079233+00:00"
+    "fecha_ultima_observacion": "2026-11-29T07:35:56.229149+00:00"
   },
   "EMSC:20261129_0000094": {
     "id": "20261129_0000094",
@@ -111984,5 +111984,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261129_0000098",
     "fecha_primera_recepcion": "2026-11-29T07:21:36.179294+00:00",
     "fecha_ultima_observacion": "2026-11-29T07:31:23.079233+00:00"
+  },
+  "EMSC:20261129_0000100": {
+    "id": "20261129_0000100",
+    "fecha_hora_utc": "2026-11-29T07:18:52.381121+00:00",
+    "magnitud": 3.0,
+    "profundidad_km": 15.3,
+    "latitud": 35.3046,
+    "longitud": 22.3956,
+    "pais": "",
+    "ciudad_referencia": "CENTRAL MEDITERRANEAN SEA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261129_0000100",
+    "fecha_primera_recepcion": "2026-11-29T07:35:56.229149+00:00",
+    "fecha_ultima_observacion": "2026-11-29T07:35:56.229149+00:00"
   }
 }
