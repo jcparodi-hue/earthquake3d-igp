@@ -111507,7 +111507,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-839",
     "fecha_primera_recepcion": "2026-11-29T02:11:30.882119+00:00",
-    "fecha_ultima_observacion": "2026-11-29T03:31:35.448910+00:00"
+    "fecha_ultima_observacion": "2026-11-29T03:36:31.408840+00:00"
   },
   "USGS:aka2026xpjtiq": {
     "id": "aka2026xpjtiq",
@@ -111591,7 +111591,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75077712",
     "fecha_primera_recepcion": "2026-11-29T03:01:37.977697+00:00",
-    "fecha_ultima_observacion": "2026-11-29T03:31:35.448910+00:00"
+    "fecha_ultima_observacion": "2026-11-29T03:36:31.408840+00:00"
   },
   "EMSC:20261129_0000037": {
     "id": "20261129_0000037",
@@ -111648,5 +111648,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261129_0000041",
     "fecha_primera_recepcion": "2026-11-29T03:31:35.448910+00:00",
     "fecha_ultima_observacion": "2026-11-29T03:31:35.448910+00:00"
+  },
+  "EMSC:20261129_0000042": {
+    "id": "20261129_0000042",
+    "fecha_hora_utc": "2026-11-29T03:28:54+00:00",
+    "magnitud": 2.8,
+    "profundidad_km": 133.4,
+    "latitud": -20.02,
+    "longitud": -68.86,
+    "pais": "",
+    "ciudad_referencia": "TARAPACA, CHILE",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261129_0000042",
+    "fecha_primera_recepcion": "2026-11-29T03:36:31.408840+00:00",
+    "fecha_ultima_observacion": "2026-11-29T03:36:31.408840+00:00"
   }
 }
