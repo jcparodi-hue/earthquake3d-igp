@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-11-29T21:35:58.187958+00:00",
+  "actualizado_utc": "2026-11-29T21:41:20.809907+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 151,
   "actualizacion_minutos": 5,
   "igp": 151,
-  "emsc": 2201,
-  "usgs": 511,
-  "duplicados_eliminados": 456,
-  "eventos_publicados": 2407,
-  "evento_mas_reciente_utc": "2026-11-29T21:07:54+00:00",
+  "emsc": 2202,
+  "usgs": 512,
+  "duplicados_eliminados": 457,
+  "eventos_publicados": 2408,
+  "evento_mas_reciente_utc": "2026-11-29T21:33:51+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 28,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-11-29T05:02:07+00:00",
-      "antiguedad_evento_mas_reciente_min": 993.9
+      "antiguedad_evento_mas_reciente_min": 999.2
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2201,
-      "eventos_recibidos": 2202,
+      "eventos_validos": 2202,
+      "eventos_recibidos": 2203,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-11-29T21:07:54+00:00",
-      "antiguedad_evento_mas_reciente_min": 28.1
+      "evento_mas_reciente_utc": "2026-11-29T21:33:51+00:00",
+      "antiguedad_evento_mas_reciente_min": 7.5
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 511,
-      "eventos_recibidos": 513,
+      "eventos_validos": 512,
+      "eventos_recibidos": 514,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-11-29T20:29:07.811000+00:00",
-      "antiguedad_evento_mas_reciente_min": 66.8
+      "evento_mas_reciente_utc": "2026-11-29T21:27:24.360000+00:00",
+      "antiguedad_evento_mas_reciente_min": 13.9
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-841"
     },
     "emsc": {
-      "id": "20261129_0000261",
-      "fecha_hora_utc": "2026-11-29T21:07:54+00:00",
-      "magnitud": 3.7,
-      "profundidad_km": 5.0,
-      "latitud": 7.6082,
-      "longitud": -80.7212,
+      "id": "20261129_0000263",
+      "fecha_hora_utc": "2026-11-29T21:33:51+00:00",
+      "magnitud": 3.9,
+      "profundidad_km": 10.0,
+      "latitud": 18.643,
+      "longitud": -62.766,
       "pais": "",
-      "ciudad_referencia": "PANAMA",
+      "ciudad_referencia": "ANGUILLA REGION, LEEWARD ISLANDS",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261129_0000261"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261129_0000263"
     },
     "usgs": {
-      "id": "us6000uecw",
-      "fecha_hora_utc": "2026-11-29T20:29:07.811000+00:00",
-      "magnitud": 5.2,
-      "profundidad_km": 10.0,
-      "latitud": -12.8423,
-      "longitud": 166.345,
+      "id": "us6000ued4",
+      "fecha_hora_utc": "2026-11-29T21:27:24.360000+00:00",
+      "magnitud": 3.3,
+      "profundidad_km": 9.054,
+      "latitud": 31.5351,
+      "longitud": -104.0556,
       "pais": "",
-      "ciudad_referencia": "173 km NW of Sola, Vanuatu",
+      "ciudad_referencia": "34 km NW of Toyah, Texas",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uecw"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ued4"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-11-29T21:35:58.187958+00:00"
+    "hora_consulta_utc": "2026-11-29T21:41:20.809907+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-11-29T21:35:58.187958+00:00",
-  "combined_after_dedup": 2407
+  "updated_utc": "2026-11-29T21:41:20.809907+00:00",
+  "combined_after_dedup": 2408
 }
