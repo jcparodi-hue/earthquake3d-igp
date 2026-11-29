@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-11-29T08:51:13.709294+00:00",
+  "actualizado_utc": "2026-11-29T08:56:33.555556+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 149,
   "actualizacion_minutos": 5,
@@ -9,7 +9,7 @@
   "usgs": 520,
   "duplicados_eliminados": 462,
   "eventos_publicados": 2441,
-  "evento_mas_reciente_utc": "2026-11-29T08:42:39.450000+00:00",
+  "evento_mas_reciente_utc": "2026-11-29T08:53:08.060919+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 29,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-11-28T23:28:50+00:00",
-      "antiguedad_evento_mas_reciente_min": 562.4
+      "antiguedad_evento_mas_reciente_min": 567.7
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,8 +26,8 @@
       "eventos_validos": 2234,
       "eventos_recibidos": 2235,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-11-29T08:42:39.450000+00:00",
-      "antiguedad_evento_mas_reciente_min": 8.6
+      "evento_mas_reciente_utc": "2026-11-29T08:53:08.060919+00:00",
+      "antiguedad_evento_mas_reciente_min": 3.4
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 522,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-11-29T08:42:39.450000+00:00",
-      "antiguedad_evento_mas_reciente_min": 8.6
+      "antiguedad_evento_mas_reciente_min": 13.9
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-839"
     },
     "emsc": {
-      "id": "20261129_0000111",
-      "fecha_hora_utc": "2026-11-29T08:42:39.450000+00:00",
-      "magnitud": 3.0,
-      "profundidad_km": 12.5,
-      "latitud": 33.8583,
-      "longitud": -118.4548,
+      "id": "20261129_0000112",
+      "fecha_hora_utc": "2026-11-29T08:53:08.060919+00:00",
+      "magnitud": 3.5,
+      "profundidad_km": 23.5,
+      "latitud": -37.9329,
+      "longitud": 178.6924,
       "pais": "",
-      "ciudad_referencia": "SANTA MONICA BAY, CALIFORNIA",
+      "ciudad_referencia": "OFF E. COAST OF N. ISLAND, N.Z.",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261129_0000111"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261129_0000112"
     },
     "usgs": {
       "id": "ci41582416",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-11-29T08:51:13.709294+00:00"
+    "hora_consulta_utc": "2026-11-29T08:56:33.555556+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-11-29T08:51:13.709294+00:00",
+  "updated_utc": "2026-11-29T08:56:33.555556+00:00",
   "combined_after_dedup": 2441
 }
