@@ -111507,7 +111507,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-839",
     "fecha_primera_recepcion": "2026-11-29T02:11:30.882119+00:00",
-    "fecha_ultima_observacion": "2026-11-29T04:11:18.879506+00:00"
+    "fecha_ultima_observacion": "2026-11-29T04:16:15.038455+00:00"
   },
   "USGS:aka2026xpjtiq": {
     "id": "aka2026xpjtiq",
@@ -111718,5 +111718,33 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ew1795925340",
     "fecha_primera_recepcion": "2026-11-29T04:11:18.879506+00:00",
     "fecha_ultima_observacion": "2026-11-29T04:11:18.879506+00:00"
+  },
+  "EMSC:20261129_0000052": {
+    "id": "20261129_0000052",
+    "fecha_hora_utc": "2026-11-29T04:10:25+00:00",
+    "magnitud": 3.1,
+    "profundidad_km": 19.0,
+    "latitud": 13.697,
+    "longitud": -91.412,
+    "pais": "",
+    "ciudad_referencia": "OFFSHORE GUATEMALA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261129_0000052",
+    "fecha_primera_recepcion": "2026-11-29T04:16:15.038455+00:00",
+    "fecha_ultima_observacion": "2026-11-29T04:16:15.038455+00:00"
+  },
+  "USGS:ci41582168": {
+    "id": "ci41582168",
+    "fecha_hora_utc": "2026-11-29T04:08:59.870000+00:00",
+    "magnitud": 4.21,
+    "profundidad_km": 12.35,
+    "latitud": 33.85017,
+    "longitud": -118.45517,
+    "pais": "",
+    "ciudad_referencia": "5 km WSW of Hermosa Beach, CA",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582168",
+    "fecha_primera_recepcion": "2026-11-29T04:16:15.038455+00:00",
+    "fecha_ultima_observacion": "2026-11-29T04:16:15.038455+00:00"
   }
 }
