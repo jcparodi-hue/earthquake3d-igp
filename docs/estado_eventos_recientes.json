@@ -112207,7 +112207,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-841",
     "fecha_primera_recepcion": "2026-11-29T10:21:32.708647+00:00",
-    "fecha_ultima_observacion": "2026-11-29T21:41:20.809907+00:00"
+    "fecha_ultima_observacion": "2026-11-29T21:46:18.556875+00:00"
   },
   "EMSC:20261129_0000137": {
     "id": "20261129_0000137",
@@ -113019,7 +113019,7 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261129_0000263",
     "fecha_primera_recepcion": "2026-11-29T21:41:20.809907+00:00",
-    "fecha_ultima_observacion": "2026-11-29T21:41:20.809907+00:00"
+    "fecha_ultima_observacion": "2026-11-29T21:46:18.556875+00:00"
   },
   "USGS:us6000ued4": {
     "id": "us6000ued4",
@@ -113034,5 +113034,19 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ued4",
     "fecha_primera_recepcion": "2026-11-29T21:41:20.809907+00:00",
     "fecha_ultima_observacion": "2026-11-29T21:41:20.809907+00:00"
+  },
+  "USGS:tx2026xnbtiv": {
+    "id": "tx2026xnbtiv",
+    "fecha_hora_utc": "2026-11-29T21:27:24.702000+00:00",
+    "magnitud": 3.1,
+    "profundidad_km": 6.6125,
+    "latitud": 31.549,
+    "longitud": -104.058,
+    "pais": "",
+    "ciudad_referencia": "36 km NW of Toyah, Texas",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026xnbtiv",
+    "fecha_primera_recepcion": "2026-11-29T21:46:18.556875+00:00",
+    "fecha_ultima_observacion": "2026-11-29T21:46:18.556875+00:00"
   }
 }
