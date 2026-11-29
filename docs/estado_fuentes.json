@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-11-29T13:21:38.006591+00:00",
+  "actualizado_utc": "2026-11-29T13:26:15.808063+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 151,
   "actualizacion_minutos": 5,
   "igp": 151,
-  "emsc": 2206,
+  "emsc": 2203,
   "usgs": 512,
   "duplicados_eliminados": 457,
-  "eventos_publicados": 2412,
-  "evento_mas_reciente_utc": "2026-11-29T13:08:21+00:00",
+  "eventos_publicados": 2409,
+  "evento_mas_reciente_utc": "2026-11-29T13:08:18+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 29,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-11-29T05:02:07+00:00",
-      "antiguedad_evento_mas_reciente_min": 499.5
+      "antiguedad_evento_mas_reciente_min": 504.1
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2206,
-      "eventos_recibidos": 2207,
+      "eventos_validos": 2203,
+      "eventos_recibidos": 2204,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-11-29T13:08:21+00:00",
-      "antiguedad_evento_mas_reciente_min": 13.3
+      "evento_mas_reciente_utc": "2026-11-29T13:08:18+00:00",
+      "antiguedad_evento_mas_reciente_min": 18.0
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 514,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-11-29T12:37:26.820000+00:00",
-      "antiguedad_evento_mas_reciente_min": 44.2
+      "antiguedad_evento_mas_reciente_min": 48.8
     }
   },
   "ultimo_evento": {
@@ -54,11 +54,11 @@
     },
     "emsc": {
       "id": "20261129_0000168",
-      "fecha_hora_utc": "2026-11-29T13:08:21+00:00",
-      "magnitud": 2.5,
-      "profundidad_km": 60.1,
-      "latitud": -37.65,
-      "longitud": -72.11,
+      "fecha_hora_utc": "2026-11-29T13:08:18+00:00",
+      "magnitud": 2.7,
+      "profundidad_km": 81.5,
+      "latitud": -37.7,
+      "longitud": -72.0,
       "pais": "",
       "ciudad_referencia": "BIO-BIO, CHILE",
       "fuente": "EMSC",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-11-29T13:21:38.006591+00:00"
+    "hora_consulta_utc": "2026-11-29T13:26:15.808063+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-11-29T13:21:38.006591+00:00",
-  "combined_after_dedup": 2412
+  "updated_utc": "2026-11-29T13:26:15.808063+00:00",
+  "combined_after_dedup": 2409
 }
