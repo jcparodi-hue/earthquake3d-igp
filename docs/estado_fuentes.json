@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-11-30T00:16:32.178685+00:00",
+  "actualizado_utc": "2026-11-30T00:20:59.653819+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 151,
   "actualizacion_minutos": 5,
   "igp": 151,
   "emsc": 2198,
-  "usgs": 509,
+  "usgs": 510,
   "duplicados_eliminados": 457,
-  "eventos_publicados": 2401,
-  "evento_mas_reciente_utc": "2026-11-29T23:45:21+00:00",
+  "eventos_publicados": 2402,
+  "evento_mas_reciente_utc": "2026-11-30T00:19:06.496000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 28,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-11-29T05:02:07+00:00",
-      "antiguedad_evento_mas_reciente_min": 1154.4
+      "antiguedad_evento_mas_reciente_min": 1158.9
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,17 +26,17 @@
       "eventos_validos": 2198,
       "eventos_recibidos": 2199,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-11-29T23:45:21+00:00",
-      "antiguedad_evento_mas_reciente_min": 31.2
+      "evento_mas_reciente_utc": "2026-11-30T00:13:10.500000+00:00",
+      "antiguedad_evento_mas_reciente_min": 7.8
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 509,
-      "eventos_recibidos": 511,
+      "eventos_validos": 510,
+      "eventos_recibidos": 512,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-11-29T23:37:46.500000+00:00",
-      "antiguedad_evento_mas_reciente_min": 38.8
+      "evento_mas_reciente_utc": "2026-11-30T00:19:06.496000+00:00",
+      "antiguedad_evento_mas_reciente_min": 1.9
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-841"
     },
     "emsc": {
-      "id": "20261129_0000288",
-      "fecha_hora_utc": "2026-11-29T23:45:21+00:00",
-      "magnitud": 2.5,
-      "profundidad_km": 18.0,
-      "latitud": 10.984,
-      "longitud": -86.488,
+      "id": "20261130_0000001",
+      "fecha_hora_utc": "2026-11-30T00:13:10.500000+00:00",
+      "magnitud": 2.6,
+      "profundidad_km": 5.1,
+      "latitud": 39.2078,
+      "longitud": 27.7992,
       "pais": "",
-      "ciudad_referencia": "OFF COAST OF COSTA RICA",
+      "ciudad_referencia": "WESTERN TURKEY",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261129_0000288"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261130_0000001"
     },
     "usgs": {
-      "id": "nc75471581",
-      "fecha_hora_utc": "2026-11-29T23:37:46.500000+00:00",
-      "magnitud": 3.25,
-      "profundidad_km": 23.0799999237061,
-      "latitud": 40.3639984130859,
-      "longitud": -125.240501403809,
+      "id": "aka2026xrbxur",
+      "fecha_hora_utc": "2026-11-30T00:19:06.496000+00:00",
+      "magnitud": 2.6,
+      "profundidad_km": 57.4,
+      "latitud": 62.08,
+      "longitud": -150.376,
       "pais": "",
-      "ciudad_referencia": "81 km W of Petrolia, CA",
+      "ciudad_referencia": "27 km SSW of Trapper Creek, Alaska",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75471581"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrbxur"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-11-30T00:16:32.178685+00:00"
+    "hora_consulta_utc": "2026-11-30T00:20:59.653819+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-11-30T00:16:32.178685+00:00",
-  "combined_after_dedup": 2401
+  "updated_utc": "2026-11-30T00:20:59.653819+00:00",
+  "combined_after_dedup": 2402
 }
