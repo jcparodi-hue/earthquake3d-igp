@@ -112207,7 +112207,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-841",
     "fecha_primera_recepcion": "2026-11-29T10:21:32.708647+00:00",
-    "fecha_ultima_observacion": "2026-11-30T06:36:32.405875+00:00"
+    "fecha_ultima_observacion": "2026-11-30T06:41:01.298913+00:00"
   },
   "EMSC:20261129_0000137": {
     "id": "20261129_0000137",
@@ -113919,8 +113919,8 @@
   },
   "EMSC:20261130_0000089": {
     "id": "20261130_0000089",
-    "fecha_hora_utc": "2026-11-30T06:25:55+00:00",
-    "magnitud": 2.8,
+    "fecha_hora_utc": "2026-11-30T06:25:55.060000+00:00",
+    "magnitud": 2.5,
     "profundidad_km": 7.7,
     "latitud": 37.5455,
     "longitud": 35.6517,
@@ -113929,6 +113929,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261130_0000089",
     "fecha_primera_recepcion": "2026-11-30T06:36:32.405875+00:00",
-    "fecha_ultima_observacion": "2026-11-30T06:36:32.405875+00:00"
+    "fecha_ultima_observacion": "2026-11-30T06:41:01.298913+00:00"
+  },
+  "USGS:aka2026xrodbj": {
+    "id": "aka2026xrodbj",
+    "fecha_hora_utc": "2026-11-30T06:25:01.642000+00:00",
+    "magnitud": 4.8,
+    "profundidad_km": 4.2,
+    "latitud": 51.951,
+    "longitud": 177.218,
+    "pais": "",
+    "ciudad_referencia": "291 km ESE of Attu Station, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrodbj",
+    "fecha_primera_recepcion": "2026-11-30T06:41:01.298913+00:00",
+    "fecha_ultima_observacion": "2026-11-30T06:41:01.298913+00:00"
   }
 }
