@@ -1,13 +1,13 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-11-30T11:26:03.567545+00:00",
+  "actualizado_utc": "2026-11-30T11:31:26.392909+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 151,
   "actualizacion_minutos": 5,
   "igp": 151,
   "emsc": 2214,
-  "usgs": 531,
-  "duplicados_eliminados": 476,
+  "usgs": 532,
+  "duplicados_eliminados": 477,
   "eventos_publicados": 2420,
   "evento_mas_reciente_utc": "2026-11-30T11:04:32+00:00",
   "salud_fuentes": {
@@ -18,7 +18,7 @@
       "eventos_recibidos": 25,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-11-29T05:02:07+00:00",
-      "antiguedad_evento_mas_reciente_min": 1823.9
+      "antiguedad_evento_mas_reciente_min": 1829.3
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -27,16 +27,16 @@
       "eventos_recibidos": 2215,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-11-30T11:04:32+00:00",
-      "antiguedad_evento_mas_reciente_min": 21.5
+      "antiguedad_evento_mas_reciente_min": 26.9
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 531,
-      "eventos_recibidos": 532,
+      "eventos_validos": 532,
+      "eventos_recibidos": 533,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-11-30T10:33:59.363000+00:00",
-      "antiguedad_evento_mas_reciente_min": 52.1
+      "evento_mas_reciente_utc": "2026-11-30T11:01:37.210000+00:00",
+      "antiguedad_evento_mas_reciente_min": 29.8
     }
   },
   "ultimo_evento": {
@@ -65,24 +65,24 @@
       "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261130_0000166"
     },
     "usgs": {
-      "id": "us6000uehk",
-      "fecha_hora_utc": "2026-11-30T10:33:59.363000+00:00",
-      "magnitud": 5.3,
-      "profundidad_km": 10.0,
-      "latitud": 23.8036,
-      "longitud": -46.3452,
+      "id": "pr71540458",
+      "fecha_hora_utc": "2026-11-30T11:01:37.210000+00:00",
+      "magnitud": 2.96,
+      "profundidad_km": 10.38,
+      "latitud": 19.016,
+      "longitud": -67.0578333333333,
       "pais": "",
-      "ciudad_referencia": "northern Mid-Atlantic Ridge",
+      "ciudad_referencia": "57 km N of Isabela, Puerto Rico",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uehk"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540458"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-11-30T11:26:03.567545+00:00"
+    "hora_consulta_utc": "2026-11-30T11:31:26.392909+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-11-30T11:26:03.567545+00:00",
+  "updated_utc": "2026-11-30T11:31:26.392909+00:00",
   "combined_after_dedup": 2420
 }
