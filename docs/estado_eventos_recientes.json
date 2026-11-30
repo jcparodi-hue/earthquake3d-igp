@@ -112207,7 +112207,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-841",
     "fecha_primera_recepcion": "2026-11-29T10:21:32.708647+00:00",
-    "fecha_ultima_observacion": "2026-11-30T14:36:20.647818+00:00"
+    "fecha_ultima_observacion": "2026-11-30T14:41:03.275629+00:00"
   },
   "EMSC:20261129_0000137": {
     "id": "20261129_0000137",
@@ -114658,5 +114658,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261130_0000213",
     "fecha_primera_recepcion": "2026-11-30T14:26:36.343480+00:00",
     "fecha_ultima_observacion": "2026-11-30T14:36:20.647818+00:00"
+  },
+  "EMSC:20261130_0000215": {
+    "id": "20261130_0000215",
+    "fecha_hora_utc": "2026-11-30T14:23:21.380000+00:00",
+    "magnitud": 3.0,
+    "profundidad_km": 11.3,
+    "latitud": 18.8523,
+    "longitud": -64.69,
+    "pais": "",
+    "ciudad_referencia": "VIRGIN ISLANDS REGION",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261130_0000215",
+    "fecha_primera_recepcion": "2026-11-30T14:41:03.275629+00:00",
+    "fecha_ultima_observacion": "2026-11-30T14:41:03.275629+00:00"
+  },
+  "USGS:pr71540498": {
+    "id": "pr71540498",
+    "fecha_hora_utc": "2026-11-30T14:23:21.380000+00:00",
+    "magnitud": 2.99,
+    "profundidad_km": 11.31,
+    "latitud": 18.8523333333333,
+    "longitud": -64.69,
+    "pais": "",
+    "ciudad_referencia": "58 km N of Cruz Bay, U.S. Virgin Islands",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540498",
+    "fecha_primera_recepcion": "2026-11-30T14:41:03.275629+00:00",
+    "fecha_ultima_observacion": "2026-11-30T14:41:03.275629+00:00"
   }
 }
