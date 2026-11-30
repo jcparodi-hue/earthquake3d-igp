@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-11-30T15:21:37.619007+00:00",
+  "actualizado_utc": "2026-11-30T15:26:13.922087+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 151,
   "actualizacion_minutos": 5,
   "igp": 151,
-  "emsc": 2211,
+  "emsc": 2212,
   "usgs": 532,
   "duplicados_eliminados": 475,
-  "eventos_publicados": 2419,
-  "evento_mas_reciente_utc": "2026-11-30T15:02:50+00:00",
+  "eventos_publicados": 2420,
+  "evento_mas_reciente_utc": "2026-11-30T15:16:40+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 25,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-11-29T05:02:07+00:00",
-      "antiguedad_evento_mas_reciente_min": 2059.5
+      "antiguedad_evento_mas_reciente_min": 2064.1
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2211,
-      "eventos_recibidos": 2212,
+      "eventos_validos": 2212,
+      "eventos_recibidos": 2213,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-11-30T15:02:50+00:00",
-      "antiguedad_evento_mas_reciente_min": 18.8
+      "evento_mas_reciente_utc": "2026-11-30T15:16:40+00:00",
+      "antiguedad_evento_mas_reciente_min": 9.6
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 533,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-11-30T14:23:21.380000+00:00",
-      "antiguedad_evento_mas_reciente_min": 58.3
+      "antiguedad_evento_mas_reciente_min": 62.9
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-841"
     },
     "emsc": {
-      "id": "20261130_0000224",
-      "fecha_hora_utc": "2026-11-30T15:02:50+00:00",
-      "magnitud": 3.2,
-      "profundidad_km": 32.0,
-      "latitud": 11.474,
-      "longitud": -86.628,
+      "id": "20261130_0000225",
+      "fecha_hora_utc": "2026-11-30T15:16:40+00:00",
+      "magnitud": 3.9,
+      "profundidad_km": 224.8,
+      "latitud": -41.89,
+      "longitud": -71.57,
       "pais": "",
-      "ciudad_referencia": "NEAR COAST OF NICARAGUA",
+      "ciudad_referencia": "RIO NEGRO, ARGENTINA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261130_0000224"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261130_0000225"
     },
     "usgs": {
       "id": "pr71540498",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-11-30T15:21:37.619007+00:00"
+    "hora_consulta_utc": "2026-11-30T15:26:13.922087+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-11-30T15:21:37.619007+00:00",
-  "combined_after_dedup": 2419
+  "updated_utc": "2026-11-30T15:26:13.922087+00:00",
+  "combined_after_dedup": 2420
 }
