@@ -112207,7 +112207,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-841",
     "fecha_primera_recepcion": "2026-11-29T10:21:32.708647+00:00",
-    "fecha_ultima_observacion": "2026-11-30T21:51:20.770119+00:00"
+    "fecha_ultima_observacion": "2026-11-30T21:56:20.000449+00:00"
   },
   "EMSC:20261129_0000137": {
     "id": "20261129_0000137",
@@ -115231,7 +115231,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xsqgtl",
     "fecha_primera_recepcion": "2026-11-30T20:36:39.250684+00:00",
-    "fecha_ultima_observacion": "2026-11-30T21:51:20.770119+00:00"
+    "fecha_ultima_observacion": "2026-11-30T21:56:20.000449+00:00"
   },
   "EMSC:20261130_0000321": {
     "id": "20261130_0000321",
@@ -115274,5 +115274,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261130_0000334",
     "fecha_primera_recepcion": "2026-11-30T21:11:30.740157+00:00",
     "fecha_ultima_observacion": "2026-11-30T21:51:20.770119+00:00"
+  },
+  "EMSC:20261130_0000346": {
+    "id": "20261130_0000346",
+    "fecha_hora_utc": "2026-11-30T21:45:01+00:00",
+    "magnitud": 2.8,
+    "profundidad_km": 168.4,
+    "latitud": -21.17,
+    "longitud": -67.94,
+    "pais": "",
+    "ciudad_referencia": "POTOSI, BOLIVIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261130_0000346",
+    "fecha_primera_recepcion": "2026-11-30T21:56:20.000449+00:00",
+    "fecha_ultima_observacion": "2026-11-30T21:56:20.000449+00:00"
   }
 }
