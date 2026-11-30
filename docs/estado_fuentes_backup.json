@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-11-30T16:31:26.015921+00:00",
+  "actualizado_utc": "2026-11-30T16:36:23.198961+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 151,
   "actualizacion_minutos": 5,
@@ -9,7 +9,7 @@
   "usgs": 535,
   "duplicados_eliminados": 476,
   "eventos_publicados": 2427,
-  "evento_mas_reciente_utc": "2026-11-30T15:57:34.763905+00:00",
+  "evento_mas_reciente_utc": "2026-11-30T16:25:10+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 24,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-11-29T05:02:07+00:00",
-      "antiguedad_evento_mas_reciente_min": 2129.3
+      "antiguedad_evento_mas_reciente_min": 2134.3
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,8 +26,8 @@
       "eventos_validos": 2217,
       "eventos_recibidos": 2218,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-11-30T15:57:34.763905+00:00",
-      "antiguedad_evento_mas_reciente_min": 33.9
+      "evento_mas_reciente_utc": "2026-11-30T16:25:10+00:00",
+      "antiguedad_evento_mas_reciente_min": 11.2
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 536,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-11-30T15:16:41.751000+00:00",
-      "antiguedad_evento_mas_reciente_min": 74.7
+      "antiguedad_evento_mas_reciente_min": 79.7
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-841"
     },
     "emsc": {
-      "id": "20261130_0000236",
-      "fecha_hora_utc": "2026-11-30T15:57:34.763905+00:00",
+      "id": "20261130_0000243",
+      "fecha_hora_utc": "2026-11-30T16:25:10+00:00",
       "magnitud": 3.1,
-      "profundidad_km": 234.4,
-      "latitud": -36.6659,
-      "longitud": 177.5755,
+      "profundidad_km": 95.0,
+      "latitud": -23.64,
+      "longitud": -69.18,
       "pais": "",
-      "ciudad_referencia": "OFF E. COAST OF N. ISLAND, N.Z.",
+      "ciudad_referencia": "ANTOFAGASTA, CHILE",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261130_0000236"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261130_0000243"
     },
     "usgs": {
       "id": "us6000ueit",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-11-30T16:31:26.015921+00:00"
+    "hora_consulta_utc": "2026-11-30T16:36:23.198961+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-11-30T16:31:26.015921+00:00",
+  "updated_utc": "2026-11-30T16:36:23.198961+00:00",
   "combined_after_dedup": 2427
 }
