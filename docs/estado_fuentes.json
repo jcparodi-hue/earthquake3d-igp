@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-11-30T23:46:46.220331+00:00",
+  "actualizado_utc": "2026-11-30T23:51:10.055962+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 151,
   "actualizacion_minutos": 5,
   "igp": 151,
-  "emsc": 2286,
-  "usgs": 613,
-  "duplicados_eliminados": 550,
-  "eventos_publicados": 2500,
-  "evento_mas_reciente_utc": "2026-11-30T23:29:12+00:00",
+  "emsc": 2288,
+  "usgs": 615,
+  "duplicados_eliminados": 552,
+  "eventos_publicados": 2502,
+  "evento_mas_reciente_utc": "2026-11-30T23:42:14+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 24,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-11-29T05:02:07+00:00",
-      "antiguedad_evento_mas_reciente_min": 2564.7
+      "antiguedad_evento_mas_reciente_min": 2569.1
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2286,
-      "eventos_recibidos": 2287,
+      "eventos_validos": 2288,
+      "eventos_recibidos": 2289,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-11-30T23:29:12+00:00",
-      "antiguedad_evento_mas_reciente_min": 17.6
+      "evento_mas_reciente_utc": "2026-11-30T23:42:14+00:00",
+      "antiguedad_evento_mas_reciente_min": 8.9
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 613,
-      "eventos_recibidos": 614,
+      "eventos_validos": 615,
+      "eventos_recibidos": 616,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-11-30T21:52:40.900000+00:00",
-      "antiguedad_evento_mas_reciente_min": 114.1
+      "evento_mas_reciente_utc": "2026-11-30T23:29:37.147000+00:00",
+      "antiguedad_evento_mas_reciente_min": 21.5
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-841"
     },
     "emsc": {
-      "id": "20261130_0000385",
-      "fecha_hora_utc": "2026-11-30T23:29:12+00:00",
-      "magnitud": 3.6,
-      "profundidad_km": 55.0,
-      "latitud": 14.068,
-      "longitud": -91.892,
+      "id": "20261130_0000394",
+      "fecha_hora_utc": "2026-11-30T23:42:14+00:00",
+      "magnitud": 2.6,
+      "profundidad_km": 13.0,
+      "latitud": -8.54,
+      "longitud": 116.05,
       "pais": "",
-      "ciudad_referencia": "OFFSHORE GUATEMALA",
+      "ciudad_referencia": "LOMBOK REGION, INDONESIA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261130_0000385"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261130_0000394"
     },
     "usgs": {
-      "id": "pr2026334000",
-      "fecha_hora_utc": "2026-11-30T21:52:40.900000+00:00",
-      "magnitud": 3.77,
-      "profundidad_km": 142.0,
-      "latitud": 18.382,
-      "longitud": -68.794,
+      "id": "us6000ueny",
+      "fecha_hora_utc": "2026-11-30T23:29:37.147000+00:00",
+      "magnitud": 4.8,
+      "profundidad_km": 10.0,
+      "latitud": -20.2195,
+      "longitud": -173.4125,
       "pais": "",
-      "ciudad_referencia": "13 km WSW of San Rafael del Yuma, Dominican Republic",
+      "ciudad_referencia": "108 km ESE of Pangai, Tonga",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026334000"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueny"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-11-30T23:46:46.220331+00:00"
+    "hora_consulta_utc": "2026-11-30T23:51:10.055962+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-11-30T23:46:46.220331+00:00",
-  "combined_after_dedup": 2500
+  "updated_utc": "2026-11-30T23:51:10.055962+00:00",
+  "combined_after_dedup": 2502
 }
