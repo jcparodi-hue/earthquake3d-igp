@@ -112207,7 +112207,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-841",
     "fecha_primera_recepcion": "2026-11-29T10:21:32.708647+00:00",
-    "fecha_ultima_observacion": "2026-12-01T10:36:39.026754+00:00"
+    "fecha_ultima_observacion": "2026-12-01T10:41:40.404432+00:00"
   },
   "EMSC:20261129_0000137": {
     "id": "20261129_0000137",
@@ -116254,5 +116254,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261201_0000131",
     "fecha_primera_recepcion": "2026-12-01T10:26:43.024072+00:00",
     "fecha_ultima_observacion": "2026-12-01T10:36:39.026754+00:00"
+  },
+  "EMSC:20261201_0000138": {
+    "id": "20261201_0000138",
+    "fecha_hora_utc": "2026-12-01T10:32:11+00:00",
+    "magnitud": 4.0,
+    "profundidad_km": 10.0,
+    "latitud": 17.7,
+    "longitud": -61.669,
+    "pais": "",
+    "ciudad_referencia": "ANTIGUA AND BARBUDA REGION",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261201_0000138",
+    "fecha_primera_recepcion": "2026-12-01T10:41:40.404432+00:00",
+    "fecha_ultima_observacion": "2026-12-01T10:41:40.404432+00:00"
+  },
+  "USGS:us6000uesx": {
+    "id": "us6000uesx",
+    "fecha_hora_utc": "2026-12-01T09:56:27.454000+00:00",
+    "magnitud": 4.9,
+    "profundidad_km": 10.0,
+    "latitud": 33.472,
+    "longitud": 46.867,
+    "pais": "",
+    "ciudad_referencia": "45 km ESE of Īlām, Iran",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uesx",
+    "fecha_primera_recepcion": "2026-12-01T10:41:40.404432+00:00",
+    "fecha_ultima_observacion": "2026-12-01T10:41:40.404432+00:00"
   }
 }
