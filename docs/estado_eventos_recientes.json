@@ -112207,7 +112207,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-841",
     "fecha_primera_recepcion": "2026-11-29T10:21:32.708647+00:00",
-    "fecha_ultima_observacion": "2026-12-01T19:01:49.723868+00:00"
+    "fecha_ultima_observacion": "2026-12-01T19:06:41.697033+00:00"
   },
   "EMSC:20261129_0000137": {
     "id": "20261129_0000137",
@@ -116813,6 +116813,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261201_0000260",
     "fecha_primera_recepcion": "2026-12-01T18:56:07.062777+00:00",
-    "fecha_ultima_observacion": "2026-12-01T19:01:49.723868+00:00"
+    "fecha_ultima_observacion": "2026-12-01T19:06:41.697033+00:00"
+  },
+  "USGS:us6000uevw": {
+    "id": "us6000uevw",
+    "fecha_hora_utc": "2026-12-01T18:45:48.021000+00:00",
+    "magnitud": 4.1,
+    "profundidad_km": 38.456,
+    "latitud": 51.3852,
+    "longitud": -176.5381,
+    "pais": "",
+    "ciudad_referencia": "54 km S of Adak, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uevw",
+    "fecha_primera_recepcion": "2026-12-01T19:06:41.697033+00:00",
+    "fecha_ultima_observacion": "2026-12-01T19:06:41.697033+00:00"
   }
 }
