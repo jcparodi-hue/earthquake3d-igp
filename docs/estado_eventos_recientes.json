@@ -112207,7 +112207,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-841",
     "fecha_primera_recepcion": "2026-11-29T10:21:32.708647+00:00",
-    "fecha_ultima_observacion": "2026-12-01T02:31:40.453276+00:00"
+    "fecha_ultima_observacion": "2026-12-01T02:35:57.250322+00:00"
   },
   "EMSC:20261129_0000137": {
     "id": "20261129_0000137",
@@ -115595,6 +115595,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261201_0000020",
     "fecha_primera_recepcion": "2026-12-01T02:31:40.453276+00:00",
-    "fecha_ultima_observacion": "2026-12-01T02:31:40.453276+00:00"
+    "fecha_ultima_observacion": "2026-12-01T02:35:57.250322+00:00"
+  },
+  "USGS:aka2026xtcirg": {
+    "id": "aka2026xtcirg",
+    "fecha_hora_utc": "2026-12-01T02:30:32.138000+00:00",
+    "magnitud": 2.9,
+    "profundidad_km": 5.0,
+    "latitud": 58.732,
+    "longitud": -137.559,
+    "pais": "",
+    "ciudad_referencia": "92 km NW of Elfin Cove, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xtcirg",
+    "fecha_primera_recepcion": "2026-12-01T02:35:57.250322+00:00",
+    "fecha_ultima_observacion": "2026-12-01T02:35:57.250322+00:00"
   }
 }

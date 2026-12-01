@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-01T02:31:40.453276+00:00",
+  "actualizado_utc": "2026-12-01T02:35:57.250322+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 151,
   "actualizacion_minutos": 5,
   "igp": 151,
   "emsc": 2301,
-  "usgs": 622,
-  "duplicados_eliminados": 555,
-  "eventos_publicados": 2519,
-  "evento_mas_reciente_utc": "2026-12-01T02:23:48+00:00",
+  "usgs": 623,
+  "duplicados_eliminados": 554,
+  "eventos_publicados": 2521,
+  "evento_mas_reciente_utc": "2026-12-01T02:30:32.138000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 23,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-11-29T05:02:07+00:00",
-      "antiguedad_evento_mas_reciente_min": 2729.6
+      "antiguedad_evento_mas_reciente_min": 2733.8
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -27,16 +27,16 @@
       "eventos_recibidos": 2302,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-01T02:23:48+00:00",
-      "antiguedad_evento_mas_reciente_min": 7.9
+      "antiguedad_evento_mas_reciente_min": 12.2
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 622,
-      "eventos_recibidos": 623,
+      "eventos_validos": 623,
+      "eventos_recibidos": 624,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-01T01:31:58.936000+00:00",
-      "antiguedad_evento_mas_reciente_min": 59.7
+      "evento_mas_reciente_utc": "2026-12-01T02:30:32.138000+00:00",
+      "antiguedad_evento_mas_reciente_min": 5.4
     }
   },
   "ultimo_evento": {
@@ -65,24 +65,24 @@
       "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261201_0000020"
     },
     "usgs": {
-      "id": "us6000uepy",
-      "fecha_hora_utc": "2026-12-01T01:31:58.936000+00:00",
-      "magnitud": 4.6,
-      "profundidad_km": 128.8,
-      "latitud": -18.9213,
-      "longitud": -69.0538,
+      "id": "aka2026xtcirg",
+      "fecha_hora_utc": "2026-12-01T02:30:32.138000+00:00",
+      "magnitud": 2.9,
+      "profundidad_km": 5.0,
+      "latitud": 58.732,
+      "longitud": -137.559,
       "pais": "",
-      "ciudad_referencia": "58 km NE of Camiña, Chile",
+      "ciudad_referencia": "92 km NW of Elfin Cove, Alaska",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uepy"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xtcirg"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-01T02:31:40.453276+00:00"
+    "hora_consulta_utc": "2026-12-01T02:35:57.250322+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-01T02:31:40.453276+00:00",
-  "combined_after_dedup": 2519
+  "updated_utc": "2026-12-01T02:35:57.250322+00:00",
+  "combined_after_dedup": 2521
 }
