@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-01T10:16:28.339587+00:00",
+  "actualizado_utc": "2026-12-01T10:21:26.436793+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 151,
   "actualizacion_minutos": 5,
@@ -9,7 +9,7 @@
   "usgs": 646,
   "duplicados_eliminados": 574,
   "eventos_publicados": 2529,
-  "evento_mas_reciente_utc": "2026-12-01T10:08:05+00:00",
+  "evento_mas_reciente_utc": "2026-12-01T10:14:03+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 22,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-11-29T05:02:07+00:00",
-      "antiguedad_evento_mas_reciente_min": 3194.4
+      "antiguedad_evento_mas_reciente_min": 3199.3
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,8 +26,8 @@
       "eventos_validos": 2306,
       "eventos_recibidos": 2307,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-01T10:08:05+00:00",
-      "antiguedad_evento_mas_reciente_min": 8.4
+      "evento_mas_reciente_utc": "2026-12-01T10:14:03+00:00",
+      "antiguedad_evento_mas_reciente_min": 7.4
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 647,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-01T09:26:47.046000+00:00",
-      "antiguedad_evento_mas_reciente_min": 49.7
+      "antiguedad_evento_mas_reciente_min": 54.7
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-841"
     },
     "emsc": {
-      "id": "20261201_0000126",
-      "fecha_hora_utc": "2026-12-01T10:08:05+00:00",
-      "magnitud": 3.6,
-      "profundidad_km": 5.0,
-      "latitud": 7.4969,
-      "longitud": -80.5721,
+      "id": "20261201_0000127",
+      "fecha_hora_utc": "2026-12-01T10:14:03+00:00",
+      "magnitud": 2.8,
+      "profundidad_km": 99.7,
+      "latitud": -35.7,
+      "longitud": -71.09,
       "pais": "",
-      "ciudad_referencia": "PANAMA",
+      "ciudad_referencia": "MAULE, CHILE",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261201_0000126"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261201_0000127"
     },
     "usgs": {
       "id": "us6000uesn",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-01T10:16:28.339587+00:00"
+    "hora_consulta_utc": "2026-12-01T10:21:26.436793+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-01T10:16:28.339587+00:00",
+  "updated_utc": "2026-12-01T10:21:26.436793+00:00",
   "combined_after_dedup": 2529
 }
