@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-01T16:06:38.411251+00:00",
+  "actualizado_utc": "2026-12-01T16:11:24.464865+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 151,
   "actualizacion_minutos": 5,
   "igp": 151,
   "emsc": 2307,
-  "usgs": 646,
+  "usgs": 647,
   "duplicados_eliminados": 575,
-  "eventos_publicados": 2529,
-  "evento_mas_reciente_utc": "2026-12-01T15:54:03+00:00",
+  "eventos_publicados": 2530,
+  "evento_mas_reciente_utc": "2026-12-01T15:59:41.229000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 21,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-11-29T05:02:07+00:00",
-      "antiguedad_evento_mas_reciente_min": 3544.5
+      "antiguedad_evento_mas_reciente_min": 3549.3
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -27,16 +27,16 @@
       "eventos_recibidos": 2308,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-01T15:54:03+00:00",
-      "antiguedad_evento_mas_reciente_min": 12.6
+      "antiguedad_evento_mas_reciente_min": 17.4
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 646,
-      "eventos_recibidos": 646,
+      "eventos_validos": 647,
+      "eventos_recibidos": 647,
       "invalidos_rechazados": 0,
-      "evento_mas_reciente_utc": "2026-12-01T15:27:37.477000+00:00",
-      "antiguedad_evento_mas_reciente_min": 39.0
+      "evento_mas_reciente_utc": "2026-12-01T15:59:41.229000+00:00",
+      "antiguedad_evento_mas_reciente_min": 11.7
     }
   },
   "ultimo_evento": {
@@ -65,24 +65,24 @@
       "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261201_0000220"
     },
     "usgs": {
-      "id": "aka2026xucgdc",
-      "fecha_hora_utc": "2026-12-01T15:27:37.477000+00:00",
-      "magnitud": 3.2,
-      "profundidad_km": 113.1,
-      "latitud": 63.666,
-      "longitud": -149.346,
+      "id": "aka2026xudhwo",
+      "fecha_hora_utc": "2026-12-01T15:59:41.229000+00:00",
+      "magnitud": 5.1,
+      "profundidad_km": 1.7,
+      "latitud": 51.833,
+      "longitud": 177.407,
       "pais": "",
-      "ciudad_referencia": "22 km WSW of Denali Park, Alaska",
+      "ciudad_referencia": "Rat Islands, Aleutian Islands, Alaska",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xucgdc"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xudhwo"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-01T16:06:38.411251+00:00"
+    "hora_consulta_utc": "2026-12-01T16:11:24.464865+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-01T16:06:38.411251+00:00",
-  "combined_after_dedup": 2529
+  "updated_utc": "2026-12-01T16:11:24.464865+00:00",
+  "combined_after_dedup": 2530
 }
