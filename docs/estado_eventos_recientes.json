@@ -112207,7 +112207,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-841",
     "fecha_primera_recepcion": "2026-11-29T10:21:32.708647+00:00",
-    "fecha_ultima_observacion": "2026-12-01T12:21:05.215172+00:00"
+    "fecha_ultima_observacion": "2026-12-01T12:26:22.973902+00:00"
   },
   "EMSC:20261129_0000137": {
     "id": "20261129_0000137",
@@ -116355,17 +116355,17 @@
   },
   "EMSC:20261201_0000158": {
     "id": "20261201_0000158",
-    "fecha_hora_utc": "2026-12-01T12:11:40.903000+00:00",
+    "fecha_hora_utc": "2026-12-01T12:11:40.015529+00:00",
     "magnitud": 2.9,
-    "profundidad_km": 5.1,
-    "latitud": 32.0058,
-    "longitud": -103.2747,
+    "profundidad_km": 7.3,
+    "latitud": 32.028,
+    "longitud": -103.278,
     "pais": "",
     "ciudad_referencia": "NEW MEXICO",
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261201_0000158",
     "fecha_primera_recepcion": "2026-12-01T12:21:05.215172+00:00",
-    "fecha_ultima_observacion": "2026-12-01T12:21:05.215172+00:00"
+    "fecha_ultima_observacion": "2026-12-01T12:26:22.973902+00:00"
   },
   "USGS:us6000ueti": {
     "id": "us6000ueti",
@@ -116380,5 +116380,19 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueti",
     "fecha_primera_recepcion": "2026-12-01T12:21:05.215172+00:00",
     "fecha_ultima_observacion": "2026-12-01T12:21:05.215172+00:00"
+  },
+  "USGS:tx2026xqaubj": {
+    "id": "tx2026xqaubj",
+    "fecha_hora_utc": "2026-12-01T12:11:40.015000+00:00",
+    "magnitud": 2.8,
+    "profundidad_km": 7.3175,
+    "latitud": 32.028,
+    "longitud": -103.278,
+    "pais": "",
+    "ciudad_referencia": "12 km SW of Jal, New Mexico",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026xqaubj",
+    "fecha_primera_recepcion": "2026-12-01T12:26:22.973902+00:00",
+    "fecha_ultima_observacion": "2026-12-01T12:26:22.973902+00:00"
   }
 }
