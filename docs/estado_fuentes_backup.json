@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-01T15:31:25.788626+00:00",
+  "actualizado_utc": "2026-12-01T15:36:41.214741+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 151,
   "actualizacion_minutos": 5,
   "igp": 151,
-  "emsc": 2309,
+  "emsc": 2310,
   "usgs": 648,
   "duplicados_eliminados": 577,
-  "eventos_publicados": 2531,
-  "evento_mas_reciente_utc": "2026-12-01T15:27:37.503839+00:00",
+  "eventos_publicados": 2532,
+  "evento_mas_reciente_utc": "2026-12-01T15:27:37.477430+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 21,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-11-29T05:02:07+00:00",
-      "antiguedad_evento_mas_reciente_min": 3509.3
+      "antiguedad_evento_mas_reciente_min": 3514.6
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2309,
-      "eventos_recibidos": 2310,
+      "eventos_validos": 2310,
+      "eventos_recibidos": 2311,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-01T15:27:37.503839+00:00",
-      "antiguedad_evento_mas_reciente_min": 3.8
+      "evento_mas_reciente_utc": "2026-12-01T15:27:37.477430+00:00",
+      "antiguedad_evento_mas_reciente_min": 9.1
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -35,8 +35,8 @@
       "eventos_validos": 648,
       "eventos_recibidos": 649,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-01T15:27:37.503000+00:00",
-      "antiguedad_evento_mas_reciente_min": 3.8
+      "evento_mas_reciente_utc": "2026-12-01T15:27:37.477000+00:00",
+      "antiguedad_evento_mas_reciente_min": 9.1
     }
   },
   "ultimo_evento": {
@@ -54,11 +54,11 @@
     },
     "emsc": {
       "id": "20261201_0000213",
-      "fecha_hora_utc": "2026-12-01T15:27:37.503839+00:00",
-      "magnitud": 3.1,
-      "profundidad_km": 112.7,
-      "latitud": 63.667,
-      "longitud": -149.351,
+      "fecha_hora_utc": "2026-12-01T15:27:37.477430+00:00",
+      "magnitud": 3.2,
+      "profundidad_km": 113.1,
+      "latitud": 63.666,
+      "longitud": -149.346,
       "pais": "",
       "ciudad_referencia": "CENTRAL ALASKA",
       "fuente": "EMSC",
@@ -66,11 +66,11 @@
     },
     "usgs": {
       "id": "aka2026xucgdc",
-      "fecha_hora_utc": "2026-12-01T15:27:37.503000+00:00",
-      "magnitud": 3.1,
-      "profundidad_km": 112.7,
-      "latitud": 63.667,
-      "longitud": -149.351,
+      "fecha_hora_utc": "2026-12-01T15:27:37.477000+00:00",
+      "magnitud": 3.2,
+      "profundidad_km": 113.1,
+      "latitud": 63.666,
+      "longitud": -149.346,
       "pais": "",
       "ciudad_referencia": "22 km WSW of Denali Park, Alaska",
       "fuente": "USGS",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-01T15:31:25.788626+00:00"
+    "hora_consulta_utc": "2026-12-01T15:36:41.214741+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-01T15:31:25.788626+00:00",
-  "combined_after_dedup": 2531
+  "updated_utc": "2026-12-01T15:36:41.214741+00:00",
+  "combined_after_dedup": 2532
 }
