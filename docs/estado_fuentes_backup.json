@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-01T07:56:04.244420+00:00",
+  "actualizado_utc": "2026-12-01T08:01:19.837082+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 151,
   "actualizacion_minutos": 5,
   "igp": 151,
-  "emsc": 2314,
+  "emsc": 2313,
   "usgs": 645,
   "duplicados_eliminados": 574,
-  "eventos_publicados": 2536,
-  "evento_mas_reciente_utc": "2026-12-01T07:20:49.650000+00:00",
+  "eventos_publicados": 2535,
+  "evento_mas_reciente_utc": "2026-12-01T07:54:00+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 22,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-11-29T05:02:07+00:00",
-      "antiguedad_evento_mas_reciente_min": 3054.0
+      "antiguedad_evento_mas_reciente_min": 3059.2
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2314,
-      "eventos_recibidos": 2315,
+      "eventos_validos": 2313,
+      "eventos_recibidos": 2314,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-01T07:20:49.650000+00:00",
-      "antiguedad_evento_mas_reciente_min": 35.2
+      "evento_mas_reciente_utc": "2026-12-01T07:54:00+00:00",
+      "antiguedad_evento_mas_reciente_min": 7.3
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 646,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-01T07:04:52.204000+00:00",
-      "antiguedad_evento_mas_reciente_min": 51.2
+      "antiguedad_evento_mas_reciente_min": 56.5
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-841"
     },
     "emsc": {
-      "id": "20261201_0000096",
-      "fecha_hora_utc": "2026-12-01T07:20:49.650000+00:00",
-      "magnitud": 4.9,
-      "profundidad_km": 10.0,
-      "latitud": -9.1558,
-      "longitud": 125.3766,
+      "id": "20261201_0000098",
+      "fecha_hora_utc": "2026-12-01T07:54:00+00:00",
+      "magnitud": 2.9,
+      "profundidad_km": 84.0,
+      "latitud": 10.616,
+      "longitud": -85.166,
       "pais": "",
-      "ciudad_referencia": "EAST TIMOR REGION",
+      "ciudad_referencia": "COSTA RICA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261201_0000096"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261201_0000098"
     },
     "usgs": {
       "id": "tx2026xpqqbu",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-01T07:56:04.244420+00:00"
+    "hora_consulta_utc": "2026-12-01T08:01:19.837082+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-01T07:56:04.244420+00:00",
-  "combined_after_dedup": 2536
+  "updated_utc": "2026-12-01T08:01:19.837082+00:00",
+  "combined_after_dedup": 2535
 }
