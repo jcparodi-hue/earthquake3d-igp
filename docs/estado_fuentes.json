@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-01T10:06:41.995290+00:00",
+  "actualizado_utc": "2026-12-01T10:11:43.539040+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 151,
   "actualizacion_minutos": 5,
   "igp": 151,
-  "emsc": 2306,
-  "usgs": 648,
-  "duplicados_eliminados": 576,
-  "eventos_publicados": 2529,
-  "evento_mas_reciente_utc": "2026-12-01T09:56:32.730000+00:00",
+  "emsc": 2304,
+  "usgs": 646,
+  "duplicados_eliminados": 574,
+  "eventos_publicados": 2527,
+  "evento_mas_reciente_utc": "2026-12-01T09:56:32.390000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 22,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-11-29T05:02:07+00:00",
-      "antiguedad_evento_mas_reciente_min": 3184.6
+      "antiguedad_evento_mas_reciente_min": 3189.6
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2306,
-      "eventos_recibidos": 2307,
+      "eventos_validos": 2304,
+      "eventos_recibidos": 2305,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-01T09:56:32.730000+00:00",
-      "antiguedad_evento_mas_reciente_min": 10.2
+      "evento_mas_reciente_utc": "2026-12-01T09:56:32.390000+00:00",
+      "antiguedad_evento_mas_reciente_min": 15.2
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 648,
-      "eventos_recibidos": 649,
+      "eventos_validos": 646,
+      "eventos_recibidos": 647,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-01T09:26:47.046000+00:00",
-      "antiguedad_evento_mas_reciente_min": 39.9
+      "antiguedad_evento_mas_reciente_min": 44.9
     }
   },
   "ultimo_evento": {
@@ -54,11 +54,11 @@
     },
     "emsc": {
       "id": "20261201_0000124",
-      "fecha_hora_utc": "2026-12-01T09:56:32.730000+00:00",
-      "magnitud": 5.1,
+      "fecha_hora_utc": "2026-12-01T09:56:32.390000+00:00",
+      "magnitud": 4.9,
       "profundidad_km": 35.0,
-      "latitud": 33.5319,
-      "longitud": 46.8555,
+      "latitud": 33.5066,
+      "longitud": 46.817,
       "pais": "",
       "ciudad_referencia": "IRAN-IRAQ BORDER REGION",
       "fuente": "EMSC",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-01T10:06:41.995290+00:00"
+    "hora_consulta_utc": "2026-12-01T10:11:43.539040+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-01T10:06:41.995290+00:00",
-  "combined_after_dedup": 2529
+  "updated_utc": "2026-12-01T10:11:43.539040+00:00",
+  "combined_after_dedup": 2527
 }
