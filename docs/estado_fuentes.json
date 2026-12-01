@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-01T14:16:24.580729+00:00",
+  "actualizado_utc": "2026-12-01T14:21:50.760186+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 151,
   "actualizacion_minutos": 5,
   "igp": 151,
-  "emsc": 2298,
+  "emsc": 2297,
   "usgs": 648,
   "duplicados_eliminados": 576,
-  "eventos_publicados": 2521,
-  "evento_mas_reciente_utc": "2026-12-01T13:42:30+00:00",
+  "eventos_publicados": 2520,
+  "evento_mas_reciente_utc": "2026-12-01T14:11:51+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 21,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-11-29T05:02:07+00:00",
-      "antiguedad_evento_mas_reciente_min": 3434.3
+      "antiguedad_evento_mas_reciente_min": 3439.7
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2298,
-      "eventos_recibidos": 2299,
+      "eventos_validos": 2297,
+      "eventos_recibidos": 2298,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-01T13:42:30+00:00",
-      "antiguedad_evento_mas_reciente_min": 33.9
+      "evento_mas_reciente_utc": "2026-12-01T14:11:51+00:00",
+      "antiguedad_evento_mas_reciente_min": 10.0
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 649,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-01T12:11:40.015000+00:00",
-      "antiguedad_evento_mas_reciente_min": 124.7
+      "antiguedad_evento_mas_reciente_min": 130.2
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-841"
     },
     "emsc": {
-      "id": "20261201_0000175",
-      "fecha_hora_utc": "2026-12-01T13:42:30+00:00",
-      "magnitud": 3.5,
-      "profundidad_km": 226.0,
-      "latitud": 11.9969,
-      "longitud": -83.3499,
+      "id": "20261201_0000184",
+      "fecha_hora_utc": "2026-12-01T14:11:51+00:00",
+      "magnitud": 2.8,
+      "profundidad_km": 20.0,
+      "latitud": 1.65,
+      "longitud": 126.55,
       "pais": "",
-      "ciudad_referencia": "NICARAGUA",
+      "ciudad_referencia": "MOLUCCA SEA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261201_0000175"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261201_0000184"
     },
     "usgs": {
       "id": "tx2026xqaubj",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-01T14:16:24.580729+00:00"
+    "hora_consulta_utc": "2026-12-01T14:21:50.760186+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-01T14:16:24.580729+00:00",
-  "combined_after_dedup": 2521
+  "updated_utc": "2026-12-01T14:21:50.760186+00:00",
+  "combined_after_dedup": 2520
 }
