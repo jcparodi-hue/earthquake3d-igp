@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-01T23:36:54.016861+00:00",
+  "actualizado_utc": "2026-12-01T23:41:22.834649+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 151,
   "actualizacion_minutos": 5,
@@ -9,7 +9,7 @@
   "usgs": 676,
   "duplicados_eliminados": 610,
   "eventos_publicados": 2545,
-  "evento_mas_reciente_utc": "2026-12-01T22:56:50+00:00",
+  "evento_mas_reciente_utc": "2026-12-01T23:32:15+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 20,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-11-29T05:02:07+00:00",
-      "antiguedad_evento_mas_reciente_min": 3994.8
+      "antiguedad_evento_mas_reciente_min": 3999.3
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,8 +26,8 @@
       "eventos_validos": 2328,
       "eventos_recibidos": 2329,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-01T22:56:50+00:00",
-      "antiguedad_evento_mas_reciente_min": 40.1
+      "evento_mas_reciente_utc": "2026-12-01T23:32:15+00:00",
+      "antiguedad_evento_mas_reciente_min": 9.1
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 676,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-01T22:52:56.280000+00:00",
-      "antiguedad_evento_mas_reciente_min": 44.0
+      "antiguedad_evento_mas_reciente_min": 48.4
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-841"
     },
     "emsc": {
-      "id": "20261201_0000320",
-      "fecha_hora_utc": "2026-12-01T22:56:50+00:00",
-      "magnitud": 4.1,
-      "profundidad_km": 316.0,
-      "latitud": -6.8,
-      "longitud": 128.43,
+      "id": "20261201_0000325",
+      "fecha_hora_utc": "2026-12-01T23:32:15+00:00",
+      "magnitud": 3.7,
+      "profundidad_km": 188.6,
+      "latitud": -22.25,
+      "longitud": -67.69,
       "pais": "",
-      "ciudad_referencia": "BANDA SEA",
+      "ciudad_referencia": "POTOSI, BOLIVIA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261201_0000320"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261201_0000325"
     },
     "usgs": {
       "id": "ci41584152",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-01T23:36:54.016861+00:00"
+    "hora_consulta_utc": "2026-12-01T23:41:22.834649+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-01T23:36:54.016861+00:00",
+  "updated_utc": "2026-12-01T23:41:22.834649+00:00",
   "combined_after_dedup": 2545
 }
