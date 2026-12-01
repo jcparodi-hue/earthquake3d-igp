@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-01T22:31:09.596761+00:00",
+  "actualizado_utc": "2026-12-01T22:36:05.674551+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 151,
   "actualizacion_minutos": 5,
   "igp": 151,
   "emsc": 2333,
-  "usgs": 674,
-  "duplicados_eliminados": 608,
+  "usgs": 675,
+  "duplicados_eliminados": 609,
   "eventos_publicados": 2550,
-  "evento_mas_reciente_utc": "2026-12-01T22:02:46+00:00",
+  "evento_mas_reciente_utc": "2026-12-01T22:25:16.709156+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 20,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-11-29T05:02:07+00:00",
-      "antiguedad_evento_mas_reciente_min": 3929.0
+      "antiguedad_evento_mas_reciente_min": 3934.0
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,17 +26,17 @@
       "eventos_validos": 2333,
       "eventos_recibidos": 2334,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-01T22:02:46+00:00",
-      "antiguedad_evento_mas_reciente_min": 28.4
+      "evento_mas_reciente_utc": "2026-12-01T22:25:16.709156+00:00",
+      "antiguedad_evento_mas_reciente_min": 10.8
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 674,
-      "eventos_recibidos": 674,
+      "eventos_validos": 675,
+      "eventos_recibidos": 675,
       "invalidos_rechazados": 0,
-      "evento_mas_reciente_utc": "2026-12-01T18:45:48.021000+00:00",
-      "antiguedad_evento_mas_reciente_min": 225.4
+      "evento_mas_reciente_utc": "2026-12-01T22:25:16.709000+00:00",
+      "antiguedad_evento_mas_reciente_min": 10.8
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-841"
     },
     "emsc": {
-      "id": "20261201_0000309",
-      "fecha_hora_utc": "2026-12-01T22:02:46+00:00",
-      "magnitud": 2.5,
-      "profundidad_km": 10.0,
-      "latitud": -8.3,
-      "longitud": 120.51,
+      "id": "20261201_0000312",
+      "fecha_hora_utc": "2026-12-01T22:25:16.709156+00:00",
+      "magnitud": 3.9,
+      "profundidad_km": 1.8,
+      "latitud": 51.506,
+      "longitud": 176.991,
       "pais": "",
-      "ciudad_referencia": "FLORES REGION, INDONESIA",
+      "ciudad_referencia": "RAT ISLANDS, ALEUTIAN ISLANDS",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261201_0000309"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261201_0000312"
     },
     "usgs": {
-      "id": "us6000uevw",
-      "fecha_hora_utc": "2026-12-01T18:45:48.021000+00:00",
-      "magnitud": 4.1,
-      "profundidad_km": 38.456,
-      "latitud": 51.3852,
-      "longitud": -176.5381,
+      "id": "aka2026xuqegv",
+      "fecha_hora_utc": "2026-12-01T22:25:16.709000+00:00",
+      "magnitud": 3.9,
+      "profundidad_km": 1.8,
+      "latitud": 51.506,
+      "longitud": 176.991,
       "pais": "",
-      "ciudad_referencia": "54 km S of Adak, Alaska",
+      "ciudad_referencia": "299 km ESE of Attu Station, Alaska",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uevw"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuqegv"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-01T22:31:09.596761+00:00"
+    "hora_consulta_utc": "2026-12-01T22:36:05.674551+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-01T22:31:09.596761+00:00",
+  "updated_utc": "2026-12-01T22:36:05.674551+00:00",
   "combined_after_dedup": 2550
 }

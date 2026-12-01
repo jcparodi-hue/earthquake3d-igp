@@ -112207,7 +112207,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-841",
     "fecha_primera_recepcion": "2026-11-29T10:21:32.708647+00:00",
-    "fecha_ultima_observacion": "2026-12-01T22:31:09.596761+00:00"
+    "fecha_ultima_observacion": "2026-12-01T22:36:05.674551+00:00"
   },
   "EMSC:20261129_0000137": {
     "id": "20261129_0000137",
@@ -117066,5 +117066,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261201_0000309",
     "fecha_primera_recepcion": "2026-12-01T22:16:06.846776+00:00",
     "fecha_ultima_observacion": "2026-12-01T22:31:09.596761+00:00"
+  },
+  "EMSC:20261201_0000312": {
+    "id": "20261201_0000312",
+    "fecha_hora_utc": "2026-12-01T22:25:16.709156+00:00",
+    "magnitud": 3.9,
+    "profundidad_km": 1.8,
+    "latitud": 51.506,
+    "longitud": 176.991,
+    "pais": "",
+    "ciudad_referencia": "RAT ISLANDS, ALEUTIAN ISLANDS",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261201_0000312",
+    "fecha_primera_recepcion": "2026-12-01T22:36:05.674551+00:00",
+    "fecha_ultima_observacion": "2026-12-01T22:36:05.674551+00:00"
+  },
+  "USGS:aka2026xuqegv": {
+    "id": "aka2026xuqegv",
+    "fecha_hora_utc": "2026-12-01T22:25:16.709000+00:00",
+    "magnitud": 3.9,
+    "profundidad_km": 1.8,
+    "latitud": 51.506,
+    "longitud": 176.991,
+    "pais": "",
+    "ciudad_referencia": "299 km ESE of Attu Station, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuqegv",
+    "fecha_primera_recepcion": "2026-12-01T22:36:05.674551+00:00",
+    "fecha_ultima_observacion": "2026-12-01T22:36:05.674551+00:00"
   }
 }
