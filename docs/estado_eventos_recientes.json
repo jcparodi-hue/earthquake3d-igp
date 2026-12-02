@@ -117933,7 +117933,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-842",
     "fecha_primera_recepcion": "2026-12-02T08:56:11.759306+00:00",
-    "fecha_ultima_observacion": "2026-12-02T11:21:06.934268+00:00"
+    "fecha_ultima_observacion": "2026-12-02T11:26:19.141703+00:00"
   },
   "EMSC:20261202_0000126": {
     "id": "20261202_0000126",
@@ -118101,6 +118101,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261202_0000156",
     "fecha_primera_recepcion": "2026-12-02T11:16:27.239820+00:00",
-    "fecha_ultima_observacion": "2026-12-02T11:21:06.934268+00:00"
+    "fecha_ultima_observacion": "2026-12-02T11:26:19.141703+00:00"
+  },
+  "USGS:us6000uf17": {
+    "id": "us6000uf17",
+    "fecha_hora_utc": "2026-12-02T11:07:30.222000+00:00",
+    "magnitud": 5.2,
+    "profundidad_km": 72.111,
+    "latitud": 50.3578,
+    "longitud": 156.4191,
+    "pais": "",
+    "ciudad_referencia": "40 km SSE of Severo-Kuril’sk, Russia",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf17",
+    "fecha_primera_recepcion": "2026-12-02T11:26:19.141703+00:00",
+    "fecha_ultima_observacion": "2026-12-02T11:26:19.141703+00:00"
   }
 }
