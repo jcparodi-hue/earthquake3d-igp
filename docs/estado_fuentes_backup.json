@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-02T00:30:02.843088+00:00",
+  "actualizado_utc": "2026-12-02T00:31:32.553008+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 151,
   "actualizacion_minutos": 5,
   "igp": 151,
   "emsc": 2332,
-  "usgs": 681,
+  "usgs": 682,
   "duplicados_eliminados": 614,
-  "eventos_publicados": 2550,
-  "evento_mas_reciente_utc": "2026-12-02T00:20:18.600000+00:00",
+  "eventos_publicados": 2551,
+  "evento_mas_reciente_utc": "2026-12-02T00:26:01.085000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 20,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-11-29T05:02:07+00:00",
-      "antiguedad_evento_mas_reciente_min": 4047.9
+      "antiguedad_evento_mas_reciente_min": 4049.4
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -27,16 +27,16 @@
       "eventos_recibidos": 2333,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-02T00:20:18.600000+00:00",
-      "antiguedad_evento_mas_reciente_min": 9.7
+      "antiguedad_evento_mas_reciente_min": 11.2
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 681,
-      "eventos_recibidos": 681,
+      "eventos_validos": 682,
+      "eventos_recibidos": 682,
       "invalidos_rechazados": 0,
-      "evento_mas_reciente_utc": "2026-12-02T00:20:18.600000+00:00",
-      "antiguedad_evento_mas_reciente_min": 9.7
+      "evento_mas_reciente_utc": "2026-12-02T00:26:01.085000+00:00",
+      "antiguedad_evento_mas_reciente_min": 5.5
     }
   },
   "ultimo_evento": {
@@ -65,24 +65,24 @@
       "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261202_0000005"
     },
     "usgs": {
-      "id": "nc75472571",
-      "fecha_hora_utc": "2026-12-02T00:20:18.600000+00:00",
-      "magnitud": 2.52,
-      "profundidad_km": 11.8400001525879,
-      "latitud": 35.9821662902832,
-      "longitud": -120.256500244141,
+      "id": "aka2026xuueyh",
+      "fecha_hora_utc": "2026-12-02T00:26:01.085000+00:00",
+      "magnitud": 4.0,
+      "profundidad_km": 12.2,
+      "latitud": 51.88,
+      "longitud": 177.208,
       "pais": "",
-      "ciudad_referencia": "12 km WSW of Avenal, CA",
+      "ciudad_referencia": "294 km ESE of Attu Station, Alaska",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75472571"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuueyh"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-02T00:30:02.843088+00:00"
+    "hora_consulta_utc": "2026-12-02T00:31:32.553008+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-02T00:30:02.843088+00:00",
-  "combined_after_dedup": 2550
+  "updated_utc": "2026-12-02T00:31:32.553008+00:00",
+  "combined_after_dedup": 2551
 }
