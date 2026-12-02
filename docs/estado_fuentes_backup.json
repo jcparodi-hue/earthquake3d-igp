@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-02T06:46:41.805018+00:00",
+  "actualizado_utc": "2026-12-02T06:51:07.951787+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 151,
   "actualizacion_minutos": 5,
   "igp": 151,
-  "emsc": 2346,
+  "emsc": 2347,
   "usgs": 694,
   "duplicados_eliminados": 623,
-  "eventos_publicados": 2568,
-  "evento_mas_reciente_utc": "2026-12-02T06:33:38+00:00",
+  "eventos_publicados": 2569,
+  "evento_mas_reciente_utc": "2026-12-02T06:41:36+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 17,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-11-29T05:02:07+00:00",
-      "antiguedad_evento_mas_reciente_min": 4424.6
+      "antiguedad_evento_mas_reciente_min": 4429.0
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2346,
-      "eventos_recibidos": 2346,
+      "eventos_validos": 2347,
+      "eventos_recibidos": 2347,
       "invalidos_rechazados": 0,
-      "evento_mas_reciente_utc": "2026-12-02T06:33:38+00:00",
-      "antiguedad_evento_mas_reciente_min": 13.1
+      "evento_mas_reciente_utc": "2026-12-02T06:41:36+00:00",
+      "antiguedad_evento_mas_reciente_min": 9.5
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 694,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-02T06:28:36.720000+00:00",
-      "antiguedad_evento_mas_reciente_min": 18.1
+      "antiguedad_evento_mas_reciente_min": 22.5
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-841"
     },
     "emsc": {
-      "id": "20261202_0000098",
-      "fecha_hora_utc": "2026-12-02T06:33:38+00:00",
-      "magnitud": 2.9,
-      "profundidad_km": 14.2,
-      "latitud": 25.8829,
-      "longitud": 90.6684,
+      "id": "20261202_0000101",
+      "fecha_hora_utc": "2026-12-02T06:41:36+00:00",
+      "magnitud": 3.0,
+      "profundidad_km": 9.6,
+      "latitud": 39.2277,
+      "longitud": 28.133,
       "pais": "",
-      "ciudad_referencia": "MEGHALAYA, INDIA REGION",
+      "ciudad_referencia": "WESTERN TURKEY",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261202_0000098"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261202_0000101"
     },
     "usgs": {
       "id": "us6000uf01",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-02T06:46:41.805018+00:00"
+    "hora_consulta_utc": "2026-12-02T06:51:07.951787+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-02T06:46:41.805018+00:00",
-  "combined_after_dedup": 2568
+  "updated_utc": "2026-12-02T06:51:07.951787+00:00",
+  "combined_after_dedup": 2569
 }
