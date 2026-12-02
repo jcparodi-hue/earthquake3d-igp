@@ -117933,7 +117933,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-842",
     "fecha_primera_recepcion": "2026-12-02T08:56:11.759306+00:00",
-    "fecha_ultima_observacion": "2026-12-02T18:56:13.975137+00:00"
+    "fecha_ultima_observacion": "2026-12-02T19:01:34.493676+00:00"
   },
   "EMSC:20261202_0000126": {
     "id": "20261202_0000126",
@@ -118662,5 +118662,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261202_0000279",
     "fecha_primera_recepcion": "2026-12-02T18:56:13.975137+00:00",
     "fecha_ultima_observacion": "2026-12-02T18:56:13.975137+00:00"
+  },
+  "EMSC:20261202_0000282": {
+    "id": "20261202_0000282",
+    "fecha_hora_utc": "2026-12-02T18:56:55.970141+00:00",
+    "magnitud": 3.7,
+    "profundidad_km": 226.3,
+    "latitud": -35.4128,
+    "longitud": 178.0911,
+    "pais": "",
+    "ciudad_referencia": "OFF E. COAST OF N. ISLAND, N.Z.",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261202_0000282",
+    "fecha_primera_recepcion": "2026-12-02T19:01:34.493676+00:00",
+    "fecha_ultima_observacion": "2026-12-02T19:01:34.493676+00:00"
+  },
+  "USGS:aka2026xwffwk": {
+    "id": "aka2026xwffwk",
+    "fecha_hora_utc": "2026-12-02T18:56:35.332000+00:00",
+    "magnitud": 2.5,
+    "profundidad_km": 5.0,
+    "latitud": 58.35,
+    "longitud": -151.126,
+    "pais": "",
+    "ciudad_referencia": "93 km ENE of Ouzinkie, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xwffwk",
+    "fecha_primera_recepcion": "2026-12-02T19:01:34.493676+00:00",
+    "fecha_ultima_observacion": "2026-12-02T19:01:34.493676+00:00"
   }
 }
