@@ -117933,7 +117933,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-842",
     "fecha_primera_recepcion": "2026-12-02T08:56:11.759306+00:00",
-    "fecha_ultima_observacion": "2026-12-02T16:11:05.260471+00:00"
+    "fecha_ultima_observacion": "2026-12-02T16:16:43.092216+00:00"
   },
   "EMSC:20261202_0000126": {
     "id": "20261202_0000126",
@@ -118410,5 +118410,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261202_0000226",
     "fecha_primera_recepcion": "2026-12-02T16:06:24.520542+00:00",
     "fecha_ultima_observacion": "2026-12-02T16:11:05.260471+00:00"
+  },
+  "EMSC:20261202_0000231": {
+    "id": "20261202_0000231",
+    "fecha_hora_utc": "2026-12-02T16:09:09+00:00",
+    "magnitud": 3.6,
+    "profundidad_km": 24.1,
+    "latitud": 17.092,
+    "longitud": -61.317,
+    "pais": "",
+    "ciudad_referencia": "ANTIGUA AND BARBUDA REGION",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261202_0000231",
+    "fecha_primera_recepcion": "2026-12-02T16:16:43.092216+00:00",
+    "fecha_ultima_observacion": "2026-12-02T16:16:43.092216+00:00"
+  },
+  "USGS:us6000uf3p": {
+    "id": "us6000uf3p",
+    "fecha_hora_utc": "2026-12-02T15:59:37.071000+00:00",
+    "magnitud": 5.2,
+    "profundidad_km": 35.0,
+    "latitud": 2.9102,
+    "longitud": 127.0155,
+    "pais": "",
+    "ciudad_referencia": "171 km NW of Tobelo, Indonesia",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf3p",
+    "fecha_primera_recepcion": "2026-12-02T16:16:43.092216+00:00",
+    "fecha_ultima_observacion": "2026-12-02T16:16:43.092216+00:00"
   }
 }
