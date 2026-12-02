@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-02T19:26:44.359452+00:00",
+  "actualizado_utc": "2026-12-02T19:31:29.445293+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 152,
   "actualizacion_minutos": 5,
   "igp": 152,
-  "emsc": 2374,
+  "emsc": 2376,
   "usgs": 736,
-  "duplicados_eliminados": 656,
-  "eventos_publicados": 2606,
-  "evento_mas_reciente_utc": "2026-12-02T19:07:31.145000+00:00",
+  "duplicados_eliminados": 657,
+  "eventos_publicados": 2607,
+  "evento_mas_reciente_utc": "2026-12-02T19:19:30+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 18,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-02T01:29:06+00:00",
-      "antiguedad_evento_mas_reciente_min": 1077.6
+      "antiguedad_evento_mas_reciente_min": 1082.4
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2374,
-      "eventos_recibidos": 2375,
+      "eventos_validos": 2376,
+      "eventos_recibidos": 2377,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-02T18:59:10+00:00",
-      "antiguedad_evento_mas_reciente_min": 27.6
+      "evento_mas_reciente_utc": "2026-12-02T19:19:30+00:00",
+      "antiguedad_evento_mas_reciente_min": 12.0
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 737,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-02T19:07:31.145000+00:00",
-      "antiguedad_evento_mas_reciente_min": 19.2
+      "antiguedad_evento_mas_reciente_min": 24.0
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-842"
     },
     "emsc": {
-      "id": "20261202_0000293",
-      "fecha_hora_utc": "2026-12-02T18:59:10+00:00",
-      "magnitud": 2.6,
-      "profundidad_km": 107.8,
-      "latitud": -22.1,
-      "longitud": -68.71,
+      "id": "20261202_0000298",
+      "fecha_hora_utc": "2026-12-02T19:19:30+00:00",
+      "magnitud": 3.5,
+      "profundidad_km": 50.0,
+      "latitud": 35.7,
+      "longitud": 140.7,
       "pais": "",
-      "ciudad_referencia": "ANTOFAGASTA, CHILE",
+      "ciudad_referencia": "NEAR EAST COAST OF HONSHU, JAPAN",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261202_0000293"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261202_0000298"
     },
     "usgs": {
       "id": "aka2026xwfnxq",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-02T19:26:44.359452+00:00"
+    "hora_consulta_utc": "2026-12-02T19:31:29.445293+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-02T19:26:44.359452+00:00",
-  "combined_after_dedup": 2606
+  "updated_utc": "2026-12-02T19:31:29.445293+00:00",
+  "combined_after_dedup": 2607
 }
