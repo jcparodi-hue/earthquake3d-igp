@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-02T18:11:44.697708+00:00",
+  "actualizado_utc": "2026-12-02T18:16:11.868935+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 152,
   "actualizacion_minutos": 5,
   "igp": 152,
-  "emsc": 2362,
+  "emsc": 2363,
   "usgs": 719,
   "duplicados_eliminados": 645,
-  "eventos_publicados": 2588,
-  "evento_mas_reciente_utc": "2026-12-02T17:59:41.468501+00:00",
+  "eventos_publicados": 2589,
+  "evento_mas_reciente_utc": "2026-12-02T17:59:47+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 18,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-02T01:29:06+00:00",
-      "antiguedad_evento_mas_reciente_min": 1002.6
+      "antiguedad_evento_mas_reciente_min": 1007.1
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2362,
-      "eventos_recibidos": 2363,
+      "eventos_validos": 2363,
+      "eventos_recibidos": 2364,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-02T17:59:41.468501+00:00",
-      "antiguedad_evento_mas_reciente_min": 12.1
+      "evento_mas_reciente_utc": "2026-12-02T17:59:47+00:00",
+      "antiguedad_evento_mas_reciente_min": 16.4
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 720,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-02T17:45:12.082000+00:00",
-      "antiguedad_evento_mas_reciente_min": 26.5
+      "antiguedad_evento_mas_reciente_min": 31.0
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-842"
     },
     "emsc": {
-      "id": "20261202_0000266",
-      "fecha_hora_utc": "2026-12-02T17:59:41.468501+00:00",
-      "magnitud": 4.2,
-      "profundidad_km": 66.4,
-      "latitud": -37.3838,
-      "longitud": 177.5754,
+      "id": "20261202_0000270",
+      "fecha_hora_utc": "2026-12-02T17:59:47+00:00",
+      "magnitud": 3.1,
+      "profundidad_km": 12.0,
+      "latitud": 5.65,
+      "longitud": 125.58,
       "pais": "",
-      "ciudad_referencia": "OFF E. COAST OF N. ISLAND, N.Z.",
+      "ciudad_referencia": "MINDANAO, PHILIPPINES",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261202_0000266"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261202_0000270"
     },
     "usgs": {
       "id": "us6000uf4v",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-02T18:11:44.697708+00:00"
+    "hora_consulta_utc": "2026-12-02T18:16:11.868935+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-02T18:11:44.697708+00:00",
-  "combined_after_dedup": 2588
+  "updated_utc": "2026-12-02T18:16:11.868935+00:00",
+  "combined_after_dedup": 2589
 }
