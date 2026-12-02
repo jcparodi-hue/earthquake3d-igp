@@ -112207,7 +112207,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-841",
     "fecha_primera_recepcion": "2026-11-29T10:21:32.708647+00:00",
-    "fecha_ultima_observacion": "2026-12-02T01:06:22.850324+00:00"
+    "fecha_ultima_observacion": "2026-12-02T01:11:00.340452+00:00"
   },
   "EMSC:20261129_0000137": {
     "id": "20261129_0000137",
@@ -117261,7 +117261,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuueyh",
     "fecha_primera_recepcion": "2026-12-02T00:31:32.553008+00:00",
-    "fecha_ultima_observacion": "2026-12-02T01:06:22.850324+00:00"
+    "fecha_ultima_observacion": "2026-12-02T01:11:00.340452+00:00"
   },
   "EMSC:20261202_0000006": {
     "id": "20261202_0000006",
@@ -117290,5 +117290,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261202_0000008",
     "fecha_primera_recepcion": "2026-12-02T01:01:47.199138+00:00",
     "fecha_ultima_observacion": "2026-12-02T01:06:22.850324+00:00"
+  },
+  "EMSC:20261202_0000011": {
+    "id": "20261202_0000011",
+    "fecha_hora_utc": "2026-12-02T00:56:20+00:00",
+    "magnitud": 2.8,
+    "profundidad_km": 10.0,
+    "latitud": 4.12,
+    "longitud": 97.39,
+    "pais": "",
+    "ciudad_referencia": "NORTHERN SUMATRA, INDONESIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261202_0000011",
+    "fecha_primera_recepcion": "2026-12-02T01:11:00.340452+00:00",
+    "fecha_ultima_observacion": "2026-12-02T01:11:00.340452+00:00"
   }
 }
