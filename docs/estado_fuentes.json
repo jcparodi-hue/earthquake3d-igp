@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-02T11:46:42.219246+00:00",
+  "actualizado_utc": "2026-12-02T11:51:21.072920+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 152,
   "actualizacion_minutos": 5,
   "igp": 152,
-  "emsc": 2336,
+  "emsc": 2337,
   "usgs": 696,
   "duplicados_eliminados": 629,
-  "eventos_publicados": 2555,
-  "evento_mas_reciente_utc": "2026-12-02T11:22:54.740000+00:00",
+  "eventos_publicados": 2556,
+  "evento_mas_reciente_utc": "2026-12-02T11:41:58+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 18,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-02T01:29:06+00:00",
-      "antiguedad_evento_mas_reciente_min": 617.6
+      "antiguedad_evento_mas_reciente_min": 622.3
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2336,
-      "eventos_recibidos": 2336,
+      "eventos_validos": 2337,
+      "eventos_recibidos": 2337,
       "invalidos_rechazados": 0,
-      "evento_mas_reciente_utc": "2026-12-02T11:22:54.740000+00:00",
-      "antiguedad_evento_mas_reciente_min": 23.8
+      "evento_mas_reciente_utc": "2026-12-02T11:41:58+00:00",
+      "antiguedad_evento_mas_reciente_min": 9.4
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 697,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-02T11:07:30.222000+00:00",
-      "antiguedad_evento_mas_reciente_min": 39.2
+      "antiguedad_evento_mas_reciente_min": 43.8
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-842"
     },
     "emsc": {
-      "id": "20261202_0000158",
-      "fecha_hora_utc": "2026-12-02T11:22:54.740000+00:00",
-      "magnitud": 2.5,
-      "profundidad_km": 2.2,
-      "latitud": 44.4503,
-      "longitud": 9.7403,
+      "id": "20261202_0000165",
+      "fecha_hora_utc": "2026-12-02T11:41:58+00:00",
+      "magnitud": 2.8,
+      "profundidad_km": 104.8,
+      "latitud": -21.13,
+      "longitud": -68.89,
       "pais": "",
-      "ciudad_referencia": "NORTHERN ITALY",
+      "ciudad_referencia": "TARAPACA, CHILE",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261202_0000158"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261202_0000165"
     },
     "usgs": {
       "id": "us6000uf17",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-02T11:46:42.219246+00:00"
+    "hora_consulta_utc": "2026-12-02T11:51:21.072920+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-02T11:46:42.219246+00:00",
-  "combined_after_dedup": 2555
+  "updated_utc": "2026-12-02T11:51:21.072920+00:00",
+  "combined_after_dedup": 2556
 }
