@@ -1,14 +1,14 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-02T02:36:21.044432+00:00",
+  "actualizado_utc": "2026-12-02T02:41:45.959934+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 151,
   "actualizacion_minutos": 5,
   "igp": 151,
-  "emsc": 2343,
-  "usgs": 686,
-  "duplicados_eliminados": 616,
-  "eventos_publicados": 2564,
+  "emsc": 2344,
+  "usgs": 687,
+  "duplicados_eliminados": 617,
+  "eventos_publicados": 2565,
   "evento_mas_reciente_utc": "2026-12-02T02:24:54+00:00",
   "salud_fuentes": {
     "igp": {
@@ -18,25 +18,25 @@
       "eventos_recibidos": 19,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-11-29T05:02:07+00:00",
-      "antiguedad_evento_mas_reciente_min": 4174.2
+      "antiguedad_evento_mas_reciente_min": 4179.6
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2343,
-      "eventos_recibidos": 2344,
+      "eventos_validos": 2344,
+      "eventos_recibidos": 2345,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-02T02:24:54+00:00",
-      "antiguedad_evento_mas_reciente_min": 11.5
+      "antiguedad_evento_mas_reciente_min": 16.9
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 686,
-      "eventos_recibidos": 686,
+      "eventos_validos": 687,
+      "eventos_recibidos": 687,
       "invalidos_rechazados": 0,
-      "evento_mas_reciente_utc": "2026-12-02T01:52:02.139000+00:00",
-      "antiguedad_evento_mas_reciente_min": 44.3
+      "evento_mas_reciente_utc": "2026-12-02T02:15:29.307000+00:00",
+      "antiguedad_evento_mas_reciente_min": 26.3
     }
   },
   "ultimo_evento": {
@@ -65,24 +65,24 @@
       "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261202_0000028"
     },
     "usgs": {
-      "id": "aka2026xuxbnu",
-      "fecha_hora_utc": "2026-12-02T01:52:02.139000+00:00",
-      "magnitud": 2.5,
-      "profundidad_km": 91.2,
-      "latitud": 62.559,
-      "longitud": -151.297,
+      "id": "us6000ueye",
+      "fecha_hora_utc": "2026-12-02T02:15:29.307000+00:00",
+      "magnitud": 4.5,
+      "profundidad_km": 35.0,
+      "latitud": 51.4991,
+      "longitud": 176.7419,
       "pais": "",
-      "ciudad_referencia": "28 km WNW of Petersville, Alaska",
+      "ciudad_referencia": "285 km ESE of Attu Station, Alaska",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuxbnu"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueye"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-02T02:36:21.044432+00:00"
+    "hora_consulta_utc": "2026-12-02T02:41:45.959934+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-02T02:36:21.044432+00:00",
-  "combined_after_dedup": 2564
+  "updated_utc": "2026-12-02T02:41:45.959934+00:00",
+  "combined_after_dedup": 2565
 }
