@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-02T20:16:07.055846+00:00",
+  "actualizado_utc": "2026-12-02T20:21:28.253273+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 152,
   "actualizacion_minutos": 5,
@@ -9,7 +9,7 @@
   "usgs": 741,
   "duplicados_eliminados": 659,
   "eventos_publicados": 2609,
-  "evento_mas_reciente_utc": "2026-12-02T20:07:16.250000+00:00",
+  "evento_mas_reciente_utc": "2026-12-02T20:07:16.350000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 18,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-02T01:29:06+00:00",
-      "antiguedad_evento_mas_reciente_min": 1127.0
+      "antiguedad_evento_mas_reciente_min": 1132.4
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,8 +26,8 @@
       "eventos_validos": 2375,
       "eventos_recibidos": 2376,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-02T20:07:16.250000+00:00",
-      "antiguedad_evento_mas_reciente_min": 8.8
+      "evento_mas_reciente_utc": "2026-12-02T20:07:16.350000+00:00",
+      "antiguedad_evento_mas_reciente_min": 14.2
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 742,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-02T19:07:31.145000+00:00",
-      "antiguedad_evento_mas_reciente_min": 68.6
+      "antiguedad_evento_mas_reciente_min": 74.0
     }
   },
   "ultimo_evento": {
@@ -54,11 +54,11 @@
     },
     "emsc": {
       "id": "20261202_0000310",
-      "fecha_hora_utc": "2026-12-02T20:07:16.250000+00:00",
+      "fecha_hora_utc": "2026-12-02T20:07:16.350000+00:00",
       "magnitud": 5.2,
       "profundidad_km": 51.0,
-      "latitud": 2.9433,
-      "longitud": 126.7756,
+      "latitud": 2.9125,
+      "longitud": 126.7676,
       "pais": "",
       "ciudad_referencia": "MOLUCCA SEA",
       "fuente": "EMSC",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-02T20:16:07.055846+00:00"
+    "hora_consulta_utc": "2026-12-02T20:21:28.253273+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-02T20:16:07.055846+00:00",
+  "updated_utc": "2026-12-02T20:21:28.253273+00:00",
   "combined_after_dedup": 2609
 }
