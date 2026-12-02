@@ -112207,7 +112207,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-841",
     "fecha_primera_recepcion": "2026-11-29T10:21:32.708647+00:00",
-    "fecha_ultima_observacion": "2026-12-02T04:06:22.646596+00:00"
+    "fecha_ultima_observacion": "2026-12-02T04:11:41.661638+00:00"
   },
   "EMSC:20261129_0000137": {
     "id": "20261129_0000137",
@@ -117527,6 +117527,20 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueyv",
     "fecha_primera_recepcion": "2026-12-02T03:52:01.201350+00:00",
-    "fecha_ultima_observacion": "2026-12-02T04:06:22.646596+00:00"
+    "fecha_ultima_observacion": "2026-12-02T04:11:41.661638+00:00"
+  },
+  "EMSC:20261202_0000060": {
+    "id": "20261202_0000060",
+    "fecha_hora_utc": "2026-12-02T04:06:10+00:00",
+    "magnitud": 2.5,
+    "profundidad_km": 103.7,
+    "latitud": -21.08,
+    "longitud": -69.09,
+    "pais": "",
+    "ciudad_referencia": "TARAPACA, CHILE",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261202_0000060",
+    "fecha_primera_recepcion": "2026-12-02T04:11:41.661638+00:00",
+    "fecha_ultima_observacion": "2026-12-02T04:11:41.661638+00:00"
   }
 }
