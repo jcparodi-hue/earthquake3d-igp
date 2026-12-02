@@ -112207,7 +112207,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-841",
     "fecha_primera_recepcion": "2026-11-29T10:21:32.708647+00:00",
-    "fecha_ultima_observacion": "2026-12-02T03:16:43.026530+00:00"
+    "fecha_ultima_observacion": "2026-12-02T03:21:41.952296+00:00"
   },
   "EMSC:20261129_0000137": {
     "id": "20261129_0000137",
@@ -117458,5 +117458,33 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh",
     "fecha_primera_recepcion": "2026-12-02T03:01:14.529324+00:00",
     "fecha_ultima_observacion": "2026-12-02T03:16:43.026530+00:00"
+  },
+  "EMSC:20261202_0000041": {
+    "id": "20261202_0000041",
+    "fecha_hora_utc": "2026-12-02T02:58:31.877000+00:00",
+    "magnitud": 4.6,
+    "profundidad_km": 79.8,
+    "latitud": 45.357,
+    "longitud": 149.7926,
+    "pais": "",
+    "ciudad_referencia": "KURIL ISLANDS",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261202_0000041",
+    "fecha_primera_recepcion": "2026-12-02T03:21:41.952296+00:00",
+    "fecha_ultima_observacion": "2026-12-02T03:21:41.952296+00:00"
+  },
+  "USGS:us6000ueys": {
+    "id": "us6000ueys",
+    "fecha_hora_utc": "2026-12-02T02:58:31.877000+00:00",
+    "magnitud": 4.6,
+    "profundidad_km": 79.83,
+    "latitud": 45.357,
+    "longitud": 149.7926,
+    "pais": "",
+    "ciudad_referencia": "150 km E of Kuril’sk, Russia",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueys",
+    "fecha_primera_recepcion": "2026-12-02T03:21:41.952296+00:00",
+    "fecha_ultima_observacion": "2026-12-02T03:21:41.952296+00:00"
   }
 }
