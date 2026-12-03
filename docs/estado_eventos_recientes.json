@@ -119865,7 +119865,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-843",
     "fecha_primera_recepcion": "2026-12-03T10:56:24.769916+00:00",
-    "fecha_ultima_observacion": "2026-12-03T13:41:33.545580+00:00"
+    "fecha_ultima_observacion": "2026-12-03T13:46:11.469607+00:00"
   },
   "USGS:attpgujp": {
     "id": "attpgujp",
@@ -120145,7 +120145,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xxpegg",
     "fecha_primera_recepcion": "2026-12-03T12:56:24.955950+00:00",
-    "fecha_ultima_observacion": "2026-12-03T13:41:33.545580+00:00"
+    "fecha_ultima_observacion": "2026-12-03T13:46:11.469607+00:00"
   },
   "EMSC:20261203_0000180": {
     "id": "20261203_0000180",
@@ -120202,5 +120202,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000184",
     "fecha_primera_recepcion": "2026-12-03T13:31:50.838005+00:00",
     "fecha_ultima_observacion": "2026-12-03T13:41:33.545580+00:00"
+  },
+  "EMSC:20261203_0000189": {
+    "id": "20261203_0000189",
+    "fecha_hora_utc": "2026-12-03T13:36:30.040000+00:00",
+    "magnitud": 2.8,
+    "profundidad_km": 11.4,
+    "latitud": 41.65,
+    "longitud": 24.79,
+    "pais": "",
+    "ciudad_referencia": "BULGARIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000189",
+    "fecha_primera_recepcion": "2026-12-03T13:46:11.469607+00:00",
+    "fecha_ultima_observacion": "2026-12-03T13:46:11.469607+00:00"
   }
 }
