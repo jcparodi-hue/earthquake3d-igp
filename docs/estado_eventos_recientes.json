@@ -119865,7 +119865,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-843",
     "fecha_primera_recepcion": "2026-12-03T10:56:24.769916+00:00",
-    "fecha_ultima_observacion": "2026-12-03T12:06:42.362444+00:00"
+    "fecha_ultima_observacion": "2026-12-03T12:11:09.150267+00:00"
   },
   "USGS:attpgujp": {
     "id": "attpgujp",
@@ -120005,7 +120005,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaj",
     "fecha_primera_recepcion": "2026-12-03T11:51:44.119352+00:00",
-    "fecha_ultima_observacion": "2026-12-03T12:06:42.362444+00:00"
+    "fecha_ultima_observacion": "2026-12-03T12:11:09.150267+00:00"
   },
   "EMSC:20261203_0000160": {
     "id": "20261203_0000160",
@@ -120020,5 +120020,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000160",
     "fecha_primera_recepcion": "2026-12-03T12:06:42.362444+00:00",
     "fecha_ultima_observacion": "2026-12-03T12:06:42.362444+00:00"
+  },
+  "EMSC:20261203_0000161": {
+    "id": "20261203_0000161",
+    "fecha_hora_utc": "2026-12-03T12:03:16+00:00",
+    "magnitud": 4.0,
+    "profundidad_km": 24.0,
+    "latitud": -9.41,
+    "longitud": 115.2,
+    "pais": "",
+    "ciudad_referencia": "SOUTH OF BALI, INDONESIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000161",
+    "fecha_primera_recepcion": "2026-12-03T12:11:09.150267+00:00",
+    "fecha_ultima_observacion": "2026-12-03T12:11:09.150267+00:00"
   }
 }

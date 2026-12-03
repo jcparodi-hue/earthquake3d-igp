@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-03T12:06:42.362444+00:00",
+  "actualizado_utc": "2026-12-03T12:11:09.150267+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 153,
   "actualizacion_minutos": 5,
   "igp": 153,
-  "emsc": 2367,
-  "usgs": 748,
-  "duplicados_eliminados": 664,
-  "eventos_publicados": 2604,
-  "evento_mas_reciente_utc": "2026-12-03T12:01:41.990000+00:00",
+  "emsc": 2369,
+  "usgs": 749,
+  "duplicados_eliminados": 665,
+  "eventos_publicados": 2606,
+  "evento_mas_reciente_utc": "2026-12-03T12:03:16+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 18,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-02T10:17:18+00:00",
-      "antiguedad_evento_mas_reciente_min": 1549.4
+      "antiguedad_evento_mas_reciente_min": 1553.9
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2367,
-      "eventos_recibidos": 2368,
+      "eventos_validos": 2369,
+      "eventos_recibidos": 2370,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-03T12:01:41.990000+00:00",
-      "antiguedad_evento_mas_reciente_min": 5.0
+      "evento_mas_reciente_utc": "2026-12-03T12:03:16+00:00",
+      "antiguedad_evento_mas_reciente_min": 7.9
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 748,
-      "eventos_recibidos": 749,
+      "eventos_validos": 749,
+      "eventos_recibidos": 750,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-03T11:32:08.646000+00:00",
-      "antiguedad_evento_mas_reciente_min": 34.6
+      "antiguedad_evento_mas_reciente_min": 39.0
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-843"
     },
     "emsc": {
-      "id": "20261203_0000160",
-      "fecha_hora_utc": "2026-12-03T12:01:41.990000+00:00",
-      "magnitud": 5.5,
-      "profundidad_km": 11.0,
-      "latitud": 40.9805,
-      "longitud": 34.4184,
+      "id": "20261203_0000161",
+      "fecha_hora_utc": "2026-12-03T12:03:16+00:00",
+      "magnitud": 4.0,
+      "profundidad_km": 24.0,
+      "latitud": -9.41,
+      "longitud": 115.2,
       "pais": "",
-      "ciudad_referencia": "CENTRAL TURKEY",
+      "ciudad_referencia": "SOUTH OF BALI, INDONESIA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000160"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000161"
     },
     "usgs": {
       "id": "us6000ufaj",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-03T12:06:42.362444+00:00"
+    "hora_consulta_utc": "2026-12-03T12:11:09.150267+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-03T12:06:42.362444+00:00",
-  "combined_after_dedup": 2604
+  "updated_utc": "2026-12-03T12:11:09.150267+00:00",
+  "combined_after_dedup": 2606
 }
