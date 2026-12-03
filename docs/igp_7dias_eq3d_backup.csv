@@ -1,4 +1,8 @@
 YEAR, MON, DAY, HOUR, MIN, DEP, MAG, LAT, LONG, URL   // IGP history + EMSC-RTS + USGS, global rolling 10 days
+2026,12,3,20,56,10.4,3.5,32.875000,-116.228000,10,https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000338
+2026,12,3,20,51,12.0,3.1,-8.420000,121.440000,10,https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000339
+2026,12,3,20,49,10.0,2.8,-30.180000,-67.420000,10,https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000336
+2026,12,3,20,46,9.0,2.5,7.484800,-80.551200,10,https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000341
 2026,12,3,20,44,23.0,3.0,13.193000,-89.807000,10,https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000332
 2026,12,3,20,44,10.3,3.0,32.875200,-116.226800,10,https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000331
 2026,12,3,20,35,10.2,2.6,32.872800,-116.226500,10,https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000327
@@ -13,7 +17,7 @@ YEAR, MON, DAY, HOUR, MIN, DEP, MAG, LAT, LONG, URL   // IGP history + EMSC-RTS 
 2026,12,3,19,47,36.0,3.0,-7.620000,122.450000,10,https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000313
 2026,12,3,19,38,10.0,2.5,27.615000,92.620000,10,https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000306
 2026,12,3,19,36,6.3,2.5,36.586200,-121.217300,10,https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000305
-2026,12,3,19,25,110.4,5.0,-8.311000,159.166000,10,https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000307
+2026,12,3,19,25,95.7,4.7,-8.430200,158.999900,10,https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000307
 2026,12,3,19,24,137.0,3.3,-31.760000,-66.930000,10,https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000300
 2026,12,3,19,22,15.0,2.7,7.463200,-80.326200,10,https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000301
 2026,12,3,19,14,35.9,2.9,-34.730000,-73.670000,10,https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000303
@@ -440,6 +444,7 @@ YEAR, MON, DAY, HOUR, MIN, DEP, MAG, LAT, LONG, URL   // IGP history + EMSC-RTS 
 2026,12,2,00,56,10.0,2.8,4.120000,97.390000,10,https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261202_0000011
 2026,12,2,00,49,40.0,2.5,10.040600,-84.893200,10,https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261202_0000008
 2026,12,2,00,47,16.0,3.3,8.948800,-84.127300,10,https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261202_0000009
+2026,12,2,00,44,11.0,2.5,60.481000,-139.674000,10,https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuuuzw
 2026,12,2,00,35,46.0,2.8,-3.220000,140.380000,10,https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261202_0000006
 2026,12,2,00,32,12.0,2.5,7.511800,-80.344500,10,https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261202_0000389
 2026,12,2,00,29,18.0,3.2,7.605000,-80.726800,10,https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261202_0000388
@@ -2528,8 +2533,6 @@ YEAR, MON, DAY, HOUR, MIN, DEP, MAG, LAT, LONG, URL   // IGP history + EMSC-RTS 
 2026,11,23,21,10,19.0,3.1,-1.820000,100.410000,10,https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261123_0000259
 2026,11,23,21,06,12.0,2.5,-3.010000,129.710000,10,https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261123_0000255
 2026,11,23,21,04,10.0,2.9,-8.150000,120.540000,10,https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261123_0000256
-2026,11,23,21,00,10.0,3.1,32.300000,130.400000,10,https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261123_0000254
-2026,11,23,20,59,122.2,3.1,17.001000,-94.813000,10,https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261123_0000300
 2026,11,23,17,07,40.0,3.7,-17.050000,-71.160000,10,https://ultimosismo.igp.gob.pe/evento/2026-826
 2026,11,22,21,35,145.0,5.0,-10.960000,-76.170000,10,https://ultimosismo.igp.gob.pe/evento/2026-825
 2026,11,22,05,51,132.0,5.1,-10.850000,-76.100000,10,https://ultimosismo.igp.gob.pe/evento/2026-824
