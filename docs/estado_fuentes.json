@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-03T09:56:41.544665+00:00",
+  "actualizado_utc": "2026-12-03T10:01:51.747856+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 152,
   "actualizacion_minutos": 5,
@@ -18,7 +18,7 @@
       "eventos_recibidos": 17,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-02T01:29:06+00:00",
-      "antiguedad_evento_mas_reciente_min": 1947.6
+      "antiguedad_evento_mas_reciente_min": 1952.8
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -27,7 +27,7 @@
       "eventos_recibidos": 2366,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-03T09:52:22.296295+00:00",
-      "antiguedad_evento_mas_reciente_min": 4.3
+      "antiguedad_evento_mas_reciente_min": 9.5
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -35,8 +35,8 @@
       "eventos_validos": 752,
       "eventos_recibidos": 753,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-03T08:54:42.853000+00:00",
-      "antiguedad_evento_mas_reciente_min": 62.0
+      "evento_mas_reciente_utc": "2026-12-03T09:41:12.195000+00:00",
+      "antiguedad_evento_mas_reciente_min": 20.7
     }
   },
   "ultimo_evento": {
@@ -65,24 +65,24 @@
       "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000123"
     },
     "usgs": {
-      "id": "us6000ufa2",
-      "fecha_hora_utc": "2026-12-03T08:54:42.853000+00:00",
-      "magnitud": 4.9,
-      "profundidad_km": 63.345,
-      "latitud": 21.374,
-      "longitud": 145.3169,
+      "id": "us6000ufa4",
+      "fecha_hora_utc": "2026-12-03T09:41:12.195000+00:00",
+      "magnitud": 4.8,
+      "profundidad_km": 10.0,
+      "latitud": 14.1947,
+      "longitud": -93.6753,
       "pais": "",
-      "ciudad_referencia": "Mariana Islands region",
+      "ciudad_referencia": "147 km WSW of Puerto Madero, Mexico",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufa2"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufa4"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-03T09:56:41.544665+00:00"
+    "hora_consulta_utc": "2026-12-03T10:01:51.747856+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-03T09:56:41.544665+00:00",
+  "updated_utc": "2026-12-03T10:01:51.747856+00:00",
   "combined_after_dedup": 2602
 }
