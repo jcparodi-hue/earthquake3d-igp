@@ -119781,7 +119781,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufa4",
     "fecha_primera_recepcion": "2026-12-03T10:01:51.747856+00:00",
-    "fecha_ultima_observacion": "2026-12-03T10:51:26.384076+00:00"
+    "fecha_ultima_observacion": "2026-12-03T10:56:24.769916+00:00"
   },
   "EMSC:20261203_0000128": {
     "id": "20261203_0000128",
@@ -119851,6 +119851,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000143",
     "fecha_primera_recepcion": "2026-12-03T10:51:26.384076+00:00",
-    "fecha_ultima_observacion": "2026-12-03T10:51:26.384076+00:00"
+    "fecha_ultima_observacion": "2026-12-03T10:56:24.769916+00:00"
+  },
+  "IGP:2026-843": {
+    "id": "2026-843",
+    "fecha_hora_utc": "2026-12-02T10:17:18+00:00",
+    "magnitud": 4.0,
+    "profundidad_km": 105.0,
+    "latitud": -13.59,
+    "longitud": -74.93,
+    "pais": "Perú",
+    "ciudad_referencia": "46 km al E de Huaytará, Huaytará - Huancavelica",
+    "fuente": "IGP",
+    "url": "https://ultimosismo.igp.gob.pe/evento/2026-843",
+    "fecha_primera_recepcion": "2026-12-03T10:56:24.769916+00:00",
+    "fecha_ultima_observacion": "2026-12-03T10:56:24.769916+00:00"
   }
 }
