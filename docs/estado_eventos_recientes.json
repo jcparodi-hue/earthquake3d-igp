@@ -117933,7 +117933,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-842",
     "fecha_primera_recepcion": "2026-12-02T08:56:11.759306+00:00",
-    "fecha_ultima_observacion": "2026-12-03T00:16:43.459970+00:00"
+    "fecha_ultima_observacion": "2026-12-03T00:21:45.538593+00:00"
   },
   "EMSC:20261202_0000126": {
     "id": "20261202_0000126",
@@ -119124,5 +119124,33 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf7l",
     "fecha_primera_recepcion": "2026-12-03T00:11:17.660340+00:00",
     "fecha_ultima_observacion": "2026-12-03T00:16:43.459970+00:00"
+  },
+  "EMSC:20261203_0000002": {
+    "id": "20261203_0000002",
+    "fecha_hora_utc": "2026-12-03T00:11:33+00:00",
+    "magnitud": 2.9,
+    "profundidad_km": 120.7,
+    "latitud": -21.2,
+    "longitud": -68.81,
+    "pais": "",
+    "ciudad_referencia": "TARAPACA, CHILE",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000002",
+    "fecha_primera_recepcion": "2026-12-03T00:21:45.538593+00:00",
+    "fecha_ultima_observacion": "2026-12-03T00:21:45.538593+00:00"
+  },
+  "USGS:us6000uf7v": {
+    "id": "us6000uf7v",
+    "fecha_hora_utc": "2026-12-02T23:47:31.948000+00:00",
+    "magnitud": 4.5,
+    "profundidad_km": 105.948,
+    "latitud": -32.9918,
+    "longitud": -179.7805,
+    "pais": "",
+    "ciudad_referencia": "south of the Kermadec Islands",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf7v",
+    "fecha_primera_recepcion": "2026-12-03T00:21:45.538593+00:00",
+    "fecha_ultima_observacion": "2026-12-03T00:21:45.538593+00:00"
   }
 }

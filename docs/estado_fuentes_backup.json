@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-03T00:16:43.459970+00:00",
+  "actualizado_utc": "2026-12-03T00:21:45.538593+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 152,
   "actualizacion_minutos": 5,
   "igp": 152,
-  "emsc": 2376,
-  "usgs": 755,
-  "duplicados_eliminados": 672,
-  "eventos_publicados": 2611,
-  "evento_mas_reciente_utc": "2026-12-02T23:58:37+00:00",
+  "emsc": 2378,
+  "usgs": 757,
+  "duplicados_eliminados": 673,
+  "eventos_publicados": 2614,
+  "evento_mas_reciente_utc": "2026-12-03T00:11:33+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 17,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-02T01:29:06+00:00",
-      "antiguedad_evento_mas_reciente_min": 1367.6
+      "antiguedad_evento_mas_reciente_min": 1372.7
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2376,
-      "eventos_recibidos": 2377,
+      "eventos_validos": 2378,
+      "eventos_recibidos": 2379,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-02T23:58:37+00:00",
-      "antiguedad_evento_mas_reciente_min": 18.1
+      "evento_mas_reciente_utc": "2026-12-03T00:11:33+00:00",
+      "antiguedad_evento_mas_reciente_min": 10.2
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 755,
-      "eventos_recibidos": 756,
+      "eventos_validos": 757,
+      "eventos_recibidos": 758,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-02T22:13:08.958000+00:00",
-      "antiguedad_evento_mas_reciente_min": 123.6
+      "evento_mas_reciente_utc": "2026-12-02T23:47:31.948000+00:00",
+      "antiguedad_evento_mas_reciente_min": 34.2
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-842"
     },
     "emsc": {
-      "id": "20261202_0000361",
-      "fecha_hora_utc": "2026-12-02T23:58:37+00:00",
-      "magnitud": 3.6,
-      "profundidad_km": 10.0,
-      "latitud": 7.596,
-      "longitud": -80.8012,
+      "id": "20261203_0000002",
+      "fecha_hora_utc": "2026-12-03T00:11:33+00:00",
+      "magnitud": 2.9,
+      "profundidad_km": 120.7,
+      "latitud": -21.2,
+      "longitud": -68.81,
       "pais": "",
-      "ciudad_referencia": "PANAMA",
+      "ciudad_referencia": "TARAPACA, CHILE",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261202_0000361"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000002"
     },
     "usgs": {
-      "id": "us6000uf7l",
-      "fecha_hora_utc": "2026-12-02T22:13:08.958000+00:00",
-      "magnitud": 4.1,
-      "profundidad_km": 11.136,
-      "latitud": 51.5199,
-      "longitud": -179.9962,
+      "id": "us6000uf7v",
+      "fecha_hora_utc": "2026-12-02T23:47:31.948000+00:00",
+      "magnitud": 4.5,
+      "profundidad_km": 105.948,
+      "latitud": -32.9918,
+      "longitud": -179.7805,
       "pais": "",
-      "ciudad_referencia": "235 km W of Adak, Alaska",
+      "ciudad_referencia": "south of the Kermadec Islands",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf7l"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf7v"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-03T00:16:43.459970+00:00"
+    "hora_consulta_utc": "2026-12-03T00:21:45.538593+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-03T00:16:43.459970+00:00",
-  "combined_after_dedup": 2611
+  "updated_utc": "2026-12-03T00:21:45.538593+00:00",
+  "combined_after_dedup": 2614
 }
