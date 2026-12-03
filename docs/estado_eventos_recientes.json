@@ -117933,7 +117933,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-842",
     "fecha_primera_recepcion": "2026-12-02T08:56:11.759306+00:00",
-    "fecha_ultima_observacion": "2026-12-03T03:11:17.057602+00:00"
+    "fecha_ultima_observacion": "2026-12-03T03:16:51.210401+00:00"
   },
   "EMSC:20261202_0000126": {
     "id": "20261202_0000126",
@@ -119334,5 +119334,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000036",
     "fecha_primera_recepcion": "2026-12-03T03:01:34.974976+00:00",
     "fecha_ultima_observacion": "2026-12-03T03:11:17.057602+00:00"
+  },
+  "EMSC:20261203_0000040": {
+    "id": "20261203_0000040",
+    "fecha_hora_utc": "2026-12-03T02:57:06.570000+00:00",
+    "magnitud": 5.2,
+    "profundidad_km": 17.0,
+    "latitud": -36.017,
+    "longitud": -102.9097,
+    "pais": "",
+    "ciudad_referencia": "SOUTHEAST OF EASTER ISLAND",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000040",
+    "fecha_primera_recepcion": "2026-12-03T03:16:51.210401+00:00",
+    "fecha_ultima_observacion": "2026-12-03T03:16:51.210401+00:00"
+  },
+  "USGS:us6000uf8v": {
+    "id": "us6000uf8v",
+    "fecha_hora_utc": "2026-12-03T02:41:23.855000+00:00",
+    "magnitud": 4.3,
+    "profundidad_km": 145.644,
+    "latitud": 17.3124,
+    "longitud": -63.1245,
+    "pais": "",
+    "ciudad_referencia": "23 km SW of Oranjestad, Bonaire, Saint Eustatius and Saba ",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf8v",
+    "fecha_primera_recepcion": "2026-12-03T03:16:51.210401+00:00",
+    "fecha_ultima_observacion": "2026-12-03T03:16:51.210401+00:00"
   }
 }

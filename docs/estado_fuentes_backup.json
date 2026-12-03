@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-03T03:11:17.057602+00:00",
+  "actualizado_utc": "2026-12-03T03:16:51.210401+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 152,
   "actualizacion_minutos": 5,
   "igp": 152,
   "emsc": 2386,
-  "usgs": 765,
-  "duplicados_eliminados": 678,
+  "usgs": 766,
+  "duplicados_eliminados": 679,
   "eventos_publicados": 2625,
-  "evento_mas_reciente_utc": "2026-12-03T02:56:45+00:00",
+  "evento_mas_reciente_utc": "2026-12-03T02:57:06.570000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 17,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-02T01:29:06+00:00",
-      "antiguedad_evento_mas_reciente_min": 1542.2
+      "antiguedad_evento_mas_reciente_min": 1547.8
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,17 +26,17 @@
       "eventos_validos": 2386,
       "eventos_recibidos": 2387,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-03T02:56:45+00:00",
-      "antiguedad_evento_mas_reciente_min": 14.5
+      "evento_mas_reciente_utc": "2026-12-03T02:57:06.570000+00:00",
+      "antiguedad_evento_mas_reciente_min": 19.7
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 765,
-      "eventos_recibidos": 766,
+      "eventos_validos": 766,
+      "eventos_recibidos": 767,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-03T02:21:26.119000+00:00",
-      "antiguedad_evento_mas_reciente_min": 49.8
+      "evento_mas_reciente_utc": "2026-12-03T02:41:23.855000+00:00",
+      "antiguedad_evento_mas_reciente_min": 35.5
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-842"
     },
     "emsc": {
-      "id": "20261203_0000036",
-      "fecha_hora_utc": "2026-12-03T02:56:45+00:00",
-      "magnitud": 2.6,
-      "profundidad_km": 98.6,
-      "latitud": -22.28,
-      "longitud": -68.65,
+      "id": "20261203_0000040",
+      "fecha_hora_utc": "2026-12-03T02:57:06.570000+00:00",
+      "magnitud": 5.2,
+      "profundidad_km": 17.0,
+      "latitud": -36.017,
+      "longitud": -102.9097,
       "pais": "",
-      "ciudad_referencia": "ANTOFAGASTA, CHILE",
+      "ciudad_referencia": "SOUTHEAST OF EASTER ISLAND",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000036"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000040"
     },
     "usgs": {
-      "id": "us6000uf8t",
-      "fecha_hora_utc": "2026-12-03T02:21:26.119000+00:00",
-      "magnitud": 4.9,
-      "profundidad_km": 10.0,
-      "latitud": -20.6352,
-      "longitud": 149.3496,
+      "id": "us6000uf8v",
+      "fecha_hora_utc": "2026-12-03T02:41:23.855000+00:00",
+      "magnitud": 4.3,
+      "profundidad_km": 145.644,
+      "latitud": 17.3124,
+      "longitud": -63.1245,
       "pais": "",
-      "ciudad_referencia": "48 km NNE of Eimeo, Australia",
+      "ciudad_referencia": "23 km SW of Oranjestad, Bonaire, Saint Eustatius and Saba ",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf8t"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf8v"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-03T03:11:17.057602+00:00"
+    "hora_consulta_utc": "2026-12-03T03:16:51.210401+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-03T03:11:17.057602+00:00",
+  "updated_utc": "2026-12-03T03:16:51.210401+00:00",
   "combined_after_dedup": 2625
 }
