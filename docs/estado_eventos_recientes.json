@@ -119865,7 +119865,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-843",
     "fecha_primera_recepcion": "2026-12-03T10:56:24.769916+00:00",
-    "fecha_ultima_observacion": "2026-12-03T16:36:56.410930+00:00"
+    "fecha_ultima_observacion": "2026-12-03T16:41:46.824416+00:00"
   },
   "USGS:attpgujp": {
     "id": "attpgujp",
@@ -120411,6 +120411,20 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufbh",
     "fecha_primera_recepcion": "2026-12-03T16:26:30.801467+00:00",
-    "fecha_ultima_observacion": "2026-12-03T16:36:56.410930+00:00"
+    "fecha_ultima_observacion": "2026-12-03T16:41:46.824416+00:00"
+  },
+  "EMSC:20261203_0000248": {
+    "id": "20261203_0000248",
+    "fecha_hora_utc": "2026-12-03T16:34:22+00:00",
+    "magnitud": 2.9,
+    "profundidad_km": 107.9,
+    "latitud": -22.26,
+    "longitud": -68.51,
+    "pais": "",
+    "ciudad_referencia": "ANTOFAGASTA, CHILE",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000248",
+    "fecha_primera_recepcion": "2026-12-03T16:41:46.824416+00:00",
+    "fecha_ultima_observacion": "2026-12-03T16:41:46.824416+00:00"
   }
 }
