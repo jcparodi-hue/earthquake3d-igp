@@ -119865,7 +119865,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-843",
     "fecha_primera_recepcion": "2026-12-03T10:56:24.769916+00:00",
-    "fecha_ultima_observacion": "2026-12-03T11:06:08.109795+00:00"
+    "fecha_ultima_observacion": "2026-12-03T11:11:23.808580+00:00"
   },
   "USGS:attpgujp": {
     "id": "attpgujp",
@@ -119880,5 +119880,33 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/attpgujp",
     "fecha_primera_recepcion": "2026-12-03T11:06:08.109795+00:00",
     "fecha_ultima_observacion": "2026-12-03T11:06:08.109795+00:00"
+  },
+  "EMSC:20261203_0000149": {
+    "id": "20261203_0000149",
+    "fecha_hora_utc": "2026-12-03T10:59:52.190000+00:00",
+    "magnitud": 5.8,
+    "profundidad_km": 35.0,
+    "latitud": 51.2934,
+    "longitud": 179.8144,
+    "pais": "",
+    "ciudad_referencia": "RAT ISLANDS, ALEUTIAN ISLANDS",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000149",
+    "fecha_primera_recepcion": "2026-12-03T11:11:23.808580+00:00",
+    "fecha_ultima_observacion": "2026-12-03T11:11:23.808580+00:00"
+  },
+  "USGS:aka2026xxljau": {
+    "id": "aka2026xxljau",
+    "fecha_hora_utc": "2026-12-03T10:59:49.391000+00:00",
+    "magnitud": 6.0,
+    "profundidad_km": 3.0,
+    "latitud": 51.139,
+    "longitud": 179.779,
+    "pais": "",
+    "ciudad_referencia": "262 km WSW of Adak, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xxljau",
+    "fecha_primera_recepcion": "2026-12-03T11:11:23.808580+00:00",
+    "fecha_ultima_observacion": "2026-12-03T11:11:23.808580+00:00"
   }
 }
