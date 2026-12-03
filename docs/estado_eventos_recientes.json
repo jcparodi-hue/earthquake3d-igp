@@ -117933,7 +117933,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-842",
     "fecha_primera_recepcion": "2026-12-02T08:56:11.759306+00:00",
-    "fecha_ultima_observacion": "2026-12-03T08:36:28.929388+00:00"
+    "fecha_ultima_observacion": "2026-12-03T08:41:47.030061+00:00"
   },
   "EMSC:20261202_0000126": {
     "id": "20261202_0000126",
@@ -119669,6 +119669,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000105",
     "fecha_primera_recepcion": "2026-12-03T08:31:31.560641+00:00",
-    "fecha_ultima_observacion": "2026-12-03T08:36:28.929388+00:00"
+    "fecha_ultima_observacion": "2026-12-03T08:41:47.030061+00:00"
+  },
+  "USGS:pr71540718": {
+    "id": "pr71540718",
+    "fecha_hora_utc": "2026-12-03T07:44:00.520000+00:00",
+    "magnitud": 3.21,
+    "profundidad_km": 23.77,
+    "latitud": 18.8658333333333,
+    "longitud": -65.0011666666667,
+    "pais": "",
+    "ciudad_referencia": "58 km N of Charlotte Amalie, U.S. Virgin Islands",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540718",
+    "fecha_primera_recepcion": "2026-12-03T08:41:47.030061+00:00",
+    "fecha_ultima_observacion": "2026-12-03T08:41:47.030061+00:00"
   }
 }
