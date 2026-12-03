@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-03T03:21:23.353993+00:00",
+  "actualizado_utc": "2026-12-03T03:26:45.124859+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 152,
   "actualizacion_minutos": 5,
   "igp": 152,
-  "emsc": 2384,
-  "usgs": 766,
-  "duplicados_eliminados": 679,
-  "eventos_publicados": 2623,
-  "evento_mas_reciente_utc": "2026-12-03T02:57:06.570000+00:00",
+  "emsc": 2383,
+  "usgs": 767,
+  "duplicados_eliminados": 680,
+  "eventos_publicados": 2622,
+  "evento_mas_reciente_utc": "2026-12-03T02:57:05.510000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 17,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-02T01:29:06+00:00",
-      "antiguedad_evento_mas_reciente_min": 1552.3
+      "antiguedad_evento_mas_reciente_min": 1557.7
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2384,
-      "eventos_recibidos": 2385,
+      "eventos_validos": 2383,
+      "eventos_recibidos": 2384,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-03T02:57:06.570000+00:00",
-      "antiguedad_evento_mas_reciente_min": 24.3
+      "evento_mas_reciente_utc": "2026-12-03T02:57:05.510000+00:00",
+      "antiguedad_evento_mas_reciente_min": 29.7
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 766,
-      "eventos_recibidos": 767,
+      "eventos_validos": 767,
+      "eventos_recibidos": 768,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-03T02:41:23.855000+00:00",
-      "antiguedad_evento_mas_reciente_min": 40.0
+      "evento_mas_reciente_utc": "2026-12-03T02:57:05.510000+00:00",
+      "antiguedad_evento_mas_reciente_min": 29.7
     }
   },
   "ultimo_evento": {
@@ -54,35 +54,35 @@
     },
     "emsc": {
       "id": "20261203_0000040",
-      "fecha_hora_utc": "2026-12-03T02:57:06.570000+00:00",
-      "magnitud": 5.2,
-      "profundidad_km": 17.0,
-      "latitud": -36.017,
-      "longitud": -102.9097,
+      "fecha_hora_utc": "2026-12-03T02:57:05.510000+00:00",
+      "magnitud": 5.6,
+      "profundidad_km": 10.0,
+      "latitud": -35.7254,
+      "longitud": -102.7044,
       "pais": "",
       "ciudad_referencia": "SOUTHEAST OF EASTER ISLAND",
       "fuente": "EMSC",
       "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000040"
     },
     "usgs": {
-      "id": "us6000uf8v",
-      "fecha_hora_utc": "2026-12-03T02:41:23.855000+00:00",
-      "magnitud": 4.3,
-      "profundidad_km": 145.644,
-      "latitud": 17.3124,
-      "longitud": -63.1245,
+      "id": "us6000uf91",
+      "fecha_hora_utc": "2026-12-03T02:57:05.510000+00:00",
+      "magnitud": 5.6,
+      "profundidad_km": 10.0,
+      "latitud": -35.7254,
+      "longitud": -102.7044,
       "pais": "",
-      "ciudad_referencia": "23 km SW of Oranjestad, Bonaire, Saint Eustatius and Saba ",
+      "ciudad_referencia": "southeast of Easter Island",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf8v"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf91"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-03T03:21:23.353993+00:00"
+    "hora_consulta_utc": "2026-12-03T03:26:45.124859+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-03T03:21:23.353993+00:00",
-  "combined_after_dedup": 2623
+  "updated_utc": "2026-12-03T03:26:45.124859+00:00",
+  "combined_after_dedup": 2622
 }

@@ -117933,7 +117933,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-842",
     "fecha_primera_recepcion": "2026-12-02T08:56:11.759306+00:00",
-    "fecha_ultima_observacion": "2026-12-03T03:21:23.353993+00:00"
+    "fecha_ultima_observacion": "2026-12-03T03:26:45.124859+00:00"
   },
   "EMSC:20261202_0000126": {
     "id": "20261202_0000126",
@@ -119337,17 +119337,17 @@
   },
   "EMSC:20261203_0000040": {
     "id": "20261203_0000040",
-    "fecha_hora_utc": "2026-12-03T02:57:06.570000+00:00",
-    "magnitud": 5.2,
-    "profundidad_km": 17.0,
-    "latitud": -36.017,
-    "longitud": -102.9097,
+    "fecha_hora_utc": "2026-12-03T02:57:05.510000+00:00",
+    "magnitud": 5.6,
+    "profundidad_km": 10.0,
+    "latitud": -35.7254,
+    "longitud": -102.7044,
     "pais": "",
     "ciudad_referencia": "SOUTHEAST OF EASTER ISLAND",
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000040",
     "fecha_primera_recepcion": "2026-12-03T03:16:51.210401+00:00",
-    "fecha_ultima_observacion": "2026-12-03T03:21:23.353993+00:00"
+    "fecha_ultima_observacion": "2026-12-03T03:26:45.124859+00:00"
   },
   "USGS:us6000uf8v": {
     "id": "us6000uf8v",
@@ -119362,5 +119362,19 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf8v",
     "fecha_primera_recepcion": "2026-12-03T03:16:51.210401+00:00",
     "fecha_ultima_observacion": "2026-12-03T03:21:23.353993+00:00"
+  },
+  "USGS:us6000uf91": {
+    "id": "us6000uf91",
+    "fecha_hora_utc": "2026-12-03T02:57:05.510000+00:00",
+    "magnitud": 5.6,
+    "profundidad_km": 10.0,
+    "latitud": -35.7254,
+    "longitud": -102.7044,
+    "pais": "",
+    "ciudad_referencia": "southeast of Easter Island",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf91",
+    "fecha_primera_recepcion": "2026-12-03T03:26:45.124859+00:00",
+    "fecha_ultima_observacion": "2026-12-03T03:26:45.124859+00:00"
   }
 }
