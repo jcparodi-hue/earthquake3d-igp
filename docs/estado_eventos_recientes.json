@@ -119865,7 +119865,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-843",
     "fecha_primera_recepcion": "2026-12-03T10:56:24.769916+00:00",
-    "fecha_ultima_observacion": "2026-12-03T11:21:27.384699+00:00"
+    "fecha_ultima_observacion": "2026-12-03T11:26:03.209595+00:00"
   },
   "USGS:attpgujp": {
     "id": "attpgujp",
@@ -119921,6 +119921,20 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaf",
     "fecha_primera_recepcion": "2026-12-03T11:16:28.814491+00:00",
-    "fecha_ultima_observacion": "2026-12-03T11:21:27.384699+00:00"
+    "fecha_ultima_observacion": "2026-12-03T11:26:03.209595+00:00"
+  },
+  "EMSC:20261203_0000151": {
+    "id": "20261203_0000151",
+    "fecha_hora_utc": "2026-12-03T11:15:54.786084+00:00",
+    "magnitud": 3.0,
+    "profundidad_km": 5.0,
+    "latitud": 48.342,
+    "longitud": -4.6284,
+    "pais": "",
+    "ciudad_referencia": "FRANCE",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000151",
+    "fecha_primera_recepcion": "2026-12-03T11:26:03.209595+00:00",
+    "fecha_ultima_observacion": "2026-12-03T11:26:03.209595+00:00"
   }
 }
