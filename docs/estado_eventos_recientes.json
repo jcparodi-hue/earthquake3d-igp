@@ -119865,7 +119865,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-843",
     "fecha_primera_recepcion": "2026-12-03T10:56:24.769916+00:00",
-    "fecha_ultima_observacion": "2026-12-03T12:01:37.037673+00:00"
+    "fecha_ultima_observacion": "2026-12-03T12:06:42.362444+00:00"
   },
   "USGS:attpgujp": {
     "id": "attpgujp",
@@ -120005,6 +120005,20 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaj",
     "fecha_primera_recepcion": "2026-12-03T11:51:44.119352+00:00",
-    "fecha_ultima_observacion": "2026-12-03T12:01:37.037673+00:00"
+    "fecha_ultima_observacion": "2026-12-03T12:06:42.362444+00:00"
+  },
+  "EMSC:20261203_0000160": {
+    "id": "20261203_0000160",
+    "fecha_hora_utc": "2026-12-03T12:01:41.990000+00:00",
+    "magnitud": 5.5,
+    "profundidad_km": 11.0,
+    "latitud": 40.9805,
+    "longitud": 34.4184,
+    "pais": "",
+    "ciudad_referencia": "CENTRAL TURKEY",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000160",
+    "fecha_primera_recepcion": "2026-12-03T12:06:42.362444+00:00",
+    "fecha_ultima_observacion": "2026-12-03T12:06:42.362444+00:00"
   }
 }
