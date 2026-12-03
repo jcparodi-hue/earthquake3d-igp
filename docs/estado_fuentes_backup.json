@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-03T10:56:24.769916+00:00",
+  "actualizado_utc": "2026-12-03T11:01:16.589279+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 153,
   "actualizacion_minutos": 5,
   "igp": 153,
-  "emsc": 2370,
+  "emsc": 2368,
   "usgs": 751,
   "duplicados_eliminados": 667,
-  "eventos_publicados": 2607,
-  "evento_mas_reciente_utc": "2026-12-03T10:47:41+00:00",
+  "eventos_publicados": 2605,
+  "evento_mas_reciente_utc": "2026-12-03T10:47:42+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 18,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-02T10:17:18+00:00",
-      "antiguedad_evento_mas_reciente_min": 1479.1
+      "antiguedad_evento_mas_reciente_min": 1484.0
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2370,
-      "eventos_recibidos": 2371,
+      "eventos_validos": 2368,
+      "eventos_recibidos": 2369,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-03T10:47:41+00:00",
-      "antiguedad_evento_mas_reciente_min": 8.7
+      "evento_mas_reciente_utc": "2026-12-03T10:47:42+00:00",
+      "antiguedad_evento_mas_reciente_min": 13.6
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 752,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-03T09:41:12.195000+00:00",
-      "antiguedad_evento_mas_reciente_min": 75.2
+      "antiguedad_evento_mas_reciente_min": 80.1
     }
   },
   "ultimo_evento": {
@@ -54,11 +54,11 @@
     },
     "emsc": {
       "id": "20261203_0000143",
-      "fecha_hora_utc": "2026-12-03T10:47:41+00:00",
-      "magnitud": 2.7,
-      "profundidad_km": 5.3,
-      "latitud": 25.7325,
-      "longitud": 92.3512,
+      "fecha_hora_utc": "2026-12-03T10:47:42+00:00",
+      "magnitud": 2.8,
+      "profundidad_km": 5.0,
+      "latitud": 25.776,
+      "longitud": 92.306,
       "pais": "",
       "ciudad_referencia": "MEGHALAYA - ASSAM REGION, INDIA",
       "fuente": "EMSC",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-03T10:56:24.769916+00:00"
+    "hora_consulta_utc": "2026-12-03T11:01:16.589279+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-03T10:56:24.769916+00:00",
-  "combined_after_dedup": 2607
+  "updated_utc": "2026-12-03T11:01:16.589279+00:00",
+  "combined_after_dedup": 2605
 }
