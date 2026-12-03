@@ -119865,7 +119865,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-843",
     "fecha_primera_recepcion": "2026-12-03T10:56:24.769916+00:00",
-    "fecha_ultima_observacion": "2026-12-03T22:41:47.564722+00:00"
+    "fecha_ultima_observacion": "2026-12-03T22:46:47.754225+00:00"
   },
   "USGS:attpgujp": {
     "id": "attpgujp",
@@ -120915,6 +120915,20 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026xumabh",
     "fecha_primera_recepcion": "2026-12-03T22:26:26.613213+00:00",
-    "fecha_ultima_observacion": "2026-12-03T22:41:47.564722+00:00"
+    "fecha_ultima_observacion": "2026-12-03T22:46:47.754225+00:00"
+  },
+  "EMSC:20261203_0000355": {
+    "id": "20261203_0000355",
+    "fecha_hora_utc": "2026-12-03T22:30:50+00:00",
+    "magnitud": 3.0,
+    "profundidad_km": 2.0,
+    "latitud": 18.53,
+    "longitud": 121.21,
+    "pais": "",
+    "ciudad_referencia": "LUZON, PHILIPPINES",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000355",
+    "fecha_primera_recepcion": "2026-12-03T22:46:47.754225+00:00",
+    "fecha_ultima_observacion": "2026-12-03T22:46:47.754225+00:00"
   }
 }
