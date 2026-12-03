@@ -119865,7 +119865,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-843",
     "fecha_primera_recepcion": "2026-12-03T10:56:24.769916+00:00",
-    "fecha_ultima_observacion": "2026-12-03T22:16:25.500555+00:00"
+    "fecha_ultima_observacion": "2026-12-03T22:21:13.541110+00:00"
   },
   "USGS:attpgujp": {
     "id": "attpgujp",
@@ -120874,5 +120874,33 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uffn",
     "fecha_primera_recepcion": "2026-12-03T21:16:46.451654+00:00",
     "fecha_ultima_observacion": "2026-12-03T22:16:25.500555+00:00"
+  },
+  "EMSC:20261203_0000352": {
+    "id": "20261203_0000352",
+    "fecha_hora_utc": "2026-12-03T22:13:35+00:00",
+    "magnitud": 3.9,
+    "profundidad_km": 64.6,
+    "latitud": -29.5,
+    "longitud": -71.42,
+    "pais": "",
+    "ciudad_referencia": "OFFSHORE COQUIMBO, CHILE",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000352",
+    "fecha_primera_recepcion": "2026-12-03T22:21:13.541110+00:00",
+    "fecha_ultima_observacion": "2026-12-03T22:21:13.541110+00:00"
+  },
+  "USGS:us6000ufgj": {
+    "id": "us6000ufgj",
+    "fecha_hora_utc": "2026-12-03T22:07:57.915000+00:00",
+    "magnitud": 3.0,
+    "profundidad_km": 4.608,
+    "latitud": 31.949,
+    "longitud": -103.341,
+    "pais": "",
+    "ciudad_referencia": "22 km SW of Jal, New Mexico",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufgj",
+    "fecha_primera_recepcion": "2026-12-03T22:21:13.541110+00:00",
+    "fecha_ultima_observacion": "2026-12-03T22:21:13.541110+00:00"
   }
 }
