@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-03T23:41:24.344918+00:00",
+  "actualizado_utc": "2026-12-03T23:46:11.981115+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 153,
   "actualizacion_minutos": 5,
   "igp": 153,
-  "emsc": 2419,
-  "usgs": 814,
-  "duplicados_eliminados": 719,
-  "eventos_publicados": 2667,
-  "evento_mas_reciente_utc": "2026-12-03T23:20:02.720000+00:00",
+  "emsc": 2423,
+  "usgs": 817,
+  "duplicados_eliminados": 722,
+  "eventos_publicados": 2671,
+  "evento_mas_reciente_utc": "2026-12-03T23:35:20.425083+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 17,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-02T10:17:18+00:00",
-      "antiguedad_evento_mas_reciente_min": 2244.1
+      "antiguedad_evento_mas_reciente_min": 2248.9
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2419,
-      "eventos_recibidos": 2420,
+      "eventos_validos": 2423,
+      "eventos_recibidos": 2424,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-03T23:20:02.720000+00:00",
-      "antiguedad_evento_mas_reciente_min": 21.4
+      "evento_mas_reciente_utc": "2026-12-03T23:35:20.425083+00:00",
+      "antiguedad_evento_mas_reciente_min": 10.9
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 814,
-      "eventos_recibidos": 816,
+      "eventos_validos": 817,
+      "eventos_recibidos": 819,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-03T22:07:57.085000+00:00",
-      "antiguedad_evento_mas_reciente_min": 93.5
+      "evento_mas_reciente_utc": "2026-12-03T23:07:27.442000+00:00",
+      "antiguedad_evento_mas_reciente_min": 38.7
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-843"
     },
     "emsc": {
-      "id": "20261203_0000366",
-      "fecha_hora_utc": "2026-12-03T23:20:02.720000+00:00",
-      "magnitud": 3.0,
-      "profundidad_km": 10.5,
-      "latitud": 41.6547,
-      "longitud": 24.8163,
+      "id": "20261203_0000371",
+      "fecha_hora_utc": "2026-12-03T23:35:20.425083+00:00",
+      "magnitud": 3.5,
+      "profundidad_km": 5.8,
+      "latitud": 34.5465,
+      "longitud": 25.4901,
       "pais": "",
-      "ciudad_referencia": "BULGARIA",
+      "ciudad_referencia": "CRETE, GREECE",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000366"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000371"
     },
     "usgs": {
-      "id": "tx2026xumabh",
-      "fecha_hora_utc": "2026-12-03T22:07:57.085000+00:00",
-      "magnitud": 3.0,
-      "profundidad_km": 7.2278,
-      "latitud": 31.962,
-      "longitud": -103.347,
+      "id": "aka2026xyjpyn",
+      "fecha_hora_utc": "2026-12-03T23:07:27.442000+00:00",
+      "magnitud": 3.9,
+      "profundidad_km": 13.8,
+      "latitud": 51.665,
+      "longitud": 176.587,
       "pais": "",
-      "ciudad_referencia": "22 km SW of Jal, New Mexico",
+      "ciudad_referencia": "266 km ESE of Attu Station, Alaska",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026xumabh"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xyjpyn"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-03T23:41:24.344918+00:00"
+    "hora_consulta_utc": "2026-12-03T23:46:11.981115+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-03T23:41:24.344918+00:00",
-  "combined_after_dedup": 2667
+  "updated_utc": "2026-12-03T23:46:11.981115+00:00",
+  "combined_after_dedup": 2671
 }

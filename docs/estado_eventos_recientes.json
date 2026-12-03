@@ -119865,7 +119865,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-843",
     "fecha_primera_recepcion": "2026-12-03T10:56:24.769916+00:00",
-    "fecha_ultima_observacion": "2026-12-03T23:41:24.344918+00:00"
+    "fecha_ultima_observacion": "2026-12-03T23:46:11.981115+00:00"
   },
   "USGS:attpgujp": {
     "id": "attpgujp",
@@ -120944,5 +120944,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000366",
     "fecha_primera_recepcion": "2026-12-03T23:31:14.872062+00:00",
     "fecha_ultima_observacion": "2026-12-03T23:41:24.344918+00:00"
+  },
+  "EMSC:20261203_0000371": {
+    "id": "20261203_0000371",
+    "fecha_hora_utc": "2026-12-03T23:35:20.425083+00:00",
+    "magnitud": 3.5,
+    "profundidad_km": 5.8,
+    "latitud": 34.5465,
+    "longitud": 25.4901,
+    "pais": "",
+    "ciudad_referencia": "CRETE, GREECE",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000371",
+    "fecha_primera_recepcion": "2026-12-03T23:46:11.981115+00:00",
+    "fecha_ultima_observacion": "2026-12-03T23:46:11.981115+00:00"
+  },
+  "USGS:aka2026xyjpyn": {
+    "id": "aka2026xyjpyn",
+    "fecha_hora_utc": "2026-12-03T23:07:27.442000+00:00",
+    "magnitud": 3.9,
+    "profundidad_km": 13.8,
+    "latitud": 51.665,
+    "longitud": 176.587,
+    "pais": "",
+    "ciudad_referencia": "266 km ESE of Attu Station, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xyjpyn",
+    "fecha_primera_recepcion": "2026-12-03T23:46:11.981115+00:00",
+    "fecha_ultima_observacion": "2026-12-03T23:46:11.981115+00:00"
   }
 }
