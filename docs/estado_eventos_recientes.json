@@ -119865,7 +119865,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-843",
     "fecha_primera_recepcion": "2026-12-03T10:56:24.769916+00:00",
-    "fecha_ultima_observacion": "2026-12-03T14:56:25.888972+00:00"
+    "fecha_ultima_observacion": "2026-12-03T15:01:33.042981+00:00"
   },
   "USGS:attpgujp": {
     "id": "attpgujp",
@@ -120258,5 +120258,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000218",
     "fecha_primera_recepcion": "2026-12-03T14:46:45.942409+00:00",
     "fecha_ultima_observacion": "2026-12-03T14:56:25.888972+00:00"
+  },
+  "EMSC:20261203_0000222": {
+    "id": "20261203_0000222",
+    "fecha_hora_utc": "2026-12-03T14:57:34.100000+00:00",
+    "magnitud": 3.3,
+    "profundidad_km": 16.1,
+    "latitud": 40.3293,
+    "longitud": -124.7907,
+    "pais": "",
+    "ciudad_referencia": "OFFSHORE NORTHERN CALIFORNIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000222",
+    "fecha_primera_recepcion": "2026-12-03T15:01:33.042981+00:00",
+    "fecha_ultima_observacion": "2026-12-03T15:01:33.042981+00:00"
+  },
+  "USGS:nc75473151": {
+    "id": "nc75473151",
+    "fecha_hora_utc": "2026-12-03T14:57:34.100000+00:00",
+    "magnitud": 3.29,
+    "profundidad_km": 16.1000003814697,
+    "latitud": 40.3293342590332,
+    "longitud": -124.790664672852,
+    "pais": "",
+    "ciudad_referencia": "43 km W of Petrolia, CA",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473151",
+    "fecha_primera_recepcion": "2026-12-03T15:01:33.042981+00:00",
+    "fecha_ultima_observacion": "2026-12-03T15:01:33.042981+00:00"
   }
 }
