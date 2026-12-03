@@ -119865,7 +119865,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-843",
     "fecha_primera_recepcion": "2026-12-03T10:56:24.769916+00:00",
-    "fecha_ultima_observacion": "2026-12-03T20:36:51.131452+00:00"
+    "fecha_ultima_observacion": "2026-12-03T20:42:02.891460+00:00"
   },
   "USGS:attpgujp": {
     "id": "attpgujp",
@@ -120762,5 +120762,33 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584872",
     "fecha_primera_recepcion": "2026-12-03T20:36:51.131452+00:00",
     "fecha_ultima_observacion": "2026-12-03T20:36:51.131452+00:00"
+  },
+  "EMSC:20261203_0000327": {
+    "id": "20261203_0000327",
+    "fecha_hora_utc": "2026-12-03T20:35:00.870000+00:00",
+    "magnitud": 2.6,
+    "profundidad_km": 10.2,
+    "latitud": 32.8728,
+    "longitud": -116.2265,
+    "pais": "",
+    "ciudad_referencia": "SOUTHERN CALIFORNIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000327",
+    "fecha_primera_recepcion": "2026-12-03T20:42:02.891460+00:00",
+    "fecha_ultima_observacion": "2026-12-03T20:42:02.891460+00:00"
+  },
+  "USGS:ci41584912": {
+    "id": "ci41584912",
+    "fecha_hora_utc": "2026-12-03T20:35:00.870000+00:00",
+    "magnitud": 2.6,
+    "profundidad_km": 10.16,
+    "latitud": 32.87283,
+    "longitud": -116.2265,
+    "pais": "",
+    "ciudad_referencia": "27 km NW of Ocotillo, CA",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584912",
+    "fecha_primera_recepcion": "2026-12-03T20:42:02.891460+00:00",
+    "fecha_ultima_observacion": "2026-12-03T20:42:02.891460+00:00"
   }
 }
