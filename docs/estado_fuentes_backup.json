@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-03T04:56:01.499289+00:00",
+  "actualizado_utc": "2026-12-03T05:01:10.971044+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 152,
   "actualizacion_minutos": 5,
@@ -9,7 +9,7 @@
   "usgs": 768,
   "duplicados_eliminados": 681,
   "eventos_publicados": 2628,
-  "evento_mas_reciente_utc": "2026-12-03T04:40:21.600000+00:00",
+  "evento_mas_reciente_utc": "2026-12-03T04:40:22.350000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 17,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-02T01:29:06+00:00",
-      "antiguedad_evento_mas_reciente_min": 1646.9
+      "antiguedad_evento_mas_reciente_min": 1652.1
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,8 +26,8 @@
       "eventos_validos": 2389,
       "eventos_recibidos": 2390,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-03T04:40:21.600000+00:00",
-      "antiguedad_evento_mas_reciente_min": 15.7
+      "evento_mas_reciente_utc": "2026-12-03T04:40:22.350000+00:00",
+      "antiguedad_evento_mas_reciente_min": 20.8
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 769,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-03T04:01:48.513000+00:00",
-      "antiguedad_evento_mas_reciente_min": 54.2
+      "antiguedad_evento_mas_reciente_min": 59.4
     }
   },
   "ultimo_evento": {
@@ -54,11 +54,11 @@
     },
     "emsc": {
       "id": "20261203_0000072",
-      "fecha_hora_utc": "2026-12-03T04:40:21.600000+00:00",
+      "fecha_hora_utc": "2026-12-03T04:40:22.350000+00:00",
       "magnitud": 2.7,
-      "profundidad_km": 5.0,
-      "latitud": 38.4292,
-      "longitud": 39.099,
+      "profundidad_km": 10.7,
+      "latitud": 38.4333,
+      "longitud": 39.1247,
       "pais": "",
       "ciudad_referencia": "EASTERN TURKEY",
       "fuente": "EMSC",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-03T04:56:01.499289+00:00"
+    "hora_consulta_utc": "2026-12-03T05:01:10.971044+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-03T04:56:01.499289+00:00",
+  "updated_utc": "2026-12-03T05:01:10.971044+00:00",
   "combined_after_dedup": 2628
 }
