@@ -119865,7 +119865,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-843",
     "fecha_primera_recepcion": "2026-12-03T10:56:24.769916+00:00",
-    "fecha_ultima_observacion": "2026-12-03T16:11:25.865506+00:00"
+    "fecha_ultima_observacion": "2026-12-03T16:16:46.477984+00:00"
   },
   "USGS:attpgujp": {
     "id": "attpgujp",
@@ -120341,7 +120341,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xxuqdc",
     "fecha_primera_recepcion": "2026-12-03T15:41:41.909956+00:00",
-    "fecha_ultima_observacion": "2026-12-03T16:11:25.865506+00:00"
+    "fecha_ultima_observacion": "2026-12-03T16:16:46.477984+00:00"
   },
   "EMSC:20261203_0000232": {
     "id": "20261203_0000232",
@@ -120370,5 +120370,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000233",
     "fecha_primera_recepcion": "2026-12-03T16:01:58.783503+00:00",
     "fecha_ultima_observacion": "2026-12-03T16:11:25.865506+00:00"
+  },
+  "EMSC:20261203_0000238": {
+    "id": "20261203_0000238",
+    "fecha_hora_utc": "2026-12-03T16:13:12.805000+00:00",
+    "magnitud": 2.6,
+    "profundidad_km": 10.0,
+    "latitud": 44.1501,
+    "longitud": 16.3808,
+    "pais": "",
+    "ciudad_referencia": "BOSNIA AND HERZEGOVINA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000238",
+    "fecha_primera_recepcion": "2026-12-03T16:16:46.477984+00:00",
+    "fecha_ultima_observacion": "2026-12-03T16:16:46.477984+00:00"
   }
 }
