@@ -119865,7 +119865,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-843",
     "fecha_primera_recepcion": "2026-12-03T10:56:24.769916+00:00",
-    "fecha_ultima_observacion": "2026-12-03T20:46:09.247943+00:00"
+    "fecha_ultima_observacion": "2026-12-03T20:51:49.215812+00:00"
   },
   "USGS:attpgujp": {
     "id": "attpgujp",
@@ -120790,5 +120790,33 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584912",
     "fecha_primera_recepcion": "2026-12-03T20:42:02.891460+00:00",
     "fecha_ultima_observacion": "2026-12-03T20:46:09.247943+00:00"
+  },
+  "EMSC:20261203_0000332": {
+    "id": "20261203_0000332",
+    "fecha_hora_utc": "2026-12-03T20:44:53+00:00",
+    "magnitud": 3.0,
+    "profundidad_km": 23.0,
+    "latitud": 13.193,
+    "longitud": -89.807,
+    "pais": "",
+    "ciudad_referencia": "OFFSHORE EL SALVADOR",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000332",
+    "fecha_primera_recepcion": "2026-12-03T20:51:49.215812+00:00",
+    "fecha_ultima_observacion": "2026-12-03T20:51:49.215812+00:00"
+  },
+  "USGS:ci41584920": {
+    "id": "ci41584920",
+    "fecha_hora_utc": "2026-12-03T20:44:02.900000+00:00",
+    "magnitud": 2.95,
+    "profundidad_km": 10.28,
+    "latitud": 32.87517,
+    "longitud": -116.22683,
+    "pais": "",
+    "ciudad_referencia": "27 km NW of Ocotillo, CA",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584920",
+    "fecha_primera_recepcion": "2026-12-03T20:51:49.215812+00:00",
+    "fecha_ultima_observacion": "2026-12-03T20:51:49.215812+00:00"
   }
 }
