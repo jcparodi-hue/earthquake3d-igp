@@ -122189,7 +122189,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-844",
     "fecha_primera_recepcion": "2026-12-04T16:06:23.727476+00:00",
-    "fecha_ultima_observacion": "2026-12-04T23:11:53.131892+00:00"
+    "fecha_ultima_observacion": "2026-12-04T23:16:29.923514+00:00"
   },
   "EMSC:20261204_0000202": {
     "id": "20261204_0000202",
@@ -122763,6 +122763,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261204_0000314",
     "fecha_primera_recepcion": "2026-12-04T23:11:53.131892+00:00",
-    "fecha_ultima_observacion": "2026-12-04T23:11:53.131892+00:00"
+    "fecha_ultima_observacion": "2026-12-04T23:16:29.923514+00:00"
+  },
+  "USGS:aka2026yaftsd": {
+    "id": "aka2026yaftsd",
+    "fecha_hora_utc": "2026-12-04T23:11:06.672000+00:00",
+    "magnitud": 2.8,
+    "profundidad_km": 5.0,
+    "latitud": 58.353,
+    "longitud": -135.622,
+    "pais": "",
+    "ciudad_referencia": "9 km SE of Gustavus, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yaftsd",
+    "fecha_primera_recepcion": "2026-12-04T23:16:29.923514+00:00",
+    "fecha_ultima_observacion": "2026-12-04T23:16:29.923514+00:00"
   }
 }

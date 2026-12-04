@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-04T23:11:53.131892+00:00",
+  "actualizado_utc": "2026-12-04T23:16:29.923514+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 154,
   "actualizacion_minutos": 5,
   "igp": 154,
-  "emsc": 2428,
+  "emsc": 2426,
   "usgs": 843,
-  "duplicados_eliminados": 755,
-  "eventos_publicados": 2670,
-  "evento_mas_reciente_utc": "2026-12-04T23:04:05+00:00",
+  "duplicados_eliminados": 754,
+  "eventos_publicados": 2669,
+  "evento_mas_reciente_utc": "2026-12-04T23:11:06.672000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 14,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-04T09:24:03+00:00",
-      "antiguedad_evento_mas_reciente_min": 827.8
+      "antiguedad_evento_mas_reciente_min": 832.4
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2428,
-      "eventos_recibidos": 2429,
+      "eventos_validos": 2426,
+      "eventos_recibidos": 2427,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-04T23:04:05+00:00",
-      "antiguedad_evento_mas_reciente_min": 7.8
+      "antiguedad_evento_mas_reciente_min": 12.4
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -35,8 +35,8 @@
       "eventos_validos": 843,
       "eventos_recibidos": 845,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-04T22:42:04.390000+00:00",
-      "antiguedad_evento_mas_reciente_min": 29.8
+      "evento_mas_reciente_utc": "2026-12-04T23:11:06.672000+00:00",
+      "antiguedad_evento_mas_reciente_min": 5.4
     }
   },
   "ultimo_evento": {
@@ -65,24 +65,24 @@
       "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261204_0000314"
     },
     "usgs": {
-      "id": "pr71540818",
-      "fecha_hora_utc": "2026-12-04T22:42:04.390000+00:00",
-      "magnitud": 2.99,
-      "profundidad_km": 79.36,
-      "latitud": 18.6205,
-      "longitud": -65.7601666666667,
+      "id": "aka2026yaftsd",
+      "fecha_hora_utc": "2026-12-04T23:11:06.672000+00:00",
+      "magnitud": 2.8,
+      "profundidad_km": 5.0,
+      "latitud": 58.353,
+      "longitud": -135.622,
       "pais": "",
-      "ciudad_referencia": "22 km NNE of Vieques, Puerto Rico",
+      "ciudad_referencia": "9 km SE of Gustavus, Alaska",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540818"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yaftsd"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-04T23:11:53.131892+00:00"
+    "hora_consulta_utc": "2026-12-04T23:16:29.923514+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-04T23:11:53.131892+00:00",
-  "combined_after_dedup": 2670
+  "updated_utc": "2026-12-04T23:16:29.923514+00:00",
+  "combined_after_dedup": 2669
 }
