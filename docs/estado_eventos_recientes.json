@@ -119865,7 +119865,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-843",
     "fecha_primera_recepcion": "2026-12-03T10:56:24.769916+00:00",
-    "fecha_ultima_observacion": "2026-12-04T03:16:47.460551+00:00"
+    "fecha_ultima_observacion": "2026-12-04T03:21:28.691483+00:00"
   },
   "USGS:attpgujp": {
     "id": "attpgujp",
@@ -121196,5 +121196,33 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufj9",
     "fecha_primera_recepcion": "2026-12-04T03:06:23.737537+00:00",
     "fecha_ultima_observacion": "2026-12-04T03:16:47.460551+00:00"
+  },
+  "EMSC:20261204_0000029": {
+    "id": "20261204_0000029",
+    "fecha_hora_utc": "2026-12-04T03:12:31.980000+00:00",
+    "magnitud": 2.5,
+    "profundidad_km": 11.0,
+    "latitud": 44.1916,
+    "longitud": 10.2771,
+    "pais": "",
+    "ciudad_referencia": "NORTHERN ITALY",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261204_0000029",
+    "fecha_primera_recepcion": "2026-12-04T03:21:28.691483+00:00",
+    "fecha_ultima_observacion": "2026-12-04T03:21:28.691483+00:00"
+  },
+  "USGS:aka2026xyryhb": {
+    "id": "aka2026xyryhb",
+    "fecha_hora_utc": "2026-12-04T03:16:56.077000+00:00",
+    "magnitud": 2.6,
+    "profundidad_km": 5.0,
+    "latitud": 57.025,
+    "longitud": -154.186,
+    "pais": "",
+    "ciudad_referencia": "8 km N of Akhiok, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xyryhb",
+    "fecha_primera_recepcion": "2026-12-04T03:21:28.691483+00:00",
+    "fecha_ultima_observacion": "2026-12-04T03:21:28.691483+00:00"
   }
 }
