@@ -119865,7 +119865,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-843",
     "fecha_primera_recepcion": "2026-12-03T10:56:24.769916+00:00",
-    "fecha_ultima_observacion": "2026-12-04T01:51:02.520205+00:00"
+    "fecha_ultima_observacion": "2026-12-04T01:56:31.510372+00:00"
   },
   "USGS:attpgujp": {
     "id": "attpgujp",
@@ -121084,5 +121084,33 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xyofzn",
     "fecha_primera_recepcion": "2026-12-04T01:31:46.882093+00:00",
     "fecha_ultima_observacion": "2026-12-04T01:51:02.520205+00:00"
+  },
+  "EMSC:20261204_0000009": {
+    "id": "20261204_0000009",
+    "fecha_hora_utc": "2026-12-04T01:35:54.672000+00:00",
+    "magnitud": 4.4,
+    "profundidad_km": 115.0,
+    "latitud": 15.2264,
+    "longitud": -92.5331,
+    "pais": "",
+    "ciudad_referencia": "CHIAPAS, MEXICO",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261204_0000009",
+    "fecha_primera_recepcion": "2026-12-04T01:56:31.510372+00:00",
+    "fecha_ultima_observacion": "2026-12-04T01:56:31.510372+00:00"
+  },
+  "USGS:aka2026xyoxvq": {
+    "id": "aka2026xyoxvq",
+    "fecha_hora_utc": "2026-12-04T01:47:24.704000+00:00",
+    "magnitud": 2.6,
+    "profundidad_km": 101.9,
+    "latitud": 54.399,
+    "longitud": -165.532,
+    "pais": "",
+    "ciudad_referencia": "33 km NNE of Akutan, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xyoxvq",
+    "fecha_primera_recepcion": "2026-12-04T01:56:31.510372+00:00",
+    "fecha_ultima_observacion": "2026-12-04T01:56:31.510372+00:00"
   }
 }
