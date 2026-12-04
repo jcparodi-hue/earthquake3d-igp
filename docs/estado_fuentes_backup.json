@@ -1,13 +1,13 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-04T21:41:29.201589+00:00",
+  "actualizado_utc": "2026-12-04T21:46:46.625232+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 154,
   "actualizacion_minutos": 5,
   "igp": 154,
-  "emsc": 2428,
-  "usgs": 840,
-  "duplicados_eliminados": 752,
+  "emsc": 2429,
+  "usgs": 841,
+  "duplicados_eliminados": 754,
   "eventos_publicados": 2670,
   "evento_mas_reciente_utc": "2026-12-04T21:12:57.518939+00:00",
   "salud_fuentes": {
@@ -18,25 +18,25 @@
       "eventos_recibidos": 15,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-04T09:24:03+00:00",
-      "antiguedad_evento_mas_reciente_min": 737.4
+      "antiguedad_evento_mas_reciente_min": 742.7
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2428,
-      "eventos_recibidos": 2429,
+      "eventos_validos": 2429,
+      "eventos_recibidos": 2430,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-04T21:12:57.518939+00:00",
-      "antiguedad_evento_mas_reciente_min": 28.5
+      "antiguedad_evento_mas_reciente_min": 33.8
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 840,
-      "eventos_recibidos": 842,
+      "eventos_validos": 841,
+      "eventos_recibidos": 843,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-04T19:29:29.830000+00:00",
-      "antiguedad_evento_mas_reciente_min": 132.0
+      "antiguedad_evento_mas_reciente_min": 137.3
     }
   },
   "ultimo_evento": {
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-04T21:41:29.201589+00:00"
+    "hora_consulta_utc": "2026-12-04T21:46:46.625232+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-04T21:41:29.201589+00:00",
+  "updated_utc": "2026-12-04T21:46:46.625232+00:00",
   "combined_after_dedup": 2670
 }
