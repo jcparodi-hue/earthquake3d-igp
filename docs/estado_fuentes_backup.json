@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-04T02:36:43.395387+00:00",
+  "actualizado_utc": "2026-12-04T02:41:46.093705+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 153,
   "actualizacion_minutos": 5,
   "igp": 153,
   "emsc": 2435,
-  "usgs": 839,
+  "usgs": 838,
   "duplicados_eliminados": 737,
-  "eventos_publicados": 2690,
-  "evento_mas_reciente_utc": "2026-12-04T02:33:06+00:00",
+  "eventos_publicados": 2689,
+  "evento_mas_reciente_utc": "2026-12-04T02:33:04+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 16,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-02T10:17:18+00:00",
-      "antiguedad_evento_mas_reciente_min": 2419.4
+      "antiguedad_evento_mas_reciente_min": 2424.5
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,17 +26,17 @@
       "eventos_validos": 2435,
       "eventos_recibidos": 2436,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-04T02:33:06+00:00",
-      "antiguedad_evento_mas_reciente_min": 3.6
+      "evento_mas_reciente_utc": "2026-12-04T02:33:04+00:00",
+      "antiguedad_evento_mas_reciente_min": 8.7
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 839,
-      "eventos_recibidos": 841,
+      "eventos_validos": 838,
+      "eventos_recibidos": 840,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-04T01:47:24.485000+00:00",
-      "antiguedad_evento_mas_reciente_min": 49.3
+      "antiguedad_evento_mas_reciente_min": 54.4
     }
   },
   "ultimo_evento": {
@@ -54,11 +54,11 @@
     },
     "emsc": {
       "id": "20261204_0000017",
-      "fecha_hora_utc": "2026-12-04T02:33:06+00:00",
+      "fecha_hora_utc": "2026-12-04T02:33:04+00:00",
       "magnitud": 4.0,
-      "profundidad_km": 126.0,
-      "latitud": -21.3,
-      "longitud": -68.68,
+      "profundidad_km": 114.3,
+      "latitud": -21.26,
+      "longitud": -68.58,
       "pais": "",
       "ciudad_referencia": "ANTOFAGASTA, CHILE",
       "fuente": "EMSC",
@@ -79,10 +79,10 @@
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
-    "eventos_rechazados_registrados": 1,
-    "hora_consulta_utc": "2026-12-04T02:36:43.395387+00:00"
+    "eventos_rechazados_registrados": 0,
+    "hora_consulta_utc": "2026-12-04T02:41:46.093705+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-04T02:36:43.395387+00:00",
-  "combined_after_dedup": 2690
+  "updated_utc": "2026-12-04T02:41:46.093705+00:00",
+  "combined_after_dedup": 2689
 }
