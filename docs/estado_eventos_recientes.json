@@ -119865,7 +119865,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-843",
     "fecha_primera_recepcion": "2026-12-03T10:56:24.769916+00:00",
-    "fecha_ultima_observacion": "2026-12-04T06:06:26.565064+00:00"
+    "fecha_ultima_observacion": "2026-12-04T06:11:46.130140+00:00"
   },
   "USGS:attpgujp": {
     "id": "attpgujp",
@@ -121391,6 +121391,20 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41585184",
     "fecha_primera_recepcion": "2026-12-04T05:51:25.383833+00:00",
-    "fecha_ultima_observacion": "2026-12-04T06:06:26.565064+00:00"
+    "fecha_ultima_observacion": "2026-12-04T06:11:46.130140+00:00"
+  },
+  "EMSC:20261204_0000061": {
+    "id": "20261204_0000061",
+    "fecha_hora_utc": "2026-12-04T06:03:51.100000+00:00",
+    "magnitud": 4.0,
+    "profundidad_km": 10.0,
+    "latitud": 35.94,
+    "longitud": 35.81,
+    "pais": "",
+    "ciudad_referencia": "NEAR THE COAST OF SYRIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261204_0000061",
+    "fecha_primera_recepcion": "2026-12-04T06:11:46.130140+00:00",
+    "fecha_ultima_observacion": "2026-12-04T06:11:46.130140+00:00"
   }
 }
