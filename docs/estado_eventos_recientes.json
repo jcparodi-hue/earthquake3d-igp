@@ -119865,7 +119865,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-843",
     "fecha_primera_recepcion": "2026-12-03T10:56:24.769916+00:00",
-    "fecha_ultima_observacion": "2026-12-03T23:56:48.367862+00:00"
+    "fecha_ultima_observacion": "2026-12-04T00:01:37.916263+00:00"
   },
   "USGS:attpgujp": {
     "id": "attpgujp",
@@ -120957,7 +120957,7 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261203_0000371",
     "fecha_primera_recepcion": "2026-12-03T23:46:11.981115+00:00",
-    "fecha_ultima_observacion": "2026-12-03T23:56:48.367862+00:00"
+    "fecha_ultima_observacion": "2026-12-04T00:01:37.916263+00:00"
   },
   "USGS:aka2026xyjpyn": {
     "id": "aka2026xyjpyn",
@@ -120986,5 +120986,19 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufh6",
     "fecha_primera_recepcion": "2026-12-03T23:56:48.367862+00:00",
     "fecha_ultima_observacion": "2026-12-03T23:56:48.367862+00:00"
+  },
+  "USGS:aka2026xyledx": {
+    "id": "aka2026xyledx",
+    "fecha_hora_utc": "2026-12-03T23:53:48.450000+00:00",
+    "magnitud": 2.7,
+    "profundidad_km": 18.7,
+    "latitud": 51.37,
+    "longitud": -176.139,
+    "pais": "",
+    "ciudad_referencia": "65 km SSE of Adak, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xyledx",
+    "fecha_primera_recepcion": "2026-12-04T00:01:37.916263+00:00",
+    "fecha_ultima_observacion": "2026-12-04T00:01:37.916263+00:00"
   }
 }
