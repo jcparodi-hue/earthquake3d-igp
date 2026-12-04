@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-04T05:51:25.383833+00:00",
+  "actualizado_utc": "2026-12-04T05:56:24.576330+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 153,
   "actualizacion_minutos": 5,
@@ -9,7 +9,7 @@
   "usgs": 830,
   "duplicados_eliminados": 734,
   "eventos_publicados": 2679,
-  "evento_mas_reciente_utc": "2026-12-04T05:49:04.430000+00:00",
+  "evento_mas_reciente_utc": "2026-12-04T05:49:04.410000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 15,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-02T10:17:18+00:00",
-      "antiguedad_evento_mas_reciente_min": 2614.1
+      "antiguedad_evento_mas_reciente_min": 2619.1
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,8 +26,8 @@
       "eventos_validos": 2430,
       "eventos_recibidos": 2431,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-04T05:49:04.430000+00:00",
-      "antiguedad_evento_mas_reciente_min": 2.3
+      "evento_mas_reciente_utc": "2026-12-04T05:49:04.410000+00:00",
+      "antiguedad_evento_mas_reciente_min": 7.3
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -35,8 +35,8 @@
       "eventos_validos": 830,
       "eventos_recibidos": 832,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-04T05:49:04.430000+00:00",
-      "antiguedad_evento_mas_reciente_min": 2.3
+      "evento_mas_reciente_utc": "2026-12-04T05:49:04.410000+00:00",
+      "antiguedad_evento_mas_reciente_min": 7.3
     }
   },
   "ultimo_evento": {
@@ -54,11 +54,11 @@
     },
     "emsc": {
       "id": "20261204_0000057",
-      "fecha_hora_utc": "2026-12-04T05:49:04.430000+00:00",
+      "fecha_hora_utc": "2026-12-04T05:49:04.410000+00:00",
       "magnitud": 2.8,
-      "profundidad_km": 10.3,
-      "latitud": 32.874,
-      "longitud": -116.2237,
+      "profundidad_km": 10.0,
+      "latitud": 32.8747,
+      "longitud": -116.224,
       "pais": "",
       "ciudad_referencia": "SOUTHERN CALIFORNIA",
       "fuente": "EMSC",
@@ -66,11 +66,11 @@
     },
     "usgs": {
       "id": "ci41585184",
-      "fecha_hora_utc": "2026-12-04T05:49:04.430000+00:00",
-      "magnitud": 2.82,
-      "profundidad_km": 10.3,
-      "latitud": 32.874,
-      "longitud": -116.22366,
+      "fecha_hora_utc": "2026-12-04T05:49:04.410000+00:00",
+      "magnitud": 2.75,
+      "profundidad_km": 10.01,
+      "latitud": 32.87467,
+      "longitud": -116.224,
       "pais": "",
       "ciudad_referencia": "27 km NW of Ocotillo, CA",
       "fuente": "USGS",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-04T05:51:25.383833+00:00"
+    "hora_consulta_utc": "2026-12-04T05:56:24.576330+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-04T05:51:25.383833+00:00",
+  "updated_utc": "2026-12-04T05:56:24.576330+00:00",
   "combined_after_dedup": 2679
 }
