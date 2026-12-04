@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-04T19:29:14.374509+00:00",
+  "actualizado_utc": "2026-12-04T19:31:32.969591+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 154,
   "actualizacion_minutos": 5,
   "igp": 154,
-  "emsc": 2428,
-  "usgs": 804,
-  "duplicados_eliminados": 727,
-  "eventos_publicados": 2659,
-  "evento_mas_reciente_utc": "2026-12-04T19:20:05+00:00",
+  "emsc": 2430,
+  "usgs": 806,
+  "duplicados_eliminados": 729,
+  "eventos_publicados": 2661,
+  "evento_mas_reciente_utc": "2026-12-04T19:29:29.830000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 15,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-04T09:24:03+00:00",
-      "antiguedad_evento_mas_reciente_min": 605.2
+      "antiguedad_evento_mas_reciente_min": 607.5
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2428,
-      "eventos_recibidos": 2429,
+      "eventos_validos": 2430,
+      "eventos_recibidos": 2431,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-04T19:20:05+00:00",
-      "antiguedad_evento_mas_reciente_min": 9.2
+      "evento_mas_reciente_utc": "2026-12-04T19:29:29.830000+00:00",
+      "antiguedad_evento_mas_reciente_min": 2.1
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 804,
-      "eventos_recibidos": 806,
+      "eventos_validos": 806,
+      "eventos_recibidos": 808,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-04T18:54:13.277000+00:00",
-      "antiguedad_evento_mas_reciente_min": 35.0
+      "evento_mas_reciente_utc": "2026-12-04T19:29:29.830000+00:00",
+      "antiguedad_evento_mas_reciente_min": 2.1
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-844"
     },
     "emsc": {
-      "id": "20261204_0000253",
-      "fecha_hora_utc": "2026-12-04T19:20:05+00:00",
+      "id": "20261204_0000255",
+      "fecha_hora_utc": "2026-12-04T19:29:29.830000+00:00",
       "magnitud": 2.7,
-      "profundidad_km": 120.7,
-      "latitud": -21.24,
-      "longitud": -68.72,
+      "profundidad_km": 6.4,
+      "latitud": 36.8687,
+      "longitud": -121.6198,
       "pais": "",
-      "ciudad_referencia": "ANTOFAGASTA, CHILE",
+      "ciudad_referencia": "CENTRAL CALIFORNIA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261204_0000253"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261204_0000255"
     },
     "usgs": {
-      "id": "us6000ufq1",
-      "fecha_hora_utc": "2026-12-04T18:54:13.277000+00:00",
-      "magnitud": 4.2,
-      "profundidad_km": 273.878,
-      "latitud": 6.3753,
-      "longitud": 125.0554,
+      "id": "nc75473696",
+      "fecha_hora_utc": "2026-12-04T19:29:29.830000+00:00",
+      "magnitud": 2.73,
+      "profundidad_km": 6.3899998664856,
+      "latitud": 36.8686676025391,
+      "longitud": -121.619834899902,
       "pais": "",
-      "ciudad_referencia": "6 km S of Lampitak, Philippines",
+      "ciudad_referencia": "3 km SE of Aromas, CA",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufq1"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473696"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-04T19:29:14.374509+00:00"
+    "hora_consulta_utc": "2026-12-04T19:31:32.969591+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-04T19:29:14.374509+00:00",
-  "combined_after_dedup": 2659
+  "updated_utc": "2026-12-04T19:31:32.969591+00:00",
+  "combined_after_dedup": 2661
 }
