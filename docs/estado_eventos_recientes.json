@@ -119865,7 +119865,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-843",
     "fecha_primera_recepcion": "2026-12-03T10:56:24.769916+00:00",
-    "fecha_ultima_observacion": "2026-12-04T14:51:52.240140+00:00"
+    "fecha_ultima_observacion": "2026-12-04T15:01:44.176005+00:00"
   },
   "USGS:attpgujp": {
     "id": "attpgujp",
@@ -122106,5 +122106,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261204_0000185",
     "fecha_primera_recepcion": "2026-12-04T14:51:52.240140+00:00",
     "fecha_ultima_observacion": "2026-12-04T14:51:52.240140+00:00"
+  },
+  "EMSC:20261204_0000188": {
+    "id": "20261204_0000188",
+    "fecha_hora_utc": "2026-12-04T14:53:59+00:00",
+    "magnitud": 2.5,
+    "profundidad_km": 10.0,
+    "latitud": -8.42,
+    "longitud": 121.43,
+    "pais": "",
+    "ciudad_referencia": "FLORES REGION, INDONESIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261204_0000188",
+    "fecha_primera_recepcion": "2026-12-04T15:01:44.176005+00:00",
+    "fecha_ultima_observacion": "2026-12-04T15:01:44.176005+00:00"
+  },
+  "USGS:pr71540803": {
+    "id": "pr71540803",
+    "fecha_hora_utc": "2026-12-04T14:01:13.280000+00:00",
+    "magnitud": 2.68,
+    "profundidad_km": 11.14,
+    "latitud": 17.8753333333333,
+    "longitud": -66.6446666666667,
+    "pais": "",
+    "ciudad_referencia": "15 km S of Ponce, Puerto Rico",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540803",
+    "fecha_primera_recepcion": "2026-12-04T15:01:44.176005+00:00",
+    "fecha_ultima_observacion": "2026-12-04T15:01:44.176005+00:00"
   }
 }

@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-04T14:51:52.240140+00:00",
+  "actualizado_utc": "2026-12-04T15:01:44.176005+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 153,
   "actualizacion_minutos": 5,
   "igp": 153,
-  "emsc": 2421,
-  "usgs": 803,
-  "duplicados_eliminados": 723,
-  "eventos_publicados": 2654,
-  "evento_mas_reciente_utc": "2026-12-04T14:47:10+00:00",
+  "emsc": 2422,
+  "usgs": 804,
+  "duplicados_eliminados": 724,
+  "eventos_publicados": 2655,
+  "evento_mas_reciente_utc": "2026-12-04T14:53:59+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 14,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-02T10:17:18+00:00",
-      "antiguedad_evento_mas_reciente_min": 3154.6
+      "antiguedad_evento_mas_reciente_min": 3164.4
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2421,
-      "eventos_recibidos": 2422,
+      "eventos_validos": 2422,
+      "eventos_recibidos": 2423,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-04T14:47:10+00:00",
-      "antiguedad_evento_mas_reciente_min": 4.7
+      "evento_mas_reciente_utc": "2026-12-04T14:53:59+00:00",
+      "antiguedad_evento_mas_reciente_min": 7.8
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 803,
-      "eventos_recibidos": 805,
+      "eventos_validos": 804,
+      "eventos_recibidos": 806,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-04T12:47:24.141000+00:00",
-      "antiguedad_evento_mas_reciente_min": 124.5
+      "evento_mas_reciente_utc": "2026-12-04T14:01:13.280000+00:00",
+      "antiguedad_evento_mas_reciente_min": 60.5
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-843"
     },
     "emsc": {
-      "id": "20261204_0000185",
-      "fecha_hora_utc": "2026-12-04T14:47:10+00:00",
-      "magnitud": 4.0,
-      "profundidad_km": 56.2,
-      "latitud": -36.92,
-      "longitud": -72.44,
+      "id": "20261204_0000188",
+      "fecha_hora_utc": "2026-12-04T14:53:59+00:00",
+      "magnitud": 2.5,
+      "profundidad_km": 10.0,
+      "latitud": -8.42,
+      "longitud": 121.43,
       "pais": "",
-      "ciudad_referencia": "BIO-BIO, CHILE",
+      "ciudad_referencia": "FLORES REGION, INDONESIA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261204_0000185"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261204_0000188"
     },
     "usgs": {
-      "id": "us6000uflx",
-      "fecha_hora_utc": "2026-12-04T12:47:24.141000+00:00",
-      "magnitud": 5.3,
-      "profundidad_km": 10.0,
-      "latitud": -10.5212,
-      "longitud": 164.7775,
+      "id": "pr71540803",
+      "fecha_hora_utc": "2026-12-04T14:01:13.280000+00:00",
+      "magnitud": 2.68,
+      "profundidad_km": 11.14,
+      "latitud": 17.8753333333333,
+      "longitud": -66.6446666666667,
       "pais": "",
-      "ciudad_referencia": "113 km WNW of Lata, Solomon Islands",
+      "ciudad_referencia": "15 km S of Ponce, Puerto Rico",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uflx"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540803"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-04T14:51:52.240140+00:00"
+    "hora_consulta_utc": "2026-12-04T15:01:44.176005+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-04T14:51:52.240140+00:00",
-  "combined_after_dedup": 2654
+  "updated_utc": "2026-12-04T15:01:44.176005+00:00",
+  "combined_after_dedup": 2655
 }
