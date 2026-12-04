@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-04T10:26:46.865503+00:00",
+  "actualizado_utc": "2026-12-04T10:31:15.326213+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 153,
   "actualizacion_minutos": 5,
   "igp": 153,
   "emsc": 2421,
-  "usgs": 818,
-  "duplicados_eliminados": 733,
+  "usgs": 817,
+  "duplicados_eliminados": 732,
   "eventos_publicados": 2659,
-  "evento_mas_reciente_utc": "2026-12-04T10:19:57+00:00",
+  "evento_mas_reciente_utc": "2026-12-04T10:19:58+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 15,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-02T10:17:18+00:00",
-      "antiguedad_evento_mas_reciente_min": 2889.5
+      "antiguedad_evento_mas_reciente_min": 2894.0
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,17 +26,17 @@
       "eventos_validos": 2421,
       "eventos_recibidos": 2422,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-04T10:19:57+00:00",
-      "antiguedad_evento_mas_reciente_min": 6.8
+      "evento_mas_reciente_utc": "2026-12-04T10:19:58+00:00",
+      "antiguedad_evento_mas_reciente_min": 11.3
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 818,
-      "eventos_recibidos": 820,
+      "eventos_validos": 817,
+      "eventos_recibidos": 819,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-04T09:18:08.230000+00:00",
-      "antiguedad_evento_mas_reciente_min": 68.6
+      "antiguedad_evento_mas_reciente_min": 73.1
     }
   },
   "ultimo_evento": {
@@ -54,11 +54,11 @@
     },
     "emsc": {
       "id": "20261204_0000123",
-      "fecha_hora_utc": "2026-12-04T10:19:57+00:00",
-      "magnitud": 4.1,
-      "profundidad_km": 10.0,
-      "latitud": -20.2,
-      "longitud": -70.89,
+      "fecha_hora_utc": "2026-12-04T10:19:58+00:00",
+      "magnitud": 4.2,
+      "profundidad_km": 31.4,
+      "latitud": -20.16,
+      "longitud": -70.77,
       "pais": "",
       "ciudad_referencia": "OFFSHORE TARAPACA, CHILE",
       "fuente": "EMSC",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-04T10:26:46.865503+00:00"
+    "hora_consulta_utc": "2026-12-04T10:31:15.326213+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-04T10:26:46.865503+00:00",
+  "updated_utc": "2026-12-04T10:31:15.326213+00:00",
   "combined_after_dedup": 2659
 }
