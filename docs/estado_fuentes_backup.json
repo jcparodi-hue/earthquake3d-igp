@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-05T01:21:29.365347+00:00",
+  "actualizado_utc": "2026-12-05T01:26:12.648154+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 154,
   "actualizacion_minutos": 5,
   "igp": 154,
   "emsc": 2449,
   "usgs": 855,
-  "duplicados_eliminados": 758,
-  "eventos_publicados": 2700,
-  "evento_mas_reciente_utc": "2026-12-05T01:08:47.420000+00:00",
+  "duplicados_eliminados": 759,
+  "eventos_publicados": 2699,
+  "evento_mas_reciente_utc": "2026-12-05T01:08:46.312000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 13,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-04T09:24:03+00:00",
-      "antiguedad_evento_mas_reciente_min": 957.4
+      "antiguedad_evento_mas_reciente_min": 962.2
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,8 +26,8 @@
       "eventos_validos": 2449,
       "eventos_recibidos": 2450,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-05T01:07:48+00:00",
-      "antiguedad_evento_mas_reciente_min": 13.7
+      "evento_mas_reciente_utc": "2026-12-05T01:08:46.312000+00:00",
+      "antiguedad_evento_mas_reciente_min": 17.4
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 857,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-05T01:08:47.420000+00:00",
-      "antiguedad_evento_mas_reciente_min": 12.7
+      "antiguedad_evento_mas_reciente_min": 17.4
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-844"
     },
     "emsc": {
-      "id": "20261205_0000019",
-      "fecha_hora_utc": "2026-12-05T01:07:48+00:00",
-      "magnitud": 2.7,
-      "profundidad_km": 115.1,
-      "latitud": -21.13,
-      "longitud": -68.85,
+      "id": "20261205_0000021",
+      "fecha_hora_utc": "2026-12-05T01:08:46.312000+00:00",
+      "magnitud": 2.9,
+      "profundidad_km": 67.1,
+      "latitud": 61.4787,
+      "longitud": -150.7666,
       "pais": "",
-      "ciudad_referencia": "TARAPACA, CHILE",
+      "ciudad_referencia": "SOUTHERN ALASKA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261205_0000019"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261205_0000021"
     },
     "usgs": {
       "id": "aka2026yajqdj",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-05T01:21:29.365347+00:00"
+    "hora_consulta_utc": "2026-12-05T01:26:12.648154+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-05T01:21:29.365347+00:00",
-  "combined_after_dedup": 2700
+  "updated_utc": "2026-12-05T01:26:12.648154+00:00",
+  "combined_after_dedup": 2699
 }
