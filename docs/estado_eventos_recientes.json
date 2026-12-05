@@ -122189,7 +122189,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-844",
     "fecha_primera_recepcion": "2026-12-04T16:06:23.727476+00:00",
-    "fecha_ultima_observacion": "2026-12-05T04:16:15.327191+00:00"
+    "fecha_ultima_observacion": "2026-12-05T04:21:47.450985+00:00"
   },
   "EMSC:20261204_0000202": {
     "id": "20261204_0000202",
@@ -123281,6 +123281,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261205_0000057",
     "fecha_primera_recepcion": "2026-12-05T04:16:15.327191+00:00",
-    "fecha_ultima_observacion": "2026-12-05T04:16:15.327191+00:00"
+    "fecha_ultima_observacion": "2026-12-05T04:21:47.450985+00:00"
+  },
+  "USGS:us6000ufuw": {
+    "id": "us6000ufuw",
+    "fecha_hora_utc": "2026-12-05T03:36:38.309000+00:00",
+    "magnitud": 4.7,
+    "profundidad_km": 10.0,
+    "latitud": -8.2088,
+    "longitud": 129.0866,
+    "pais": "",
+    "ciudad_referencia": "232 km E of Lospalos, Timor Leste",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufuw",
+    "fecha_primera_recepcion": "2026-12-05T04:21:47.450985+00:00",
+    "fecha_ultima_observacion": "2026-12-05T04:21:47.450985+00:00"
   }
 }
