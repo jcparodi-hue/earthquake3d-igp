@@ -122189,7 +122189,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-844",
     "fecha_primera_recepcion": "2026-12-04T16:06:23.727476+00:00",
-    "fecha_ultima_observacion": "2026-12-05T00:26:27.284556+00:00"
+    "fecha_ultima_observacion": "2026-12-05T00:31:36.937539+00:00"
   },
   "EMSC:20261204_0000202": {
     "id": "20261204_0000202",
@@ -122904,5 +122904,33 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41585528",
     "fecha_primera_recepcion": "2026-12-05T00:26:27.284556+00:00",
     "fecha_ultima_observacion": "2026-12-05T00:26:27.284556+00:00"
+  },
+  "EMSC:20261205_0000003": {
+    "id": "20261205_0000003",
+    "fecha_hora_utc": "2026-12-05T00:27:16.976641+00:00",
+    "magnitud": 2.6,
+    "profundidad_km": 0.7,
+    "latitud": 35.6169,
+    "longitud": -98.0421,
+    "pais": "",
+    "ciudad_referencia": "OKLAHOMA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261205_0000003",
+    "fecha_primera_recepcion": "2026-12-05T00:31:36.937539+00:00",
+    "fecha_ultima_observacion": "2026-12-05T00:31:36.937539+00:00"
+  },
+  "USGS:ok2026xtoy": {
+    "id": "ok2026xtoy",
+    "fecha_hora_utc": "2026-12-05T00:27:16.976000+00:00",
+    "magnitud": 2.61,
+    "profundidad_km": 0.7336326838,
+    "latitud": 35.61688614,
+    "longitud": -98.04213715,
+    "pais": "",
+    "ciudad_referencia": "7 km ENE of Calumet, Oklahoma",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ok2026xtoy",
+    "fecha_primera_recepcion": "2026-12-05T00:31:36.937539+00:00",
+    "fecha_ultima_observacion": "2026-12-05T00:31:36.937539+00:00"
   }
 }
