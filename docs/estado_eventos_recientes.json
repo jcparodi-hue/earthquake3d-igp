@@ -122189,7 +122189,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-844",
     "fecha_primera_recepcion": "2026-12-04T16:06:23.727476+00:00",
-    "fecha_ultima_observacion": "2026-12-05T13:01:34.917380+00:00"
+    "fecha_ultima_observacion": "2026-12-05T13:06:05.367566+00:00"
   },
   "EMSC:20261204_0000202": {
     "id": "20261204_0000202",
@@ -123870,5 +123870,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261205_0000167",
     "fecha_primera_recepcion": "2026-12-05T12:51:30.456882+00:00",
     "fecha_ultima_observacion": "2026-12-05T13:01:34.917380+00:00"
+  },
+  "EMSC:20261205_0000169": {
+    "id": "20261205_0000169",
+    "fecha_hora_utc": "2026-12-05T12:46:55.631000+00:00",
+    "magnitud": 4.6,
+    "profundidad_km": 69.6,
+    "latitud": -21.605,
+    "longitud": -70.0729,
+    "pais": "",
+    "ciudad_referencia": "ANTOFAGASTA, CHILE",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261205_0000169",
+    "fecha_primera_recepcion": "2026-12-05T13:06:05.367566+00:00",
+    "fecha_ultima_observacion": "2026-12-05T13:06:05.367566+00:00"
+  },
+  "USGS:us6000ufx5": {
+    "id": "us6000ufx5",
+    "fecha_hora_utc": "2026-12-05T12:46:55.631000+00:00",
+    "magnitud": 4.6,
+    "profundidad_km": 69.558,
+    "latitud": -21.605,
+    "longitud": -70.0729,
+    "pais": "",
+    "ciudad_referencia": "55 km NNE of Tocopilla, Chile",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx5",
+    "fecha_primera_recepcion": "2026-12-05T13:06:05.367566+00:00",
+    "fecha_ultima_observacion": "2026-12-05T13:06:05.367566+00:00"
   }
 }
