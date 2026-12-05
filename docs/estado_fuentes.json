@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-05T01:31:32.253653+00:00",
+  "actualizado_utc": "2026-12-05T01:36:09.498723+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 154,
   "actualizacion_minutos": 5,
   "igp": 154,
-  "emsc": 2449,
+  "emsc": 2450,
   "usgs": 855,
   "duplicados_eliminados": 759,
-  "eventos_publicados": 2699,
-  "evento_mas_reciente_utc": "2026-12-05T01:08:46.312000+00:00",
+  "eventos_publicados": 2700,
+  "evento_mas_reciente_utc": "2026-12-05T01:29:39.503756+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 13,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-04T09:24:03+00:00",
-      "antiguedad_evento_mas_reciente_min": 967.5
+      "antiguedad_evento_mas_reciente_min": 972.1
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2449,
-      "eventos_recibidos": 2450,
+      "eventos_validos": 2450,
+      "eventos_recibidos": 2451,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-05T01:08:46.312000+00:00",
-      "antiguedad_evento_mas_reciente_min": 22.8
+      "evento_mas_reciente_utc": "2026-12-05T01:29:39.503756+00:00",
+      "antiguedad_evento_mas_reciente_min": 6.5
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 857,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-05T01:08:47.420000+00:00",
-      "antiguedad_evento_mas_reciente_min": 22.7
+      "antiguedad_evento_mas_reciente_min": 27.4
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-844"
     },
     "emsc": {
-      "id": "20261205_0000021",
-      "fecha_hora_utc": "2026-12-05T01:08:46.312000+00:00",
-      "magnitud": 2.9,
-      "profundidad_km": 67.1,
-      "latitud": 61.4787,
-      "longitud": -150.7666,
+      "id": "20261205_0000024",
+      "fecha_hora_utc": "2026-12-05T01:29:39.503756+00:00",
+      "magnitud": 3.0,
+      "profundidad_km": 21.0,
+      "latitud": -37.934,
+      "longitud": 178.7062,
       "pais": "",
-      "ciudad_referencia": "SOUTHERN ALASKA",
+      "ciudad_referencia": "OFF E. COAST OF N. ISLAND, N.Z.",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261205_0000021"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261205_0000024"
     },
     "usgs": {
       "id": "aka2026yajqdj",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-05T01:31:32.253653+00:00"
+    "hora_consulta_utc": "2026-12-05T01:36:09.498723+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-05T01:31:32.253653+00:00",
-  "combined_after_dedup": 2699
+  "updated_utc": "2026-12-05T01:36:09.498723+00:00",
+  "combined_after_dedup": 2700
 }
