@@ -123939,7 +123939,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-846",
     "fecha_primera_recepcion": "2026-12-05T13:31:32.326288+00:00",
-    "fecha_ultima_observacion": "2026-12-05T20:01:33.654883+00:00"
+    "fecha_ultima_observacion": "2026-12-05T20:36:28.129601+00:00"
   },
   "EMSC:20261205_0000177": {
     "id": "20261205_0000177",
@@ -124318,5 +124318,33 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybuvvr",
     "fecha_primera_recepcion": "2026-12-05T19:46:55.898835+00:00",
     "fecha_ultima_observacion": "2026-12-05T20:01:33.654883+00:00"
+  },
+  "EMSC:20261205_0000268": {
+    "id": "20261205_0000268",
+    "fecha_hora_utc": "2026-12-05T20:28:30+00:00",
+    "magnitud": 4.1,
+    "profundidad_km": 70.0,
+    "latitud": 29.4,
+    "longitud": 129.9,
+    "pais": "",
+    "ciudad_referencia": "RYUKYU ISLANDS, JAPAN",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261205_0000268",
+    "fecha_primera_recepcion": "2026-12-05T20:36:28.129601+00:00",
+    "fecha_ultima_observacion": "2026-12-05T20:36:28.129601+00:00"
+  },
+  "USGS:aka2026ybvxuq": {
+    "id": "aka2026ybvxuq",
+    "fecha_hora_utc": "2026-12-05T20:15:14.806000+00:00",
+    "magnitud": 2.6,
+    "profundidad_km": 0.0,
+    "latitud": 62.276,
+    "longitud": -149.797,
+    "pais": "",
+    "ciudad_referencia": "13 km NNE of Susitna North, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybvxuq",
+    "fecha_primera_recepcion": "2026-12-05T20:36:28.129601+00:00",
+    "fecha_ultima_observacion": "2026-12-05T20:36:28.129601+00:00"
   }
 }
