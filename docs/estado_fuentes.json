@@ -1,14 +1,14 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-05T16:21:10.516710+00:00",
+  "actualizado_utc": "2026-12-05T16:26:47.195676+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 156,
   "actualizacion_minutos": 5,
   "igp": 156,
-  "emsc": 2455,
-  "usgs": 854,
-  "duplicados_eliminados": 765,
-  "eventos_publicados": 2700,
+  "emsc": 2454,
+  "usgs": 853,
+  "duplicados_eliminados": 764,
+  "eventos_publicados": 2699,
   "evento_mas_reciente_utc": "2026-12-05T16:06:47+00:00",
   "salud_fuentes": {
     "igp": {
@@ -18,25 +18,25 @@
       "eventos_recibidos": 13,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-05T09:45:08+00:00",
-      "antiguedad_evento_mas_reciente_min": 396.0
+      "antiguedad_evento_mas_reciente_min": 401.7
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2455,
-      "eventos_recibidos": 2456,
+      "eventos_validos": 2454,
+      "eventos_recibidos": 2455,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-05T16:06:47+00:00",
-      "antiguedad_evento_mas_reciente_min": 14.4
+      "antiguedad_evento_mas_reciente_min": 20.0
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 854,
-      "eventos_recibidos": 856,
+      "eventos_validos": 853,
+      "eventos_recibidos": 855,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-05T15:16:19.880000+00:00",
-      "antiguedad_evento_mas_reciente_min": 64.8
+      "antiguedad_evento_mas_reciente_min": 70.5
     }
   },
   "ultimo_evento": {
@@ -55,10 +55,10 @@
     "emsc": {
       "id": "20261205_0000219",
       "fecha_hora_utc": "2026-12-05T16:06:47+00:00",
-      "magnitud": 3.2,
+      "magnitud": 3.4,
       "profundidad_km": 10.0,
-      "latitud": 29.2132,
-      "longitud": 93.842,
+      "latitud": 29.187,
+      "longitud": 93.9,
       "pais": "",
       "ciudad_referencia": "EASTERN XIZANG",
       "fuente": "EMSC",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-05T16:21:10.516710+00:00"
+    "hora_consulta_utc": "2026-12-05T16:26:47.195676+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-05T16:21:10.516710+00:00",
-  "combined_after_dedup": 2700
+  "updated_utc": "2026-12-05T16:26:47.195676+00:00",
+  "combined_after_dedup": 2699
 }
