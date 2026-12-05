@@ -122189,7 +122189,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-844",
     "fecha_primera_recepcion": "2026-12-04T16:06:23.727476+00:00",
-    "fecha_ultima_observacion": "2026-12-04T23:56:45.977344+00:00"
+    "fecha_ultima_observacion": "2026-12-05T00:01:59.368765+00:00"
   },
   "EMSC:20261204_0000202": {
     "id": "20261204_0000202",
@@ -122847,7 +122847,7 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261204_0000321",
     "fecha_primera_recepcion": "2026-12-04T23:56:45.977344+00:00",
-    "fecha_ultima_observacion": "2026-12-04T23:56:45.977344+00:00"
+    "fecha_ultima_observacion": "2026-12-05T00:01:59.368765+00:00"
   },
   "USGS:aka2026yahchd": {
     "id": "aka2026yahchd",
@@ -122862,5 +122862,19 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yahchd",
     "fecha_primera_recepcion": "2026-12-04T23:56:45.977344+00:00",
     "fecha_ultima_observacion": "2026-12-04T23:56:45.977344+00:00"
+  },
+  "USGS:aka2026yahiql": {
+    "id": "aka2026yahiql",
+    "fecha_hora_utc": "2026-12-04T23:58:18.852000+00:00",
+    "magnitud": 2.6,
+    "profundidad_km": 0.6,
+    "latitud": 63.367,
+    "longitud": -145.533,
+    "pais": "",
+    "ciudad_referencia": "31 km N of Paxson, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yahiql",
+    "fecha_primera_recepcion": "2026-12-05T00:01:59.368765+00:00",
+    "fecha_ultima_observacion": "2026-12-05T00:01:59.368765+00:00"
   }
 }
