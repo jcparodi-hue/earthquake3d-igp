@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-05T14:46:51.928684+00:00",
+  "actualizado_utc": "2026-12-05T14:56:50.140289+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 156,
   "actualizacion_minutos": 5,
@@ -9,7 +9,7 @@
   "usgs": 855,
   "duplicados_eliminados": 765,
   "eventos_publicados": 2708,
-  "evento_mas_reciente_utc": "2026-12-05T14:20:59.380000+00:00",
+  "evento_mas_reciente_utc": "2026-12-05T14:31:14+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 13,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-05T09:45:08+00:00",
-      "antiguedad_evento_mas_reciente_min": 301.7
+      "antiguedad_evento_mas_reciente_min": 311.7
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,8 +26,8 @@
       "eventos_validos": 2462,
       "eventos_recibidos": 2463,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-05T14:20:59.380000+00:00",
-      "antiguedad_evento_mas_reciente_min": 25.9
+      "evento_mas_reciente_utc": "2026-12-05T14:31:14+00:00",
+      "antiguedad_evento_mas_reciente_min": 25.6
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 857,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-05T14:20:59.380000+00:00",
-      "antiguedad_evento_mas_reciente_min": 25.9
+      "antiguedad_evento_mas_reciente_min": 35.8
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-846"
     },
     "emsc": {
-      "id": "20261205_0000196",
-      "fecha_hora_utc": "2026-12-05T14:20:59.380000+00:00",
-      "magnitud": 2.6,
-      "profundidad_km": 35.7,
-      "latitud": 19.198,
-      "longitud": -155.396,
+      "id": "20261205_0000203",
+      "fecha_hora_utc": "2026-12-05T14:31:14+00:00",
+      "magnitud": 3.4,
+      "profundidad_km": 153.0,
+      "latitud": 4.59,
+      "longitud": 125.96,
       "pais": "",
-      "ciudad_referencia": "ISLAND OF HAWAII, HAWAII",
+      "ciudad_referencia": "KEPULAUAN SANGIHE, INDONESIA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261205_0000196"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261205_0000203"
     },
     "usgs": {
       "id": "hv75080572",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-05T14:46:51.928684+00:00"
+    "hora_consulta_utc": "2026-12-05T14:56:50.140289+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-05T14:46:51.928684+00:00",
+  "updated_utc": "2026-12-05T14:56:50.140289+00:00",
   "combined_after_dedup": 2708
 }
