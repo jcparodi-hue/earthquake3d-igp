@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-05T05:51:49.462753+00:00",
+  "actualizado_utc": "2026-12-05T05:56:24.328221+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 154,
   "actualizacion_minutos": 5,
   "igp": 154,
-  "emsc": 2475,
+  "emsc": 2473,
   "usgs": 863,
   "duplicados_eliminados": 770,
-  "eventos_publicados": 2722,
-  "evento_mas_reciente_utc": "2026-12-05T05:36:10+00:00",
+  "eventos_publicados": 2720,
+  "evento_mas_reciente_utc": "2026-12-05T05:38:07.210000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 13,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-04T09:24:03+00:00",
-      "antiguedad_evento_mas_reciente_min": 1227.8
+      "antiguedad_evento_mas_reciente_min": 1232.4
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2475,
-      "eventos_recibidos": 2476,
+      "eventos_validos": 2473,
+      "eventos_recibidos": 2474,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-05T05:36:10+00:00",
-      "antiguedad_evento_mas_reciente_min": 15.7
+      "evento_mas_reciente_utc": "2026-12-05T05:38:07.210000+00:00",
+      "antiguedad_evento_mas_reciente_min": 18.3
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -35,8 +35,8 @@
       "eventos_validos": 863,
       "eventos_recibidos": 865,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-05T04:15:42.745000+00:00",
-      "antiguedad_evento_mas_reciente_min": 96.1
+      "evento_mas_reciente_utc": "2026-12-05T05:38:07.210000+00:00",
+      "antiguedad_evento_mas_reciente_min": 18.3
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-844"
     },
     "emsc": {
-      "id": "20261205_0000080",
-      "fecha_hora_utc": "2026-12-05T05:36:10+00:00",
-      "magnitud": 3.5,
-      "profundidad_km": 43.0,
-      "latitud": -16.07,
-      "longitud": -74.41,
+      "id": "20261205_0000083",
+      "fecha_hora_utc": "2026-12-05T05:38:07.210000+00:00",
+      "magnitud": 3.2,
+      "profundidad_km": 49.3,
+      "latitud": 18.6577,
+      "longitud": -64.736,
       "pais": "",
-      "ciudad_referencia": "NEAR COAST OF SOUTHERN PERU",
+      "ciudad_referencia": "VIRGIN ISLANDS REGION",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261205_0000080"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261205_0000083"
     },
     "usgs": {
-      "id": "us6000ufuz",
-      "fecha_hora_utc": "2026-12-05T04:15:42.745000+00:00",
-      "magnitud": 4.9,
-      "profundidad_km": 10.0,
-      "latitud": -20.1677,
-      "longitud": -173.7192,
+      "id": "pr71540838",
+      "fecha_hora_utc": "2026-12-05T05:38:07.210000+00:00",
+      "magnitud": 3.18,
+      "profundidad_km": 49.33,
+      "latitud": 18.6576666666667,
+      "longitud": -64.736,
       "pais": "",
-      "ciudad_referencia": "77 km ESE of Pangai, Tonga",
+      "ciudad_referencia": "36 km N of Cruz Bay, U.S. Virgin Islands",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufuz"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540838"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-05T05:51:49.462753+00:00"
+    "hora_consulta_utc": "2026-12-05T05:56:24.328221+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-05T05:51:49.462753+00:00",
-  "combined_after_dedup": 2722
+  "updated_utc": "2026-12-05T05:56:24.328221+00:00",
+  "combined_after_dedup": 2720
 }
