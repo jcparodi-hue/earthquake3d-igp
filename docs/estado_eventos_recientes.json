@@ -123939,7 +123939,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-846",
     "fecha_primera_recepcion": "2026-12-05T13:31:32.326288+00:00",
-    "fecha_ultima_observacion": "2026-12-06T01:51:49.342040+00:00"
+    "fecha_ultima_observacion": "2026-12-06T01:56:48.156857+00:00"
   },
   "EMSC:20261205_0000177": {
     "id": "20261205_0000177",
@@ -124644,15 +124644,29 @@
   "USGS:aka2026ychaxe": {
     "id": "aka2026ychaxe",
     "fecha_hora_utc": "2026-12-06T01:48:31.954000+00:00",
-    "magnitud": 4.3,
+    "magnitud": 4.2,
     "profundidad_km": 5.0,
-    "latitud": 65.561,
-    "longitud": -143.961,
+    "latitud": 65.566,
+    "longitud": -143.964,
     "pais": "",
     "ciudad_referencia": "29 km S of Circle, Alaska",
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ychaxe",
     "fecha_primera_recepcion": "2026-12-06T01:51:49.342040+00:00",
-    "fecha_ultima_observacion": "2026-12-06T01:51:49.342040+00:00"
+    "fecha_ultima_observacion": "2026-12-06T01:56:48.156857+00:00"
+  },
+  "EMSC:20261206_0000023": {
+    "id": "20261206_0000023",
+    "fecha_hora_utc": "2026-12-06T01:52:28.904071+00:00",
+    "magnitud": 3.1,
+    "profundidad_km": 10.0,
+    "latitud": -45.2258,
+    "longitud": 167.1618,
+    "pais": "",
+    "ciudad_referencia": "SOUTH ISLAND OF NEW ZEALAND",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261206_0000023",
+    "fecha_primera_recepcion": "2026-12-06T01:56:48.156857+00:00",
+    "fecha_ultima_observacion": "2026-12-06T01:56:48.156857+00:00"
   }
 }
