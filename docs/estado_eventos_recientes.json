@@ -125115,7 +125115,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-849",
     "fecha_primera_recepcion": "2026-12-06T11:11:10.817070+00:00",
-    "fecha_ultima_observacion": "2026-12-06T18:11:32.813409+00:00"
+    "fecha_ultima_observacion": "2026-12-06T18:16:33.465458+00:00"
   },
   "USGS:aka2026yczgmi": {
     "id": "aka2026yczgmi",
@@ -125619,7 +125619,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4r",
     "fecha_primera_recepcion": "2026-12-06T17:56:48.756039+00:00",
-    "fecha_ultima_observacion": "2026-12-06T18:11:32.813409+00:00"
+    "fecha_ultima_observacion": "2026-12-06T18:16:33.465458+00:00"
   },
   "EMSC:20261206_0000220": {
     "id": "20261206_0000220",
@@ -125634,5 +125634,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261206_0000220",
     "fecha_primera_recepcion": "2026-12-06T18:11:32.813409+00:00",
     "fecha_ultima_observacion": "2026-12-06T18:11:32.813409+00:00"
+  },
+  "EMSC:20261206_0000221": {
+    "id": "20261206_0000221",
+    "fecha_hora_utc": "2026-12-06T18:07:27+00:00",
+    "magnitud": 3.0,
+    "profundidad_km": 9.0,
+    "latitud": 21.368,
+    "longitud": 98.568,
+    "pais": "",
+    "ciudad_referencia": "MYANMAR",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261206_0000221",
+    "fecha_primera_recepcion": "2026-12-06T18:16:33.465458+00:00",
+    "fecha_ultima_observacion": "2026-12-06T18:16:33.465458+00:00"
   }
 }
