@@ -125115,7 +125115,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-849",
     "fecha_primera_recepcion": "2026-12-06T11:11:10.817070+00:00",
-    "fecha_ultima_observacion": "2026-12-06T19:41:27.836181+00:00"
+    "fecha_ultima_observacion": "2026-12-06T19:46:16.061914+00:00"
   },
   "USGS:aka2026yczgmi": {
     "id": "aka2026yczgmi",
@@ -125830,5 +125830,33 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug57",
     "fecha_primera_recepcion": "2026-12-06T19:36:10.763389+00:00",
     "fecha_ultima_observacion": "2026-12-06T19:41:27.836181+00:00"
+  },
+  "EMSC:20261206_0000246": {
+    "id": "20261206_0000246",
+    "fecha_hora_utc": "2026-12-06T19:32:51+00:00",
+    "magnitud": 4.1,
+    "profundidad_km": 10.0,
+    "latitud": 28.016,
+    "longitud": 92.604,
+    "pais": "",
+    "ciudad_referencia": "EASTERN XIZANG-INDIA BORDER REG.",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261206_0000246",
+    "fecha_primera_recepcion": "2026-12-06T19:46:16.061914+00:00",
+    "fecha_ultima_observacion": "2026-12-06T19:46:16.061914+00:00"
+  },
+  "USGS:tx2026xztxre": {
+    "id": "tx2026xztxre",
+    "fecha_hora_utc": "2026-12-06T19:28:56.454000+00:00",
+    "magnitud": 3.0,
+    "profundidad_km": 6.2921,
+    "latitud": 31.672,
+    "longitud": -104.193,
+    "pais": "",
+    "ciudad_referencia": "54 km NW of Toyah, Texas",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026xztxre",
+    "fecha_primera_recepcion": "2026-12-06T19:46:16.061914+00:00",
+    "fecha_ultima_observacion": "2026-12-06T19:46:16.061914+00:00"
   }
 }
