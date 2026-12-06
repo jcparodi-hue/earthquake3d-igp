@@ -1,68 +1,68 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-06T02:31:53.118535+00:00",
+  "actualizado_utc": "2026-12-06T02:46:53.683149+00:00",
   "periodo_mundial_dias": 10,
-  "igp_historico": 156,
+  "igp_historico": 158,
   "actualizacion_minutos": 5,
-  "igp": 156,
-  "emsc": 2440,
-  "usgs": 866,
-  "duplicados_eliminados": 770,
-  "eventos_publicados": 2692,
-  "evento_mas_reciente_utc": "2026-12-06T02:28:07.366000+00:00",
+  "igp": 158,
+  "emsc": 2437,
+  "usgs": 865,
+  "duplicados_eliminados": 771,
+  "eventos_publicados": 2689,
+  "evento_mas_reciente_utc": "2026-12-06T02:36:45+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 156,
-      "eventos_recibidos": 12,
+      "eventos_validos": 158,
+      "eventos_recibidos": 14,
       "invalidos_rechazados": 0,
-      "evento_mas_reciente_utc": "2026-12-05T09:45:08+00:00",
-      "antiguedad_evento_mas_reciente_min": 1006.8
+      "evento_mas_reciente_utc": "2026-12-05T22:29:29+00:00",
+      "antiguedad_evento_mas_reciente_min": 257.4
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2440,
-      "eventos_recibidos": 2441,
+      "eventos_validos": 2437,
+      "eventos_recibidos": 2438,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-06T02:16:30+00:00",
-      "antiguedad_evento_mas_reciente_min": 15.4
+      "evento_mas_reciente_utc": "2026-12-06T02:36:45+00:00",
+      "antiguedad_evento_mas_reciente_min": 10.1
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 866,
-      "eventos_recibidos": 868,
+      "eventos_validos": 865,
+      "eventos_recibidos": 867,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-06T02:28:07.366000+00:00",
-      "antiguedad_evento_mas_reciente_min": 3.8
+      "antiguedad_evento_mas_reciente_min": 18.8
     }
   },
   "ultimo_evento": {
     "igp": {
-      "id": "2026-846",
-      "fecha_hora_utc": "2026-12-05T09:45:08+00:00",
-      "magnitud": 3.7,
-      "profundidad_km": 20.0,
-      "latitud": -5.82,
-      "longitud": -81.1,
+      "id": "2026-848",
+      "fecha_hora_utc": "2026-12-05T22:29:29+00:00",
+      "magnitud": 4.0,
+      "profundidad_km": 18.0,
+      "latitud": -8.03,
+      "longitud": -75.76,
       "pais": "Perú",
-      "ciudad_referencia": "42 km al SO de Sechura, Sechura - Piura",
+      "ciudad_referencia": "85 km al E de Tocache, Tocache - San Martín",
       "fuente": "IGP",
-      "url": "https://ultimosismo.igp.gob.pe/evento/2026-846"
+      "url": "https://ultimosismo.igp.gob.pe/evento/2026-848"
     },
     "emsc": {
-      "id": "20261206_0000032",
-      "fecha_hora_utc": "2026-12-06T02:16:30+00:00",
-      "magnitud": 3.0,
+      "id": "20261206_0000034",
+      "fecha_hora_utc": "2026-12-06T02:36:45+00:00",
+      "magnitud": 4.3,
       "profundidad_km": 10.0,
-      "latitud": 34.3,
-      "longitud": 135.2,
+      "latitud": 7.5359,
+      "longitud": -80.0963,
       "pais": "",
-      "ciudad_referencia": "NEAR S. COAST OF WESTERN HONSHU",
+      "ciudad_referencia": "PANAMA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261206_0000032"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261206_0000034"
     },
     "usgs": {
       "id": "aka2026ycijgx",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-06T02:31:53.118535+00:00"
+    "hora_consulta_utc": "2026-12-06T02:46:53.683149+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-06T02:31:53.118535+00:00",
-  "combined_after_dedup": 2692
+  "updated_utc": "2026-12-06T02:46:53.683149+00:00",
+  "combined_after_dedup": 2689
 }
