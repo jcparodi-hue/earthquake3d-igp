@@ -125115,7 +125115,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-849",
     "fecha_primera_recepcion": "2026-12-06T11:11:10.817070+00:00",
-    "fecha_ultima_observacion": "2026-12-06T14:56:28.553265+00:00"
+    "fecha_ultima_observacion": "2026-12-06T15:01:22.194597+00:00"
   },
   "USGS:aka2026yczgmi": {
     "id": "aka2026yczgmi",
@@ -125297,7 +125297,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3n",
     "fecha_primera_recepcion": "2026-12-06T13:06:51.008437+00:00",
-    "fecha_ultima_observacion": "2026-12-06T14:56:28.553265+00:00"
+    "fecha_ultima_observacion": "2026-12-06T15:01:22.194597+00:00"
   },
   "EMSC:20261206_0000156": {
     "id": "20261206_0000156",
@@ -125410,5 +125410,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261206_0000175",
     "fecha_primera_recepcion": "2026-12-06T14:41:52.610883+00:00",
     "fecha_ultima_observacion": "2026-12-06T14:56:28.553265+00:00"
+  },
+  "EMSC:20261206_0000178": {
+    "id": "20261206_0000178",
+    "fecha_hora_utc": "2026-12-06T14:49:07.800000+00:00",
+    "magnitud": 2.7,
+    "profundidad_km": 49.3,
+    "latitud": 36.2343,
+    "longitud": 28.311,
+    "pais": "",
+    "ciudad_referencia": "DODECANESE IS.-TURKEY BORDER REG",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261206_0000178",
+    "fecha_primera_recepcion": "2026-12-06T15:01:22.194597+00:00",
+    "fecha_ultima_observacion": "2026-12-06T15:01:22.194597+00:00"
   }
 }
