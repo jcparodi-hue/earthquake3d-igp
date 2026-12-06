@@ -125115,7 +125115,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-849",
     "fecha_primera_recepcion": "2026-12-06T11:11:10.817070+00:00",
-    "fecha_ultima_observacion": "2026-12-06T18:46:33.494690+00:00"
+    "fecha_ultima_observacion": "2026-12-06T18:51:32.263472+00:00"
   },
   "USGS:aka2026yczgmi": {
     "id": "aka2026yczgmi",
@@ -125676,5 +125676,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261206_0000224",
     "fecha_primera_recepcion": "2026-12-06T18:46:33.494690+00:00",
     "fecha_ultima_observacion": "2026-12-06T18:46:33.494690+00:00"
+  },
+  "EMSC:20261206_0000228": {
+    "id": "20261206_0000228",
+    "fecha_hora_utc": "2026-12-06T18:42:51+00:00",
+    "magnitud": 2.9,
+    "profundidad_km": 7.0,
+    "latitud": 39.4062,
+    "longitud": 39.102,
+    "pais": "",
+    "ciudad_referencia": "EASTERN TURKEY",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261206_0000228",
+    "fecha_primera_recepcion": "2026-12-06T18:51:32.263472+00:00",
+    "fecha_ultima_observacion": "2026-12-06T18:51:32.263472+00:00"
+  },
+  "USGS:us6000ug4w": {
+    "id": "us6000ug4w",
+    "fecha_hora_utc": "2026-12-06T18:31:24.661000+00:00",
+    "magnitud": 5.0,
+    "profundidad_km": 10.0,
+    "latitud": 2.1259,
+    "longitud": -99.14,
+    "pais": "",
+    "ciudad_referencia": "west of the Galapagos Islands",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4w",
+    "fecha_primera_recepcion": "2026-12-06T18:51:32.263472+00:00",
+    "fecha_ultima_observacion": "2026-12-06T18:51:32.263472+00:00"
   }
 }
