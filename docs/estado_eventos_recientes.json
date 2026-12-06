@@ -125087,7 +125087,7 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261206_0000125",
     "fecha_primera_recepcion": "2026-12-06T10:16:52.919991+00:00",
-    "fecha_ultima_observacion": "2026-12-06T10:36:23.995355+00:00"
+    "fecha_ultima_observacion": "2026-12-06T11:11:10.817070+00:00"
   },
   "USGS:us6000ug3a": {
     "id": "us6000ug3a",
@@ -125102,5 +125102,33 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3a",
     "fecha_primera_recepcion": "2026-12-06T10:16:52.919991+00:00",
     "fecha_ultima_observacion": "2026-12-06T10:36:23.995355+00:00"
+  },
+  "IGP:2026-849": {
+    "id": "2026-849",
+    "fecha_hora_utc": "2026-12-06T06:29:45+00:00",
+    "magnitud": 3.9,
+    "profundidad_km": 20.0,
+    "latitud": -16.27,
+    "longitud": -74.28,
+    "pais": "Perú",
+    "ciudad_referencia": "45 km al S de Chala, Caravelí - Arequipa",
+    "fuente": "IGP",
+    "url": "https://ultimosismo.igp.gob.pe/evento/2026-849",
+    "fecha_primera_recepcion": "2026-12-06T11:11:10.817070+00:00",
+    "fecha_ultima_observacion": "2026-12-06T11:11:10.817070+00:00"
+  },
+  "USGS:aka2026yczgmi": {
+    "id": "aka2026yczgmi",
+    "fecha_hora_utc": "2026-12-06T10:55:01.861000+00:00",
+    "magnitud": 2.7,
+    "profundidad_km": 134.1,
+    "latitud": 63.116,
+    "longitud": -151.204,
+    "pais": "",
+    "ciudad_referencia": "54 km SSE of Denali National Park, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yczgmi",
+    "fecha_primera_recepcion": "2026-12-06T11:11:10.817070+00:00",
+    "fecha_ultima_observacion": "2026-12-06T11:11:10.817070+00:00"
   }
 }
