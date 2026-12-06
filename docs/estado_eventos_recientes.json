@@ -123939,7 +123939,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-846",
     "fecha_primera_recepcion": "2026-12-05T13:31:32.326288+00:00",
-    "fecha_ultima_observacion": "2026-12-06T00:11:58.992120+00:00"
+    "fecha_ultima_observacion": "2026-12-06T00:21:51.562675+00:00"
   },
   "EMSC:20261205_0000177": {
     "id": "20261205_0000177",
@@ -124514,5 +124514,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261205_0000306",
     "fecha_primera_recepcion": "2026-12-06T00:11:58.992120+00:00",
     "fecha_ultima_observacion": "2026-12-06T00:11:58.992120+00:00"
+  },
+  "EMSC:20261206_0000001": {
+    "id": "20261206_0000001",
+    "fecha_hora_utc": "2026-12-06T00:17:37.715095+00:00",
+    "magnitud": 3.2,
+    "profundidad_km": 34.0,
+    "latitud": -45.5258,
+    "longitud": 167.3275,
+    "pais": "",
+    "ciudad_referencia": "SOUTH ISLAND OF NEW ZEALAND",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261206_0000001",
+    "fecha_primera_recepcion": "2026-12-06T00:21:51.562675+00:00",
+    "fecha_ultima_observacion": "2026-12-06T00:21:51.562675+00:00"
+  },
+  "USGS:aka2026ycdvpl": {
+    "id": "aka2026ycdvpl",
+    "fecha_hora_utc": "2026-12-06T00:12:47.979000+00:00",
+    "magnitud": 2.7,
+    "profundidad_km": 26.7,
+    "latitud": 62.038,
+    "longitud": -147.168,
+    "pais": "",
+    "ciudad_referencia": "11 km N of Eureka Roadhouse, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycdvpl",
+    "fecha_primera_recepcion": "2026-12-06T00:21:51.562675+00:00",
+    "fecha_ultima_observacion": "2026-12-06T00:21:51.562675+00:00"
   }
 }
