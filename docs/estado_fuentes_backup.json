@@ -1,42 +1,42 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-06T02:51:49.485782+00:00",
+  "actualizado_utc": "2026-12-06T03:41:29.769129+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 158,
   "actualizacion_minutos": 5,
   "igp": 158,
-  "emsc": 2436,
-  "usgs": 864,
+  "emsc": 2433,
+  "usgs": 866,
   "duplicados_eliminados": 770,
-  "eventos_publicados": 2688,
-  "evento_mas_reciente_utc": "2026-12-06T02:36:45+00:00",
+  "eventos_publicados": 2687,
+  "evento_mas_reciente_utc": "2026-12-06T03:28:49.357945+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
       "eventos_validos": 158,
-      "eventos_recibidos": 14,
+      "eventos_recibidos": 13,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-05T22:29:29+00:00",
-      "antiguedad_evento_mas_reciente_min": 262.3
+      "antiguedad_evento_mas_reciente_min": 312.0
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2436,
-      "eventos_recibidos": 2437,
+      "eventos_validos": 2433,
+      "eventos_recibidos": 2434,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-06T02:36:45+00:00",
-      "antiguedad_evento_mas_reciente_min": 15.1
+      "evento_mas_reciente_utc": "2026-12-06T03:28:49.357945+00:00",
+      "antiguedad_evento_mas_reciente_min": 12.7
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 864,
-      "eventos_recibidos": 866,
+      "eventos_validos": 866,
+      "eventos_recibidos": 868,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-06T02:28:07.366000+00:00",
-      "antiguedad_evento_mas_reciente_min": 23.7
+      "evento_mas_reciente_utc": "2026-12-06T03:28:49.357000+00:00",
+      "antiguedad_evento_mas_reciente_min": 12.7
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-848"
     },
     "emsc": {
-      "id": "20261206_0000034",
-      "fecha_hora_utc": "2026-12-06T02:36:45+00:00",
-      "magnitud": 4.3,
-      "profundidad_km": 10.0,
-      "latitud": 7.5359,
-      "longitud": -80.0963,
+      "id": "20261206_0000047",
+      "fecha_hora_utc": "2026-12-06T03:28:49.357945+00:00",
+      "magnitud": 3.2,
+      "profundidad_km": 48.4,
+      "latitud": 55.648,
+      "longitud": -158.951,
       "pais": "",
-      "ciudad_referencia": "PANAMA",
+      "ciudad_referencia": "ALASKA PENINSULA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261206_0000034"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261206_0000047"
     },
     "usgs": {
-      "id": "aka2026ycijgx",
-      "fecha_hora_utc": "2026-12-06T02:28:07.366000+00:00",
-      "magnitud": 2.6,
-      "profundidad_km": 0.2,
-      "latitud": 65.518,
-      "longitud": -143.944,
+      "id": "aka2026yckjsb",
+      "fecha_hora_utc": "2026-12-06T03:28:49.357000+00:00",
+      "magnitud": 3.2,
+      "profundidad_km": 48.4,
+      "latitud": 55.648,
+      "longitud": -158.951,
       "pais": "",
-      "ciudad_referencia": "34 km S of Circle, Alaska",
+      "ciudad_referencia": "31 km SSE of Perryville, Alaska",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ycijgx"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yckjsb"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-06T02:51:49.485782+00:00"
+    "hora_consulta_utc": "2026-12-06T03:41:29.769129+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-06T02:51:49.485782+00:00",
-  "combined_after_dedup": 2688
+  "updated_utc": "2026-12-06T03:41:29.769129+00:00",
+  "combined_after_dedup": 2687
 }
