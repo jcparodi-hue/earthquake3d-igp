@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-06T10:06:48.813007+00:00",
+  "actualizado_utc": "2026-12-06T10:16:52.919991+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 158,
   "actualizacion_minutos": 5,
   "igp": 158,
-  "emsc": 2402,
-  "usgs": 868,
-  "duplicados_eliminados": 775,
-  "eventos_publicados": 2653,
-  "evento_mas_reciente_utc": "2026-12-06T09:55:42+00:00",
+  "emsc": 2399,
+  "usgs": 869,
+  "duplicados_eliminados": 776,
+  "eventos_publicados": 2650,
+  "evento_mas_reciente_utc": "2026-12-06T10:00:06.288000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 13,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-05T22:29:29+00:00",
-      "antiguedad_evento_mas_reciente_min": 697.3
+      "antiguedad_evento_mas_reciente_min": 707.4
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2402,
-      "eventos_recibidos": 2403,
+      "eventos_validos": 2399,
+      "eventos_recibidos": 2400,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-06T09:55:42+00:00",
-      "antiguedad_evento_mas_reciente_min": 11.1
+      "evento_mas_reciente_utc": "2026-12-06T10:00:06.288000+00:00",
+      "antiguedad_evento_mas_reciente_min": 16.8
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 868,
-      "eventos_recibidos": 870,
+      "eventos_validos": 869,
+      "eventos_recibidos": 871,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-06T08:42:28.447000+00:00",
-      "antiguedad_evento_mas_reciente_min": 84.3
+      "evento_mas_reciente_utc": "2026-12-06T10:00:06.288000+00:00",
+      "antiguedad_evento_mas_reciente_min": 16.8
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-848"
     },
     "emsc": {
-      "id": "20261206_0000122",
-      "fecha_hora_utc": "2026-12-06T09:55:42+00:00",
-      "magnitud": 3.4,
-      "profundidad_km": 203.0,
-      "latitud": -24.21,
-      "longitud": -67.44,
+      "id": "20261206_0000125",
+      "fecha_hora_utc": "2026-12-06T10:00:06.288000+00:00",
+      "magnitud": 4.8,
+      "profundidad_km": 587.5,
+      "latitud": -21.7993,
+      "longitud": -179.8082,
       "pais": "",
-      "ciudad_referencia": "SALTA, ARGENTINA",
+      "ciudad_referencia": "FIJI REGION",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261206_0000122"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261206_0000125"
     },
     "usgs": {
-      "id": "us6000ug32",
-      "fecha_hora_utc": "2026-12-06T08:42:28.447000+00:00",
-      "magnitud": 4.2,
-      "profundidad_km": 10.0,
-      "latitud": 23.1023,
-      "longitud": -109.4659,
+      "id": "us6000ug3a",
+      "fecha_hora_utc": "2026-12-06T10:00:06.288000+00:00",
+      "magnitud": 4.8,
+      "profundidad_km": 587.511,
+      "latitud": -21.7993,
+      "longitud": -179.8082,
       "pais": "",
-      "ciudad_referencia": "21 km ENE of La Playa, Mexico",
+      "ciudad_referencia": "Fiji region",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug32"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3a"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-06T10:06:48.813007+00:00"
+    "hora_consulta_utc": "2026-12-06T10:16:52.919991+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-06T10:06:48.813007+00:00",
-  "combined_after_dedup": 2653
+  "updated_utc": "2026-12-06T10:16:52.919991+00:00",
+  "combined_after_dedup": 2650
 }
