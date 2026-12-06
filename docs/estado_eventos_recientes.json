@@ -124737,7 +124737,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-848",
     "fecha_primera_recepcion": "2026-12-06T02:46:53.683149+00:00",
-    "fecha_ultima_observacion": "2026-12-06T06:06:29.405417+00:00"
+    "fecha_ultima_observacion": "2026-12-06T06:16:49.224399+00:00"
   },
   "EMSC:20261206_0000034": {
     "id": "20261206_0000034",
@@ -124878,5 +124878,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261206_0000076",
     "fecha_primera_recepcion": "2026-12-06T06:06:29.405417+00:00",
     "fecha_ultima_observacion": "2026-12-06T06:06:29.405417+00:00"
+  },
+  "EMSC:20261206_0000080": {
+    "id": "20261206_0000080",
+    "fecha_hora_utc": "2026-12-06T06:06:13+00:00",
+    "magnitud": 2.7,
+    "profundidad_km": 183.2,
+    "latitud": -22.32,
+    "longitud": -67.94,
+    "pais": "",
+    "ciudad_referencia": "ANTOFAGASTA, CHILE",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261206_0000080",
+    "fecha_primera_recepcion": "2026-12-06T06:16:49.224399+00:00",
+    "fecha_ultima_observacion": "2026-12-06T06:16:49.224399+00:00"
+  },
+  "USGS:us6000ug1q": {
+    "id": "us6000ug1q",
+    "fecha_hora_utc": "2026-12-06T06:03:19.431000+00:00",
+    "magnitud": 5.6,
+    "profundidad_km": 588.668,
+    "latitud": -6.1264,
+    "longitud": 113.084,
+    "pais": "",
+    "ciudad_referencia": "108 km NNE of Bangkalan, Indonesia",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug1q",
+    "fecha_primera_recepcion": "2026-12-06T06:16:49.224399+00:00",
+    "fecha_ultima_observacion": "2026-12-06T06:16:49.224399+00:00"
   }
 }
