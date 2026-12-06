@@ -125115,7 +125115,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-849",
     "fecha_primera_recepcion": "2026-12-06T11:11:10.817070+00:00",
-    "fecha_ultima_observacion": "2026-12-06T11:21:51.241359+00:00"
+    "fecha_ultima_observacion": "2026-12-06T11:41:09.861152+00:00"
   },
   "USGS:aka2026yczgmi": {
     "id": "aka2026yczgmi",
@@ -125129,6 +125129,20 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yczgmi",
     "fecha_primera_recepcion": "2026-12-06T11:11:10.817070+00:00",
-    "fecha_ultima_observacion": "2026-12-06T11:21:51.241359+00:00"
+    "fecha_ultima_observacion": "2026-12-06T11:41:09.861152+00:00"
+  },
+  "EMSC:20261206_0000132": {
+    "id": "20261206_0000132",
+    "fecha_hora_utc": "2026-12-06T11:24:29.630000+00:00",
+    "magnitud": 2.7,
+    "profundidad_km": 10.4,
+    "latitud": 40.7181,
+    "longitud": 21.2558,
+    "pais": "",
+    "ciudad_referencia": "GREECE",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261206_0000132",
+    "fecha_primera_recepcion": "2026-12-06T11:41:09.861152+00:00",
+    "fecha_ultima_observacion": "2026-12-06T11:41:09.861152+00:00"
   }
 }
