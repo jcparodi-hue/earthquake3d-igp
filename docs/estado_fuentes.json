@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-06T12:31:32.871707+00:00",
+  "actualizado_utc": "2026-12-06T12:36:35.435704+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 159,
   "actualizacion_minutos": 5,
   "igp": 159,
-  "emsc": 2378,
+  "emsc": 2377,
   "usgs": 870,
   "duplicados_eliminados": 778,
-  "eventos_publicados": 2629,
-  "evento_mas_reciente_utc": "2026-12-06T12:21:37.410000+00:00",
+  "eventos_publicados": 2628,
+  "evento_mas_reciente_utc": "2026-12-06T12:21:34.890000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 14,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-06T06:29:45+00:00",
-      "antiguedad_evento_mas_reciente_min": 361.8
+      "antiguedad_evento_mas_reciente_min": 366.8
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2378,
-      "eventos_recibidos": 2379,
+      "eventos_validos": 2377,
+      "eventos_recibidos": 2378,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-06T12:21:37.410000+00:00",
-      "antiguedad_evento_mas_reciente_min": 9.9
+      "evento_mas_reciente_utc": "2026-12-06T12:21:34.890000+00:00",
+      "antiguedad_evento_mas_reciente_min": 15.0
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 872,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-06T11:40:27.895000+00:00",
-      "antiguedad_evento_mas_reciente_min": 51.1
+      "antiguedad_evento_mas_reciente_min": 56.1
     }
   },
   "ultimo_evento": {
@@ -54,11 +54,11 @@
     },
     "emsc": {
       "id": "20261206_0000145",
-      "fecha_hora_utc": "2026-12-06T12:21:37.410000+00:00",
+      "fecha_hora_utc": "2026-12-06T12:21:34.890000+00:00",
       "magnitud": 5.6,
-      "profundidad_km": 27.0,
-      "latitud": -9.8859,
-      "longitud": 154.1616,
+      "profundidad_km": 10.0,
+      "latitud": -9.848,
+      "longitud": 154.146,
       "pais": "",
       "ciudad_referencia": "D'ENTRECASTEAUX ISLANDS REGION",
       "fuente": "EMSC",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-06T12:31:32.871707+00:00"
+    "hora_consulta_utc": "2026-12-06T12:36:35.435704+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-06T12:31:32.871707+00:00",
-  "combined_after_dedup": 2629
+  "updated_utc": "2026-12-06T12:36:35.435704+00:00",
+  "combined_after_dedup": 2628
 }
