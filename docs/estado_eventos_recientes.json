@@ -125115,7 +125115,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-849",
     "fecha_primera_recepcion": "2026-12-06T11:11:10.817070+00:00",
-    "fecha_ultima_observacion": "2026-12-06T15:46:21.723107+00:00"
+    "fecha_ultima_observacion": "2026-12-06T15:52:13.147130+00:00"
   },
   "USGS:aka2026yczgmi": {
     "id": "aka2026yczgmi",
@@ -125451,7 +125451,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug40",
     "fecha_primera_recepcion": "2026-12-06T15:16:53.574528+00:00",
-    "fecha_ultima_observacion": "2026-12-06T15:46:21.723107+00:00"
+    "fecha_ultima_observacion": "2026-12-06T15:52:13.147130+00:00"
   },
   "EMSC:20261206_0000188": {
     "id": "20261206_0000188",
@@ -125466,5 +125466,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261206_0000188",
     "fecha_primera_recepcion": "2026-12-06T15:41:16.015519+00:00",
     "fecha_ultima_observacion": "2026-12-06T15:46:21.723107+00:00"
+  },
+  "EMSC:20261206_0000190": {
+    "id": "20261206_0000190",
+    "fecha_hora_utc": "2026-12-06T15:37:56+00:00",
+    "magnitud": 3.3,
+    "profundidad_km": 11.0,
+    "latitud": -8.43,
+    "longitud": 121.4,
+    "pais": "",
+    "ciudad_referencia": "FLORES REGION, INDONESIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261206_0000190",
+    "fecha_primera_recepcion": "2026-12-06T15:52:13.147130+00:00",
+    "fecha_ultima_observacion": "2026-12-06T15:52:13.147130+00:00"
   }
 }
