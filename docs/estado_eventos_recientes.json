@@ -124737,7 +124737,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-848",
     "fecha_primera_recepcion": "2026-12-06T02:46:53.683149+00:00",
-    "fecha_ultima_observacion": "2026-12-06T06:31:56.348723+00:00"
+    "fecha_ultima_observacion": "2026-12-06T06:41:30.417827+00:00"
   },
   "EMSC:20261206_0000034": {
     "id": "20261206_0000034",
@@ -124905,7 +124905,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug1q",
     "fecha_primera_recepcion": "2026-12-06T06:16:49.224399+00:00",
-    "fecha_ultima_observacion": "2026-12-06T06:31:56.348723+00:00"
+    "fecha_ultima_observacion": "2026-12-06T06:41:30.417827+00:00"
   },
   "EMSC:20261206_0000082": {
     "id": "20261206_0000082",
@@ -124920,5 +124920,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261206_0000082",
     "fecha_primera_recepcion": "2026-12-06T06:21:33.603971+00:00",
     "fecha_ultima_observacion": "2026-12-06T06:31:56.348723+00:00"
+  },
+  "EMSC:20261206_0000088": {
+    "id": "20261206_0000088",
+    "fecha_hora_utc": "2026-12-06T06:29:45+00:00",
+    "magnitud": 3.9,
+    "profundidad_km": 20.0,
+    "latitud": -16.27,
+    "longitud": -74.28,
+    "pais": "",
+    "ciudad_referencia": "NEAR COAST OF SOUTHERN PERU",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261206_0000088",
+    "fecha_primera_recepcion": "2026-12-06T06:41:30.417827+00:00",
+    "fecha_ultima_observacion": "2026-12-06T06:41:30.417827+00:00"
   }
 }
