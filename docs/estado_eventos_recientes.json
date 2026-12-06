@@ -123939,7 +123939,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-846",
     "fecha_primera_recepcion": "2026-12-05T13:31:32.326288+00:00",
-    "fecha_ultima_observacion": "2026-12-06T02:16:35.785370+00:00"
+    "fecha_ultima_observacion": "2026-12-06T02:26:07.489768+00:00"
   },
   "EMSC:20261205_0000177": {
     "id": "20261205_0000177",
@@ -124685,16 +124685,30 @@
   },
   "USGS:aka2026ychxkd": {
     "id": "aka2026ychxkd",
-    "fecha_hora_utc": "2026-12-06T02:14:37.254000+00:00",
+    "fecha_hora_utc": "2026-12-06T02:14:36.577000+00:00",
     "magnitud": 2.9,
-    "profundidad_km": 15.3,
-    "latitud": 61.141,
-    "longitud": -148.614,
+    "profundidad_km": 8.0,
+    "latitud": 61.119,
+    "longitud": -148.652,
     "pais": "",
-    "ciudad_referencia": "37 km NE of Girdwood, Alaska",
+    "ciudad_referencia": "34 km NE of Girdwood, Alaska",
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ychxkd",
     "fecha_primera_recepcion": "2026-12-06T02:16:35.785370+00:00",
-    "fecha_ultima_observacion": "2026-12-06T02:16:35.785370+00:00"
+    "fecha_ultima_observacion": "2026-12-06T02:26:07.489768+00:00"
+  },
+  "EMSC:20261206_0000032": {
+    "id": "20261206_0000032",
+    "fecha_hora_utc": "2026-12-06T02:16:30+00:00",
+    "magnitud": 3.0,
+    "profundidad_km": 10.0,
+    "latitud": 34.3,
+    "longitud": 135.2,
+    "pais": "",
+    "ciudad_referencia": "NEAR S. COAST OF WESTERN HONSHU",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261206_0000032",
+    "fecha_primera_recepcion": "2026-12-06T02:26:07.489768+00:00",
+    "fecha_ultima_observacion": "2026-12-06T02:26:07.489768+00:00"
   }
 }
