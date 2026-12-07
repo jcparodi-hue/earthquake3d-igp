@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-07T23:06:15.299794+00:00",
+  "actualizado_utc": "2026-12-07T23:12:01.188156+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 161,
   "actualizacion_minutos": 5,
@@ -18,7 +18,7 @@
       "eventos_recibidos": 16,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-07T05:33:52+00:00",
-      "antiguedad_evento_mas_reciente_min": 1052.4
+      "antiguedad_evento_mas_reciente_min": 1058.2
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -27,7 +27,7 @@
       "eventos_recibidos": 2405,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-07T22:58:50.130000+00:00",
-      "antiguedad_evento_mas_reciente_min": 7.4
+      "antiguedad_evento_mas_reciente_min": 13.2
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 968,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-07T22:58:50.130000+00:00",
-      "antiguedad_evento_mas_reciente_min": 7.4
+      "antiguedad_evento_mas_reciente_min": 13.2
     }
   },
   "ultimo_evento": {
@@ -55,7 +55,7 @@
     "emsc": {
       "id": "20261207_0000289",
       "fecha_hora_utc": "2026-12-07T22:58:50.130000+00:00",
-      "magnitud": 3.7,
+      "magnitud": 3.6,
       "profundidad_km": 10.5,
       "latitud": 33.8455,
       "longitud": -118.4978,
@@ -67,7 +67,7 @@
     "usgs": {
       "id": "ci41586944",
       "fecha_hora_utc": "2026-12-07T22:58:50.130000+00:00",
-      "magnitud": 3.72,
+      "magnitud": 3.65,
       "profundidad_km": 10.51,
       "latitud": 33.8455,
       "longitud": -118.49783,
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-07T23:06:15.299794+00:00"
+    "hora_consulta_utc": "2026-12-07T23:12:01.188156+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-07T23:06:15.299794+00:00",
+  "updated_utc": "2026-12-07T23:12:01.188156+00:00",
   "combined_after_dedup": 2652
 }
