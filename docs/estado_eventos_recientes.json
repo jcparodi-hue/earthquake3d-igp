@@ -126963,7 +126963,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-851",
     "fecha_primera_recepcion": "2026-12-07T09:36:32.172441+00:00",
-    "fecha_ultima_observacion": "2026-12-07T19:51:33.663823+00:00"
+    "fecha_ultima_observacion": "2026-12-07T19:57:09.176063+00:00"
   },
   "EMSC:20261207_0000116": {
     "id": "20261207_0000116",
@@ -127706,5 +127706,33 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714146381",
     "fecha_primera_recepcion": "2026-12-07T19:46:38.562250+00:00",
     "fecha_ultima_observacion": "2026-12-07T19:46:38.562250+00:00"
+  },
+  "EMSC:20261207_0000254": {
+    "id": "20261207_0000254",
+    "fecha_hora_utc": "2026-12-07T19:46:03+00:00",
+    "magnitud": 3.6,
+    "profundidad_km": 10.0,
+    "latitud": -8.64,
+    "longitud": 127.52,
+    "pais": "",
+    "ciudad_referencia": "EAST TIMOR REGION",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261207_0000254",
+    "fecha_primera_recepcion": "2026-12-07T19:57:09.176063+00:00",
+    "fecha_ultima_observacion": "2026-12-07T19:57:09.176063+00:00"
+  },
+  "USGS:aka2026yfneid": {
+    "id": "aka2026yfneid",
+    "fecha_hora_utc": "2026-12-07T19:51:33.307000+00:00",
+    "magnitud": 2.5,
+    "profundidad_km": 108.3,
+    "latitud": 59.932,
+    "longitud": -152.755,
+    "pais": "",
+    "ciudad_referencia": "54 km WNW of Anchor Point, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yfneid",
+    "fecha_primera_recepcion": "2026-12-07T19:57:09.176063+00:00",
+    "fecha_ultima_observacion": "2026-12-07T19:57:09.176063+00:00"
   }
 }
