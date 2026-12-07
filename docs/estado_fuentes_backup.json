@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-07T15:46:34.005697+00:00",
+  "actualizado_utc": "2026-12-07T15:51:14.046860+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 161,
   "actualizacion_minutos": 5,
   "igp": 161,
-  "emsc": 2389,
+  "emsc": 2387,
   "usgs": 899,
   "duplicados_eliminados": 821,
-  "eventos_publicados": 2628,
-  "evento_mas_reciente_utc": "2026-12-07T15:37:00+00:00",
+  "eventos_publicados": 2626,
+  "evento_mas_reciente_utc": "2026-12-07T15:36:58+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 16,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-07T05:33:52+00:00",
-      "antiguedad_evento_mas_reciente_min": 612.7
+      "antiguedad_evento_mas_reciente_min": 617.4
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2389,
-      "eventos_recibidos": 2390,
+      "eventos_validos": 2387,
+      "eventos_recibidos": 2388,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-07T15:37:00+00:00",
-      "antiguedad_evento_mas_reciente_min": 9.6
+      "evento_mas_reciente_utc": "2026-12-07T15:36:58+00:00",
+      "antiguedad_evento_mas_reciente_min": 14.3
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 901,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-07T15:13:23.826000+00:00",
-      "antiguedad_evento_mas_reciente_min": 33.2
+      "antiguedad_evento_mas_reciente_min": 37.8
     }
   },
   "ultimo_evento": {
@@ -54,11 +54,11 @@
     },
     "emsc": {
       "id": "20261207_0000193",
-      "fecha_hora_utc": "2026-12-07T15:37:00+00:00",
-      "magnitud": 2.6,
-      "profundidad_km": 82.0,
-      "latitud": -31.93,
-      "longitud": -69.25,
+      "fecha_hora_utc": "2026-12-07T15:36:58+00:00",
+      "magnitud": 3.0,
+      "profundidad_km": 108.0,
+      "latitud": -31.956,
+      "longitud": -69.251,
       "pais": "",
       "ciudad_referencia": "SAN JUAN, ARGENTINA",
       "fuente": "EMSC",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-07T15:46:34.005697+00:00"
+    "hora_consulta_utc": "2026-12-07T15:51:14.046860+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-07T15:46:34.005697+00:00",
-  "combined_after_dedup": 2628
+  "updated_utc": "2026-12-07T15:51:14.046860+00:00",
+  "combined_after_dedup": 2626
 }
