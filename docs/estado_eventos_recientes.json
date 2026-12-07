@@ -126963,7 +126963,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-851",
     "fecha_primera_recepcion": "2026-12-07T09:36:32.172441+00:00",
-    "fecha_ultima_observacion": "2026-12-07T17:07:16.885459+00:00"
+    "fecha_ultima_observacion": "2026-12-07T17:11:37.099176+00:00"
   },
   "EMSC:20261207_0000116": {
     "id": "20261207_0000116",
@@ -127537,6 +127537,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261207_0000210",
     "fecha_primera_recepcion": "2026-12-07T17:07:16.885459+00:00",
-    "fecha_ultima_observacion": "2026-12-07T17:07:16.885459+00:00"
+    "fecha_ultima_observacion": "2026-12-07T17:11:37.099176+00:00"
+  },
+  "USGS:us6000ugpw": {
+    "id": "us6000ugpw",
+    "fecha_hora_utc": "2026-12-07T15:40:00.085000+00:00",
+    "magnitud": 2.5,
+    "profundidad_km": 10.0,
+    "latitud": 42.513,
+    "longitud": -111.8381,
+    "pais": "",
+    "ciudad_referencia": "11 km SW of Grace, Idaho",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugpw",
+    "fecha_primera_recepcion": "2026-12-07T17:11:37.099176+00:00",
+    "fecha_ultima_observacion": "2026-12-07T17:11:37.099176+00:00"
   }
 }
