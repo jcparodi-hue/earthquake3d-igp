@@ -125115,7 +125115,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-849",
     "fecha_primera_recepcion": "2026-12-06T11:11:10.817070+00:00",
-    "fecha_ultima_observacion": "2026-12-07T06:06:32.012217+00:00"
+    "fecha_ultima_observacion": "2026-12-07T06:11:52.190194+00:00"
   },
   "USGS:aka2026yczgmi": {
     "id": "aka2026yczgmi",
@@ -126669,7 +126669,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yeitpe",
     "fecha_primera_recepcion": "2026-12-07T04:41:53.267742+00:00",
-    "fecha_ultima_observacion": "2026-12-07T06:06:32.012217+00:00"
+    "fecha_ultima_observacion": "2026-12-07T06:11:52.190194+00:00"
   },
   "EMSC:20261207_0000064": {
     "id": "20261207_0000064",
@@ -126754,5 +126754,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261207_0000079",
     "fecha_primera_recepcion": "2026-12-07T05:46:54.180510+00:00",
     "fecha_ultima_observacion": "2026-12-07T06:06:32.012217+00:00"
+  },
+  "EMSC:20261207_0000082": {
+    "id": "20261207_0000082",
+    "fecha_hora_utc": "2026-12-07T05:57:30+00:00",
+    "magnitud": 4.1,
+    "profundidad_km": 90.0,
+    "latitud": 43.4,
+    "longitud": 145.2,
+    "pais": "",
+    "ciudad_referencia": "HOKKAIDO, JAPAN REGION",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261207_0000082",
+    "fecha_primera_recepcion": "2026-12-07T06:11:52.190194+00:00",
+    "fecha_ultima_observacion": "2026-12-07T06:11:52.190194+00:00"
   }
 }
