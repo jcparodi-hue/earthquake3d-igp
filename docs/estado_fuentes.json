@@ -1,24 +1,24 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-07T09:31:59.172305+00:00",
+  "actualizado_utc": "2026-12-07T09:36:32.172441+00:00",
   "periodo_mundial_dias": 10,
-  "igp_historico": 159,
+  "igp_historico": 161,
   "actualizacion_minutos": 5,
-  "igp": 159,
+  "igp": 161,
   "emsc": 2369,
   "usgs": 894,
-  "duplicados_eliminados": 811,
+  "duplicados_eliminados": 813,
   "eventos_publicados": 2611,
   "evento_mas_reciente_utc": "2026-12-07T09:18:41+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
-      "actividad": "SIN_EVENTOS_RECIENTES",
-      "eventos_validos": 159,
-      "eventos_recibidos": 14,
+      "actividad": "EVENTO_RECIENTE",
+      "eventos_validos": 161,
+      "eventos_recibidos": 16,
       "invalidos_rechazados": 0,
-      "evento_mas_reciente_utc": "2026-12-06T06:29:45+00:00",
-      "antiguedad_evento_mas_reciente_min": 1622.2
+      "evento_mas_reciente_utc": "2026-12-07T05:33:52+00:00",
+      "antiguedad_evento_mas_reciente_min": 242.7
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -27,7 +27,7 @@
       "eventos_recibidos": 2370,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-07T09:18:41+00:00",
-      "antiguedad_evento_mas_reciente_min": 13.3
+      "antiguedad_evento_mas_reciente_min": 17.9
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,21 +36,21 @@
       "eventos_recibidos": 896,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-07T08:22:32.113000+00:00",
-      "antiguedad_evento_mas_reciente_min": 69.5
+      "antiguedad_evento_mas_reciente_min": 74.0
     }
   },
   "ultimo_evento": {
     "igp": {
-      "id": "2026-849",
-      "fecha_hora_utc": "2026-12-06T06:29:45+00:00",
-      "magnitud": 3.9,
-      "profundidad_km": 20.0,
-      "latitud": -16.27,
-      "longitud": -74.28,
+      "id": "2026-851",
+      "fecha_hora_utc": "2026-12-07T05:33:52+00:00",
+      "magnitud": 4.0,
+      "profundidad_km": 130.0,
+      "latitud": -8.67,
+      "longitud": -75.87,
       "pais": "Perú",
-      "ciudad_referencia": "45 km al S de Chala, Caravelí - Arequipa",
+      "ciudad_referencia": "40 km al NE de Aucayacu, Leoncio Prado - Huánuco",
       "fuente": "IGP",
-      "url": "https://ultimosismo.igp.gob.pe/evento/2026-849"
+      "url": "https://ultimosismo.igp.gob.pe/evento/2026-851"
     },
     "emsc": {
       "id": "20261207_0000110",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-07T09:31:59.172305+00:00"
+    "hora_consulta_utc": "2026-12-07T09:36:32.172441+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-07T09:31:59.172305+00:00",
+  "updated_utc": "2026-12-07T09:36:32.172441+00:00",
   "combined_after_dedup": 2611
 }
