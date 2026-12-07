@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-07T15:56:32.991582+00:00",
+  "actualizado_utc": "2026-12-07T16:02:05.632818+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 161,
   "actualizacion_minutos": 5,
   "igp": 161,
   "emsc": 2387,
-  "usgs": 901,
-  "duplicados_eliminados": 823,
+  "usgs": 902,
+  "duplicados_eliminados": 824,
   "eventos_publicados": 2626,
-  "evento_mas_reciente_utc": "2026-12-07T15:36:58+00:00",
+  "evento_mas_reciente_utc": "2026-12-07T15:55:10+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 16,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-07T05:33:52+00:00",
-      "antiguedad_evento_mas_reciente_min": 622.7
+      "antiguedad_evento_mas_reciente_min": 628.2
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,17 +26,17 @@
       "eventos_validos": 2387,
       "eventos_recibidos": 2388,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-07T15:36:58+00:00",
-      "antiguedad_evento_mas_reciente_min": 19.6
+      "evento_mas_reciente_utc": "2026-12-07T15:55:10+00:00",
+      "antiguedad_evento_mas_reciente_min": 6.9
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 901,
-      "eventos_recibidos": 903,
+      "eventos_validos": 902,
+      "eventos_recibidos": 904,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-07T15:13:23.826000+00:00",
-      "antiguedad_evento_mas_reciente_min": 43.2
+      "evento_mas_reciente_utc": "2026-12-07T15:23:20.251000+00:00",
+      "antiguedad_evento_mas_reciente_min": 38.8
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-851"
     },
     "emsc": {
-      "id": "20261207_0000193",
-      "fecha_hora_utc": "2026-12-07T15:36:58+00:00",
-      "magnitud": 3.0,
-      "profundidad_km": 108.0,
-      "latitud": -31.956,
-      "longitud": -69.251,
+      "id": "20261207_0000197",
+      "fecha_hora_utc": "2026-12-07T15:55:10+00:00",
+      "magnitud": 3.5,
+      "profundidad_km": 80.0,
+      "latitud": 4.03,
+      "longitud": 126.5,
       "pais": "",
-      "ciudad_referencia": "SAN JUAN, ARGENTINA",
+      "ciudad_referencia": "KEPULAUAN TALAUD, INDONESIA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261207_0000193"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261207_0000197"
     },
     "usgs": {
-      "id": "aka2026yfdxet",
-      "fecha_hora_utc": "2026-12-07T15:13:23.826000+00:00",
-      "magnitud": 2.5,
-      "profundidad_km": 4.9,
-      "latitud": 60.406,
-      "longitud": -141.212,
+      "id": "us6000ugpu",
+      "fecha_hora_utc": "2026-12-07T15:23:20.251000+00:00",
+      "magnitud": 4.7,
+      "profundidad_km": 10.0,
+      "latitud": 13.0304,
+      "longitud": 51.0584,
       "pais": "",
-      "ciudad_referencia": "126 km NW of Yakutat, Alaska",
+      "ciudad_referencia": "122 km NNE of Caluula, Somalia",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yfdxet"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugpu"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-07T15:56:32.991582+00:00"
+    "hora_consulta_utc": "2026-12-07T16:02:05.632818+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-07T15:56:32.991582+00:00",
+  "updated_utc": "2026-12-07T16:02:05.632818+00:00",
   "combined_after_dedup": 2626
 }

@@ -126963,7 +126963,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-851",
     "fecha_primera_recepcion": "2026-12-07T09:36:32.172441+00:00",
-    "fecha_ultima_observacion": "2026-12-07T15:56:32.991582+00:00"
+    "fecha_ultima_observacion": "2026-12-07T16:02:05.632818+00:00"
   },
   "EMSC:20261207_0000116": {
     "id": "20261207_0000116",
@@ -127482,5 +127482,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261207_0000193",
     "fecha_primera_recepcion": "2026-12-07T15:44:05.732435+00:00",
     "fecha_ultima_observacion": "2026-12-07T15:56:32.991582+00:00"
+  },
+  "EMSC:20261207_0000197": {
+    "id": "20261207_0000197",
+    "fecha_hora_utc": "2026-12-07T15:55:10+00:00",
+    "magnitud": 3.5,
+    "profundidad_km": 80.0,
+    "latitud": 4.03,
+    "longitud": 126.5,
+    "pais": "",
+    "ciudad_referencia": "KEPULAUAN TALAUD, INDONESIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261207_0000197",
+    "fecha_primera_recepcion": "2026-12-07T16:02:05.632818+00:00",
+    "fecha_ultima_observacion": "2026-12-07T16:02:05.632818+00:00"
+  },
+  "USGS:us6000ugpu": {
+    "id": "us6000ugpu",
+    "fecha_hora_utc": "2026-12-07T15:23:20.251000+00:00",
+    "magnitud": 4.7,
+    "profundidad_km": 10.0,
+    "latitud": 13.0304,
+    "longitud": 51.0584,
+    "pais": "",
+    "ciudad_referencia": "122 km NNE of Caluula, Somalia",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugpu",
+    "fecha_primera_recepcion": "2026-12-07T16:02:05.632818+00:00",
+    "fecha_ultima_observacion": "2026-12-07T16:02:05.632818+00:00"
   }
 }
