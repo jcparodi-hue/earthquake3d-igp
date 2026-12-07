@@ -125115,7 +125115,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-849",
     "fecha_primera_recepcion": "2026-12-06T11:11:10.817070+00:00",
-    "fecha_ultima_observacion": "2026-12-07T04:41:53.267742+00:00"
+    "fecha_ultima_observacion": "2026-12-07T04:46:55.092361+00:00"
   },
   "USGS:aka2026yczgmi": {
     "id": "aka2026yczgmi",
@@ -126659,16 +126659,30 @@
   },
   "USGS:aka2026yeitpe": {
     "id": "aka2026yeitpe",
-    "fecha_hora_utc": "2026-12-07T04:39:31.106000+00:00",
+    "fecha_hora_utc": "2026-12-07T04:39:31.229000+00:00",
     "magnitud": 3.3,
-    "profundidad_km": 1.3,
-    "latitud": 59.415,
-    "longitud": -138.546,
+    "profundidad_km": 0.5,
+    "latitud": 59.412,
+    "longitud": -138.527,
     "pais": "",
-    "ciudad_referencia": "68 km ESE of Yakutat, Alaska",
+    "ciudad_referencia": "69 km ESE of Yakutat, Alaska",
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yeitpe",
     "fecha_primera_recepcion": "2026-12-07T04:41:53.267742+00:00",
-    "fecha_ultima_observacion": "2026-12-07T04:41:53.267742+00:00"
+    "fecha_ultima_observacion": "2026-12-07T04:46:55.092361+00:00"
+  },
+  "EMSC:20261207_0000064": {
+    "id": "20261207_0000064",
+    "fecha_hora_utc": "2026-12-07T04:42:37+00:00",
+    "magnitud": 3.8,
+    "profundidad_km": 99.1,
+    "latitud": -20.24,
+    "longitud": -69.18,
+    "pais": "",
+    "ciudad_referencia": "TARAPACA, CHILE",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261207_0000064",
+    "fecha_primera_recepcion": "2026-12-07T04:46:55.092361+00:00",
+    "fecha_ultima_observacion": "2026-12-07T04:46:55.092361+00:00"
   }
 }
