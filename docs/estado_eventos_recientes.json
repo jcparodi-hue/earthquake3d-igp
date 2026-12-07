@@ -125115,7 +125115,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-849",
     "fecha_primera_recepcion": "2026-12-06T11:11:10.817070+00:00",
-    "fecha_ultima_observacion": "2026-12-07T03:21:52.022124+00:00"
+    "fecha_ultima_observacion": "2026-12-07T03:26:52.790785+00:00"
   },
   "USGS:aka2026yczgmi": {
     "id": "aka2026yczgmi",
@@ -126544,5 +126544,33 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug7h",
     "fecha_primera_recepcion": "2026-12-07T03:16:53.284528+00:00",
     "fecha_ultima_observacion": "2026-12-07T03:21:52.022124+00:00"
+  },
+  "EMSC:20261207_0000044": {
+    "id": "20261207_0000044",
+    "fecha_hora_utc": "2026-12-07T03:22:43.140000+00:00",
+    "magnitud": 2.5,
+    "profundidad_km": 4.0,
+    "latitud": 19.3683,
+    "longitud": -155.5002,
+    "pais": "",
+    "ciudad_referencia": "ISLAND OF HAWAII, HAWAII",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261207_0000044",
+    "fecha_primera_recepcion": "2026-12-07T03:26:52.790785+00:00",
+    "fecha_ultima_observacion": "2026-12-07T03:26:52.790785+00:00"
+  },
+  "USGS:ci41586640": {
+    "id": "ci41586640",
+    "fecha_hora_utc": "2026-12-07T03:20:51.030000+00:00",
+    "magnitud": 3.18,
+    "profundidad_km": 10.8,
+    "latitud": 33.86467,
+    "longitud": -118.49316,
+    "pais": "",
+    "ciudad_referencia": "8 km WSW of Manhattan Beach, CA",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586640",
+    "fecha_primera_recepcion": "2026-12-07T03:26:52.790785+00:00",
+    "fecha_ultima_observacion": "2026-12-07T03:26:52.790785+00:00"
   }
 }
