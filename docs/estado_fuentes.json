@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-07T19:41:56.097842+00:00",
+  "actualizado_utc": "2026-12-07T19:46:38.562250+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 161,
   "actualizacion_minutos": 5,
   "igp": 161,
-  "emsc": 2402,
-  "usgs": 942,
-  "duplicados_eliminados": 861,
-  "eventos_publicados": 2644,
-  "evento_mas_reciente_utc": "2026-12-07T19:36:47.530000+00:00",
+  "emsc": 2405,
+  "usgs": 945,
+  "duplicados_eliminados": 865,
+  "eventos_publicados": 2646,
+  "evento_mas_reciente_utc": "2026-12-07T19:40:19.680000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 16,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-07T05:33:52+00:00",
-      "antiguedad_evento_mas_reciente_min": 848.1
+      "antiguedad_evento_mas_reciente_min": 852.8
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2402,
-      "eventos_recibidos": 2403,
+      "eventos_validos": 2405,
+      "eventos_recibidos": 2406,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-07T19:36:47.530000+00:00",
-      "antiguedad_evento_mas_reciente_min": 5.1
+      "evento_mas_reciente_utc": "2026-12-07T19:40:19.680000+00:00",
+      "antiguedad_evento_mas_reciente_min": 6.3
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 942,
-      "eventos_recibidos": 944,
+      "eventos_validos": 945,
+      "eventos_recibidos": 947,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-07T19:36:47.530000+00:00",
-      "antiguedad_evento_mas_reciente_min": 5.1
+      "evento_mas_reciente_utc": "2026-12-07T19:40:19.680000+00:00",
+      "antiguedad_evento_mas_reciente_min": 6.3
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-851"
     },
     "emsc": {
-      "id": "20261207_0000246",
-      "fecha_hora_utc": "2026-12-07T19:36:47.530000+00:00",
-      "magnitud": 3.1,
-      "profundidad_km": 9.1,
-      "latitud": 34.3582,
-      "longitud": -117.0162,
+      "id": "20261207_0000248",
+      "fecha_hora_utc": "2026-12-07T19:40:19.680000+00:00",
+      "magnitud": 2.6,
+      "profundidad_km": 12.8,
+      "latitud": 46.3335,
+      "longitud": -122.3885,
       "pais": "",
-      "ciudad_referencia": "SOUTHERN CALIFORNIA",
+      "ciudad_referencia": "WASHINGTON",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261207_0000246"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261207_0000248"
     },
     "usgs": {
-      "id": "ci41586872",
-      "fecha_hora_utc": "2026-12-07T19:36:47.530000+00:00",
-      "magnitud": 3.1,
-      "profundidad_km": 9.05,
-      "latitud": 34.35817,
-      "longitud": -117.01617,
+      "id": "uw714146381",
+      "fecha_hora_utc": "2026-12-07T19:40:19.680000+00:00",
+      "magnitud": 2.62680900096893,
+      "profundidad_km": 12.7700004577637,
+      "latitud": 46.3334999084473,
+      "longitud": -122.388496398926,
       "pais": "",
-      "ciudad_referencia": "11 km SSW of Lucerne Valley, CA",
+      "ciudad_referencia": "23 km SSE of Mossyrock, Washington",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586872"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714146381"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-07T19:41:56.097842+00:00"
+    "hora_consulta_utc": "2026-12-07T19:46:38.562250+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-07T19:41:56.097842+00:00",
-  "combined_after_dedup": 2644
+  "updated_utc": "2026-12-07T19:46:38.562250+00:00",
+  "combined_after_dedup": 2646
 }

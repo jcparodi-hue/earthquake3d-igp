@@ -126963,7 +126963,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-851",
     "fecha_primera_recepcion": "2026-12-07T09:36:32.172441+00:00",
-    "fecha_ultima_observacion": "2026-12-07T19:41:56.097842+00:00"
+    "fecha_ultima_observacion": "2026-12-07T19:46:38.562250+00:00"
   },
   "EMSC:20261207_0000116": {
     "id": "20261207_0000116",
@@ -127678,5 +127678,33 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586872",
     "fecha_primera_recepcion": "2026-12-07T19:41:56.097842+00:00",
     "fecha_ultima_observacion": "2026-12-07T19:41:56.097842+00:00"
+  },
+  "EMSC:20261207_0000248": {
+    "id": "20261207_0000248",
+    "fecha_hora_utc": "2026-12-07T19:40:19.680000+00:00",
+    "magnitud": 2.6,
+    "profundidad_km": 12.8,
+    "latitud": 46.3335,
+    "longitud": -122.3885,
+    "pais": "",
+    "ciudad_referencia": "WASHINGTON",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261207_0000248",
+    "fecha_primera_recepcion": "2026-12-07T19:46:38.562250+00:00",
+    "fecha_ultima_observacion": "2026-12-07T19:46:38.562250+00:00"
+  },
+  "USGS:uw714146381": {
+    "id": "uw714146381",
+    "fecha_hora_utc": "2026-12-07T19:40:19.680000+00:00",
+    "magnitud": 2.62680900096893,
+    "profundidad_km": 12.7700004577637,
+    "latitud": 46.3334999084473,
+    "longitud": -122.388496398926,
+    "pais": "",
+    "ciudad_referencia": "23 km SSE of Mossyrock, Washington",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714146381",
+    "fecha_primera_recepcion": "2026-12-07T19:46:38.562250+00:00",
+    "fecha_ultima_observacion": "2026-12-07T19:46:38.562250+00:00"
   }
 }
