@@ -126963,7 +126963,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-851",
     "fecha_primera_recepcion": "2026-12-07T09:36:32.172441+00:00",
-    "fecha_ultima_observacion": "2026-12-07T13:26:16.277794+00:00"
+    "fecha_ultima_observacion": "2026-12-07T13:31:24.521081+00:00"
   },
   "EMSC:20261207_0000116": {
     "id": "20261207_0000116",
@@ -127275,16 +127275,30 @@
   },
   "EMSC:20261207_0000152": {
     "id": "20261207_0000152",
-    "fecha_hora_utc": "2026-12-07T13:12:14.160000+00:00",
+    "fecha_hora_utc": "2026-12-07T13:12:15.620000+00:00",
     "magnitud": 5.0,
-    "profundidad_km": 115.2,
-    "latitud": -25.828,
-    "longitud": -69.089,
+    "profundidad_km": 120.0,
+    "latitud": -25.849,
+    "longitud": -68.988,
     "pais": "",
     "ciudad_referencia": "ATACAMA, CHILE",
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261207_0000152",
     "fecha_primera_recepcion": "2026-12-07T13:16:55.377319+00:00",
-    "fecha_ultima_observacion": "2026-12-07T13:26:16.277794+00:00"
+    "fecha_ultima_observacion": "2026-12-07T13:31:24.521081+00:00"
+  },
+  "USGS:us6000ug9m": {
+    "id": "us6000ug9m",
+    "fecha_hora_utc": "2026-12-07T13:12:14.683000+00:00",
+    "magnitud": 5.0,
+    "profundidad_km": 106.647,
+    "latitud": -25.8565,
+    "longitud": -68.8516,
+    "pais": "",
+    "ciudad_referencia": "133 km ENE of Diego de Almagro, Chile",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9m",
+    "fecha_primera_recepcion": "2026-12-07T13:31:24.521081+00:00",
+    "fecha_ultima_observacion": "2026-12-07T13:31:24.521081+00:00"
   }
 }
