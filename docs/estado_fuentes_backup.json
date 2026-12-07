@@ -1,13 +1,13 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-07T06:11:52.190194+00:00",
+  "actualizado_utc": "2026-12-07T06:16:31.846667+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 159,
   "actualizacion_minutos": 5,
   "igp": 159,
   "emsc": 2377,
-  "usgs": 887,
-  "duplicados_eliminados": 804,
+  "usgs": 888,
+  "duplicados_eliminados": 805,
   "eventos_publicados": 2619,
   "evento_mas_reciente_utc": "2026-12-07T05:57:30+00:00",
   "salud_fuentes": {
@@ -18,7 +18,7 @@
       "eventos_recibidos": 14,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-06T06:29:45+00:00",
-      "antiguedad_evento_mas_reciente_min": 1422.1
+      "antiguedad_evento_mas_reciente_min": 1426.8
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -27,16 +27,16 @@
       "eventos_recibidos": 2378,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-07T05:57:30+00:00",
-      "antiguedad_evento_mas_reciente_min": 14.4
+      "antiguedad_evento_mas_reciente_min": 19.0
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 887,
-      "eventos_recibidos": 889,
+      "eventos_validos": 888,
+      "eventos_recibidos": 890,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-07T04:39:31.229000+00:00",
-      "antiguedad_evento_mas_reciente_min": 92.3
+      "evento_mas_reciente_utc": "2026-12-07T05:26:33.850000+00:00",
+      "antiguedad_evento_mas_reciente_min": 50.0
     }
   },
   "ultimo_evento": {
@@ -65,24 +65,24 @@
       "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261207_0000082"
     },
     "usgs": {
-      "id": "aka2026yeitpe",
-      "fecha_hora_utc": "2026-12-07T04:39:31.229000+00:00",
-      "magnitud": 3.3,
-      "profundidad_km": 0.5,
-      "latitud": 59.412,
-      "longitud": -138.527,
+      "id": "pr71540998",
+      "fecha_hora_utc": "2026-12-07T05:26:33.850000+00:00",
+      "magnitud": 2.97,
+      "profundidad_km": 27.76,
+      "latitud": 18.2008333333333,
+      "longitud": -67.2491666666667,
       "pais": "",
-      "ciudad_referencia": "69 km ESE of Yakutat, Alaska",
+      "ciudad_referencia": "11 km W of Mayagüez, Puerto Rico",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yeitpe"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540998"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-07T06:11:52.190194+00:00"
+    "hora_consulta_utc": "2026-12-07T06:16:31.846667+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-07T06:11:52.190194+00:00",
+  "updated_utc": "2026-12-07T06:16:31.846667+00:00",
   "combined_after_dedup": 2619
 }
