@@ -125115,7 +125115,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-849",
     "fecha_primera_recepcion": "2026-12-06T11:11:10.817070+00:00",
-    "fecha_ultima_observacion": "2026-12-07T03:11:31.882512+00:00"
+    "fecha_ultima_observacion": "2026-12-07T03:16:53.284528+00:00"
   },
   "USGS:aka2026yczgmi": {
     "id": "aka2026yczgmi",
@@ -126516,5 +126516,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261207_0000038",
     "fecha_primera_recepcion": "2026-12-07T03:11:31.882512+00:00",
     "fecha_ultima_observacion": "2026-12-07T03:11:31.882512+00:00"
+  },
+  "EMSC:20261207_0000040": {
+    "id": "20261207_0000040",
+    "fecha_hora_utc": "2026-12-07T03:11:17+00:00",
+    "magnitud": 2.8,
+    "profundidad_km": 19.8,
+    "latitud": -29.9,
+    "longitud": -72.19,
+    "pais": "",
+    "ciudad_referencia": "OFFSHORE COQUIMBO, CHILE",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261207_0000040",
+    "fecha_primera_recepcion": "2026-12-07T03:16:53.284528+00:00",
+    "fecha_ultima_observacion": "2026-12-07T03:16:53.284528+00:00"
+  },
+  "USGS:us6000ug7h": {
+    "id": "us6000ug7h",
+    "fecha_hora_utc": "2026-12-07T03:00:27.556000+00:00",
+    "magnitud": 4.9,
+    "profundidad_km": 571.167,
+    "latitud": -18.0182,
+    "longitud": -178.3234,
+    "pais": "",
+    "ciudad_referencia": "249 km E of Levuka, Fiji",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug7h",
+    "fecha_primera_recepcion": "2026-12-07T03:16:53.284528+00:00",
+    "fecha_ultima_observacion": "2026-12-07T03:16:53.284528+00:00"
   }
 }
