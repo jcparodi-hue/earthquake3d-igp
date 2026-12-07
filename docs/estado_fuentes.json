@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-07T04:36:29.310090+00:00",
+  "actualizado_utc": "2026-12-07T04:41:53.267742+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 159,
   "actualizacion_minutos": 5,
   "igp": 159,
-  "emsc": 2386,
-  "usgs": 887,
-  "duplicados_eliminados": 804,
-  "eventos_publicados": 2628,
-  "evento_mas_reciente_utc": "2026-12-07T04:11:05+00:00",
+  "emsc": 2385,
+  "usgs": 888,
+  "duplicados_eliminados": 805,
+  "eventos_publicados": 2627,
+  "evento_mas_reciente_utc": "2026-12-07T04:39:31.106641+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 14,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-06T06:29:45+00:00",
-      "antiguedad_evento_mas_reciente_min": 1326.7
+      "antiguedad_evento_mas_reciente_min": 1332.1
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2386,
-      "eventos_recibidos": 2387,
+      "eventos_validos": 2385,
+      "eventos_recibidos": 2386,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-07T04:11:05+00:00",
-      "antiguedad_evento_mas_reciente_min": 25.4
+      "evento_mas_reciente_utc": "2026-12-07T04:39:31.106641+00:00",
+      "antiguedad_evento_mas_reciente_min": 2.4
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 887,
-      "eventos_recibidos": 889,
+      "eventos_validos": 888,
+      "eventos_recibidos": 890,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-07T04:09:34.363000+00:00",
-      "antiguedad_evento_mas_reciente_min": 26.9
+      "evento_mas_reciente_utc": "2026-12-07T04:39:31.106000+00:00",
+      "antiguedad_evento_mas_reciente_min": 2.4
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-849"
     },
     "emsc": {
-      "id": "20261207_0000057",
-      "fecha_hora_utc": "2026-12-07T04:11:05+00:00",
-      "magnitud": 3.8,
-      "profundidad_km": 10.0,
-      "latitud": 7.6587,
-      "longitud": -80.5525,
+      "id": "20261207_0000063",
+      "fecha_hora_utc": "2026-12-07T04:39:31.106641+00:00",
+      "magnitud": 3.3,
+      "profundidad_km": 1.3,
+      "latitud": 59.415,
+      "longitud": -138.546,
       "pais": "",
-      "ciudad_referencia": "PANAMA",
+      "ciudad_referencia": "SOUTHEASTERN ALASKA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261207_0000057"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261207_0000063"
     },
     "usgs": {
-      "id": "us6000ug7p",
-      "fecha_hora_utc": "2026-12-07T04:09:34.363000+00:00",
-      "magnitud": 4.8,
-      "profundidad_km": 35.0,
-      "latitud": -11.6247,
-      "longitud": 166.1964,
+      "id": "aka2026yeitpe",
+      "fecha_hora_utc": "2026-12-07T04:39:31.106000+00:00",
+      "magnitud": 3.3,
+      "profundidad_km": 1.3,
+      "latitud": 59.415,
+      "longitud": -138.546,
       "pais": "",
-      "ciudad_referencia": "108 km SSE of Lata, Solomon Islands",
+      "ciudad_referencia": "68 km ESE of Yakutat, Alaska",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug7p"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yeitpe"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-07T04:36:29.310090+00:00"
+    "hora_consulta_utc": "2026-12-07T04:41:53.267742+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-07T04:36:29.310090+00:00",
-  "combined_after_dedup": 2628
+  "updated_utc": "2026-12-07T04:41:53.267742+00:00",
+  "combined_after_dedup": 2627
 }
