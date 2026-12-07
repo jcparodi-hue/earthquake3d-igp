@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-07T00:26:06.670435+00:00",
+  "actualizado_utc": "2026-12-07T00:31:33.591618+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 159,
   "actualizacion_minutos": 5,
   "igp": 159,
-  "emsc": 2363,
+  "emsc": 2364,
   "usgs": 880,
   "duplicados_eliminados": 797,
-  "eventos_publicados": 2605,
-  "evento_mas_reciente_utc": "2026-12-07T00:08:31.681000+00:00",
+  "eventos_publicados": 2606,
+  "evento_mas_reciente_utc": "2026-12-07T00:22:01+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 14,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-06T06:29:45+00:00",
-      "antiguedad_evento_mas_reciente_min": 1076.4
+      "antiguedad_evento_mas_reciente_min": 1081.8
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2363,
-      "eventos_recibidos": 2364,
+      "eventos_validos": 2364,
+      "eventos_recibidos": 2365,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-07T00:08:31.681000+00:00",
-      "antiguedad_evento_mas_reciente_min": 17.6
+      "evento_mas_reciente_utc": "2026-12-07T00:22:01+00:00",
+      "antiguedad_evento_mas_reciente_min": 9.5
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 882,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-07T00:08:31.681000+00:00",
-      "antiguedad_evento_mas_reciente_min": 17.6
+      "antiguedad_evento_mas_reciente_min": 23.0
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-849"
     },
     "emsc": {
-      "id": "20261207_0000004",
-      "fecha_hora_utc": "2026-12-07T00:08:31.681000+00:00",
-      "magnitud": 2.5,
-      "profundidad_km": 1.9,
-      "latitud": 38.5298,
-      "longitud": -116.3446,
+      "id": "20261207_0000005",
+      "fecha_hora_utc": "2026-12-07T00:22:01+00:00",
+      "magnitud": 2.9,
+      "profundidad_km": 10.0,
+      "latitud": 33.0687,
+      "longitud": 76.2042,
       "pais": "",
-      "ciudad_referencia": "NEVADA",
+      "ciudad_referencia": "KASHMIR-INDIA BORDER REGION",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261207_0000004"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261207_0000005"
     },
     "usgs": {
       "id": "nn00927886",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-07T00:26:06.670435+00:00"
+    "hora_consulta_utc": "2026-12-07T00:31:33.591618+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-07T00:26:06.670435+00:00",
-  "combined_after_dedup": 2605
+  "updated_utc": "2026-12-07T00:31:33.591618+00:00",
+  "combined_after_dedup": 2606
 }
