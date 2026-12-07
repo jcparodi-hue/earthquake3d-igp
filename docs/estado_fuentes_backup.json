@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-07T14:46:14.861888+00:00",
+  "actualizado_utc": "2026-12-07T14:51:36.088767+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 161,
   "actualizacion_minutos": 5,
@@ -9,7 +9,7 @@
   "usgs": 894,
   "duplicados_eliminados": 817,
   "eventos_publicados": 2621,
-  "evento_mas_reciente_utc": "2026-12-07T14:35:28.550000+00:00",
+  "evento_mas_reciente_utc": "2026-12-07T14:35:27.800000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 16,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-07T05:33:52+00:00",
-      "antiguedad_evento_mas_reciente_min": 552.4
+      "antiguedad_evento_mas_reciente_min": 557.7
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,8 +26,8 @@
       "eventos_validos": 2383,
       "eventos_recibidos": 2384,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-07T14:35:28.550000+00:00",
-      "antiguedad_evento_mas_reciente_min": 10.8
+      "evento_mas_reciente_utc": "2026-12-07T14:35:27.800000+00:00",
+      "antiguedad_evento_mas_reciente_min": 16.1
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 896,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-07T14:28:52.130000+00:00",
-      "antiguedad_evento_mas_reciente_min": 17.4
+      "antiguedad_evento_mas_reciente_min": 22.7
     }
   },
   "ultimo_evento": {
@@ -54,11 +54,11 @@
     },
     "emsc": {
       "id": "20261207_0000177",
-      "fecha_hora_utc": "2026-12-07T14:35:28.550000+00:00",
+      "fecha_hora_utc": "2026-12-07T14:35:27.800000+00:00",
       "magnitud": 3.2,
       "profundidad_km": 10.0,
-      "latitud": 36.3223,
-      "longitud": -11.6866,
+      "latitud": 36.2611,
+      "longitud": -11.6765,
       "pais": "",
       "ciudad_referencia": "AZORES-CAPE ST. VINCENT RIDGE",
       "fuente": "EMSC",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-07T14:46:14.861888+00:00"
+    "hora_consulta_utc": "2026-12-07T14:51:36.088767+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-07T14:46:14.861888+00:00",
+  "updated_utc": "2026-12-07T14:51:36.088767+00:00",
   "combined_after_dedup": 2621
 }
