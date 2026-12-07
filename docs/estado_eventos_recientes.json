@@ -125115,7 +125115,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-849",
     "fecha_primera_recepcion": "2026-12-06T11:11:10.817070+00:00",
-    "fecha_ultima_observacion": "2026-12-07T04:11:36.750029+00:00"
+    "fecha_ultima_observacion": "2026-12-07T04:16:50.779870+00:00"
   },
   "USGS:aka2026yczgmi": {
     "id": "aka2026yczgmi",
@@ -126571,7 +126571,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586640",
     "fecha_primera_recepcion": "2026-12-07T03:26:52.790785+00:00",
-    "fecha_ultima_observacion": "2026-12-07T04:11:36.750029+00:00"
+    "fecha_ultima_observacion": "2026-12-07T04:16:50.779870+00:00"
   },
   "EMSC:20261207_0000048": {
     "id": "20261207_0000048",
@@ -126614,5 +126614,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261207_0000054",
     "fecha_primera_recepcion": "2026-12-07T04:01:38.866633+00:00",
     "fecha_ultima_observacion": "2026-12-07T04:11:36.750029+00:00"
+  },
+  "EMSC:20261207_0000057": {
+    "id": "20261207_0000057",
+    "fecha_hora_utc": "2026-12-07T04:11:05+00:00",
+    "magnitud": 3.8,
+    "profundidad_km": 10.0,
+    "latitud": 7.6587,
+    "longitud": -80.5525,
+    "pais": "",
+    "ciudad_referencia": "PANAMA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261207_0000057",
+    "fecha_primera_recepcion": "2026-12-07T04:16:50.779870+00:00",
+    "fecha_ultima_observacion": "2026-12-07T04:16:50.779870+00:00"
   }
 }
