@@ -1,14 +1,14 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-07T01:21:52.250739+00:00",
+  "actualizado_utc": "2026-12-07T01:26:24.621886+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 159,
   "actualizacion_minutos": 5,
   "igp": 159,
-  "emsc": 2368,
-  "usgs": 882,
-  "duplicados_eliminados": 799,
-  "eventos_publicados": 2610,
+  "emsc": 2369,
+  "usgs": 883,
+  "duplicados_eliminados": 800,
+  "eventos_publicados": 2611,
   "evento_mas_reciente_utc": "2026-12-07T01:12:01+00:00",
   "salud_fuentes": {
     "igp": {
@@ -18,25 +18,25 @@
       "eventos_recibidos": 14,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-06T06:29:45+00:00",
-      "antiguedad_evento_mas_reciente_min": 1132.1
+      "antiguedad_evento_mas_reciente_min": 1136.7
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2368,
-      "eventos_recibidos": 2369,
+      "eventos_validos": 2369,
+      "eventos_recibidos": 2370,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-07T01:12:01+00:00",
-      "antiguedad_evento_mas_reciente_min": 9.9
+      "antiguedad_evento_mas_reciente_min": 14.4
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 882,
-      "eventos_recibidos": 884,
+      "eventos_validos": 883,
+      "eventos_recibidos": 885,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-07T00:57:02.341000+00:00",
-      "antiguedad_evento_mas_reciente_min": 24.8
+      "evento_mas_reciente_utc": "2026-12-07T01:08:45.021000+00:00",
+      "antiguedad_evento_mas_reciente_min": 17.7
     }
   },
   "ultimo_evento": {
@@ -65,24 +65,24 @@
       "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261207_0000018"
     },
     "usgs": {
-      "id": "tx2026yaeudb",
-      "fecha_hora_utc": "2026-12-07T00:57:02.341000+00:00",
-      "magnitud": 2.6,
-      "profundidad_km": 5.7922,
-      "latitud": 31.661,
-      "longitud": -104.414,
+      "id": "us6000ug75",
+      "fecha_hora_utc": "2026-12-07T01:08:45.021000+00:00",
+      "magnitud": 5.0,
+      "profundidad_km": 222.646,
+      "latitud": 15.697,
+      "longitud": -91.8821,
       "pais": "",
-      "ciudad_referencia": "57 km S of Whites City, New Mexico",
+      "ciudad_referencia": "6 km WNW of Santa Ana Huista, Guatemala",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026yaeudb"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug75"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-07T01:21:52.250739+00:00"
+    "hora_consulta_utc": "2026-12-07T01:26:24.621886+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-07T01:21:52.250739+00:00",
-  "combined_after_dedup": 2610
+  "updated_utc": "2026-12-07T01:26:24.621886+00:00",
+  "combined_after_dedup": 2611
 }
