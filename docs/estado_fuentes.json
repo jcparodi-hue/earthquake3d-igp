@@ -1,14 +1,14 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-07T04:26:56.972922+00:00",
+  "actualizado_utc": "2026-12-07T04:31:31.793311+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 159,
   "actualizacion_minutos": 5,
   "igp": 159,
-  "emsc": 2384,
-  "usgs": 886,
-  "duplicados_eliminados": 803,
-  "eventos_publicados": 2626,
+  "emsc": 2386,
+  "usgs": 887,
+  "duplicados_eliminados": 804,
+  "eventos_publicados": 2628,
   "evento_mas_reciente_utc": "2026-12-07T04:11:05+00:00",
   "salud_fuentes": {
     "igp": {
@@ -18,25 +18,25 @@
       "eventos_recibidos": 14,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-06T06:29:45+00:00",
-      "antiguedad_evento_mas_reciente_min": 1317.2
+      "antiguedad_evento_mas_reciente_min": 1321.8
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2384,
-      "eventos_recibidos": 2385,
+      "eventos_validos": 2386,
+      "eventos_recibidos": 2387,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-07T04:11:05+00:00",
-      "antiguedad_evento_mas_reciente_min": 15.9
+      "antiguedad_evento_mas_reciente_min": 20.4
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 886,
-      "eventos_recibidos": 888,
+      "eventos_validos": 887,
+      "eventos_recibidos": 889,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-07T03:20:51.030000+00:00",
-      "antiguedad_evento_mas_reciente_min": 66.1
+      "evento_mas_reciente_utc": "2026-12-07T04:09:34.363000+00:00",
+      "antiguedad_evento_mas_reciente_min": 22.0
     }
   },
   "ultimo_evento": {
@@ -65,24 +65,24 @@
       "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261207_0000057"
     },
     "usgs": {
-      "id": "ci41586640",
-      "fecha_hora_utc": "2026-12-07T03:20:51.030000+00:00",
-      "magnitud": 3.18,
-      "profundidad_km": 10.8,
-      "latitud": 33.86467,
-      "longitud": -118.49316,
+      "id": "us6000ug7p",
+      "fecha_hora_utc": "2026-12-07T04:09:34.363000+00:00",
+      "magnitud": 4.8,
+      "profundidad_km": 35.0,
+      "latitud": -11.6247,
+      "longitud": 166.1964,
       "pais": "",
-      "ciudad_referencia": "8 km WSW of Manhattan Beach, CA",
+      "ciudad_referencia": "108 km SSE of Lata, Solomon Islands",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586640"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug7p"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-07T04:26:56.972922+00:00"
+    "hora_consulta_utc": "2026-12-07T04:31:31.793311+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-07T04:26:56.972922+00:00",
-  "combined_after_dedup": 2626
+  "updated_utc": "2026-12-07T04:31:31.793311+00:00",
+  "combined_after_dedup": 2628
 }
