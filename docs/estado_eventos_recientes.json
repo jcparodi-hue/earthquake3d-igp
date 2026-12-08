@@ -128685,7 +128685,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-852",
     "fecha_primera_recepcion": "2026-12-08T08:16:59.753141+00:00",
-    "fecha_ultima_observacion": "2026-12-08T20:47:02.975374+00:00"
+    "fecha_ultima_observacion": "2026-12-08T20:51:57.722099+00:00"
   },
   "EMSC:20261208_0000086": {
     "id": "20261208_0000086",
@@ -129470,5 +129470,33 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh19",
     "fecha_primera_recepcion": "2026-12-08T20:37:00.553231+00:00",
     "fecha_ultima_observacion": "2026-12-08T20:47:02.975374+00:00"
+  },
+  "EMSC:20261208_0000251": {
+    "id": "20261208_0000251",
+    "fecha_hora_utc": "2026-12-08T20:42:30+00:00",
+    "magnitud": 4.0,
+    "profundidad_km": 40.0,
+    "latitud": 40.1,
+    "longitud": 142.4,
+    "pais": "",
+    "ciudad_referencia": "NEAR EAST COAST OF HONSHU, JAPAN",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261208_0000251",
+    "fecha_primera_recepcion": "2026-12-08T20:51:57.722099+00:00",
+    "fecha_ultima_observacion": "2026-12-08T20:51:57.722099+00:00"
+  },
+  "USGS:us6000uh1e": {
+    "id": "us6000uh1e",
+    "fecha_hora_utc": "2026-12-08T20:10:09.559000+00:00",
+    "magnitud": 4.6,
+    "profundidad_km": 159.498,
+    "latitud": 0.0628,
+    "longitud": 123.6372,
+    "pais": "",
+    "ciudad_referencia": "82 km SE of Gorontalo, Indonesia",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh1e",
+    "fecha_primera_recepcion": "2026-12-08T20:51:57.722099+00:00",
+    "fecha_ultima_observacion": "2026-12-08T20:51:57.722099+00:00"
   }
 }
