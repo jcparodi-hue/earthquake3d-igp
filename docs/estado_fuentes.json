@@ -1,13 +1,13 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-08T07:01:40.165292+00:00",
+  "actualizado_utc": "2026-12-08T07:06:21.727092+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 161,
   "actualizacion_minutos": 5,
   "igp": 161,
   "emsc": 2417,
-  "usgs": 975,
-  "duplicados_eliminados": 883,
+  "usgs": 976,
+  "duplicados_eliminados": 884,
   "eventos_publicados": 2670,
   "evento_mas_reciente_utc": "2026-12-08T06:42:54+00:00",
   "salud_fuentes": {
@@ -18,7 +18,7 @@
       "eventos_recibidos": 15,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-07T05:33:52+00:00",
-      "antiguedad_evento_mas_reciente_min": 1527.8
+      "antiguedad_evento_mas_reciente_min": 1532.5
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -27,16 +27,16 @@
       "eventos_recibidos": 2418,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-08T06:42:54+00:00",
-      "antiguedad_evento_mas_reciente_min": 18.8
+      "antiguedad_evento_mas_reciente_min": 23.5
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 975,
-      "eventos_recibidos": 977,
+      "eventos_validos": 976,
+      "eventos_recibidos": 978,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-08T05:55:57.024000+00:00",
-      "antiguedad_evento_mas_reciente_min": 65.7
+      "evento_mas_reciente_utc": "2026-12-08T06:39:09.350000+00:00",
+      "antiguedad_evento_mas_reciente_min": 27.2
     }
   },
   "ultimo_evento": {
@@ -65,24 +65,24 @@
       "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261208_0000076"
     },
     "usgs": {
-      "id": "us6000ugxw",
-      "fecha_hora_utc": "2026-12-08T05:55:57.024000+00:00",
-      "magnitud": 4.9,
-      "profundidad_km": 138.304,
-      "latitud": -7.4437,
-      "longitud": 128.1716,
+      "id": "pr71541093",
+      "fecha_hora_utc": "2026-12-08T06:39:09.350000+00:00",
+      "magnitud": 2.82,
+      "profundidad_km": 8.01,
+      "latitud": 17.984,
+      "longitud": -65.4321666666667,
       "pais": "",
-      "ciudad_referencia": "175 km NE of Lospalos, Timor Leste",
+      "ciudad_referencia": "13 km SSE of Esperanza, Puerto Rico",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxw"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541093"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-08T07:01:40.165292+00:00"
+    "hora_consulta_utc": "2026-12-08T07:06:21.727092+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-08T07:01:40.165292+00:00",
+  "updated_utc": "2026-12-08T07:06:21.727092+00:00",
   "combined_after_dedup": 2670
 }
