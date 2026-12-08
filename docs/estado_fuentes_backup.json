@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-08T14:26:40.072320+00:00",
+  "actualizado_utc": "2026-12-08T14:31:42.076577+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 162,
   "actualizacion_minutos": 5,
   "igp": 162,
-  "emsc": 2406,
-  "usgs": 973,
-  "duplicados_eliminados": 882,
-  "eventos_publicados": 2659,
-  "evento_mas_reciente_utc": "2026-12-08T14:00:37+00:00",
+  "emsc": 2405,
+  "usgs": 974,
+  "duplicados_eliminados": 883,
+  "eventos_publicados": 2658,
+  "evento_mas_reciente_utc": "2026-12-08T14:28:18.730000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 15,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-08T00:01:05+00:00",
-      "antiguedad_evento_mas_reciente_min": 865.6
+      "antiguedad_evento_mas_reciente_min": 870.6
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2406,
-      "eventos_recibidos": 2407,
+      "eventos_validos": 2405,
+      "eventos_recibidos": 2406,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-08T14:00:37+00:00",
-      "antiguedad_evento_mas_reciente_min": 26.1
+      "evento_mas_reciente_utc": "2026-12-08T14:28:18.730000+00:00",
+      "antiguedad_evento_mas_reciente_min": 3.4
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 973,
-      "eventos_recibidos": 975,
+      "eventos_validos": 974,
+      "eventos_recibidos": 976,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-08T11:59:43.885000+00:00",
-      "antiguedad_evento_mas_reciente_min": 146.9
+      "evento_mas_reciente_utc": "2026-12-08T14:28:18.730000+00:00",
+      "antiguedad_evento_mas_reciente_min": 3.4
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-852"
     },
     "emsc": {
-      "id": "20261208_0000163",
-      "fecha_hora_utc": "2026-12-08T14:00:37+00:00",
-      "magnitud": 2.7,
-      "profundidad_km": 76.4,
-      "latitud": -22.66,
-      "longitud": -68.69,
+      "id": "20261208_0000173",
+      "fecha_hora_utc": "2026-12-08T14:28:18.730000+00:00",
+      "magnitud": 3.0,
+      "profundidad_km": 12.7,
+      "latitud": 33.8503,
+      "longitud": -118.4878,
       "pais": "",
-      "ciudad_referencia": "ANTOFAGASTA, CHILE",
+      "ciudad_referencia": "SANTA MONICA BAY, CALIFORNIA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261208_0000163"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261208_0000173"
     },
     "usgs": {
-      "id": "us6000ugyx",
-      "fecha_hora_utc": "2026-12-08T11:59:43.885000+00:00",
-      "magnitud": 4.5,
-      "profundidad_km": 325.13,
-      "latitud": -20.7143,
-      "longitud": -65.2931,
+      "id": "ci41587192",
+      "fecha_hora_utc": "2026-12-08T14:28:18.730000+00:00",
+      "magnitud": 3.0,
+      "profundidad_km": 12.65,
+      "latitud": 33.85033,
+      "longitud": -118.48783,
       "pais": "",
-      "ciudad_referencia": "11 km SW of Camargo, Bolivia",
+      "ciudad_referencia": "8 km WSW of Manhattan Beach, CA",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugyx"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41587192"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-08T14:26:40.072320+00:00"
+    "hora_consulta_utc": "2026-12-08T14:31:42.076577+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-08T14:26:40.072320+00:00",
-  "combined_after_dedup": 2659
+  "updated_utc": "2026-12-08T14:31:42.076577+00:00",
+  "combined_after_dedup": 2658
 }
