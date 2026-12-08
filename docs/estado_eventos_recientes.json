@@ -126963,7 +126963,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-851",
     "fecha_primera_recepcion": "2026-12-07T09:36:32.172441+00:00",
-    "fecha_ultima_observacion": "2026-12-08T04:31:39.550385+00:00"
+    "fecha_ultima_observacion": "2026-12-08T04:36:35.009151+00:00"
   },
   "EMSC:20261207_0000116": {
     "id": "20261207_0000116",
@@ -128392,5 +128392,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261208_0000052",
     "fecha_primera_recepcion": "2026-12-08T04:26:40.277696+00:00",
     "fecha_ultima_observacion": "2026-12-08T04:31:39.550385+00:00"
+  },
+  "EMSC:20261208_0000054": {
+    "id": "20261208_0000054",
+    "fecha_hora_utc": "2026-12-08T04:26:05+00:00",
+    "magnitud": 2.9,
+    "profundidad_km": 19.9,
+    "latitud": -22.53,
+    "longitud": -70.53,
+    "pais": "",
+    "ciudad_referencia": "OFFSHORE ANTOFAGASTA, CHILE",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261208_0000054",
+    "fecha_primera_recepcion": "2026-12-08T04:36:35.009151+00:00",
+    "fecha_ultima_observacion": "2026-12-08T04:36:35.009151+00:00"
+  },
+  "USGS:us6000ugxm": {
+    "id": "us6000ugxm",
+    "fecha_hora_utc": "2026-12-08T04:18:11.701000+00:00",
+    "magnitud": 4.9,
+    "profundidad_km": 208.9,
+    "latitud": -12.398,
+    "longitud": 166.98,
+    "pais": "",
+    "ciudad_referencia": "174 km NNW of Sola, Vanuatu",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxm",
+    "fecha_primera_recepcion": "2026-12-08T04:36:35.009151+00:00",
+    "fecha_ultima_observacion": "2026-12-08T04:36:35.009151+00:00"
   }
 }
