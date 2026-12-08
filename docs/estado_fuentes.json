@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-08T02:06:50.737790+00:00",
+  "actualizado_utc": "2026-12-08T02:11:55.332024+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 161,
   "actualizacion_minutos": 5,
   "igp": 161,
-  "emsc": 2419,
+  "emsc": 2427,
   "usgs": 978,
   "duplicados_eliminados": 886,
-  "eventos_publicados": 2672,
-  "evento_mas_reciente_utc": "2026-12-08T01:57:55.776984+00:00",
+  "eventos_publicados": 2680,
+  "evento_mas_reciente_utc": "2026-12-08T01:57:55.640000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 16,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-07T05:33:52+00:00",
-      "antiguedad_evento_mas_reciente_min": 1233.0
+      "antiguedad_evento_mas_reciente_min": 1238.1
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2419,
-      "eventos_recibidos": 2420,
+      "eventos_validos": 2427,
+      "eventos_recibidos": 2428,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-08T01:57:55.776984+00:00",
-      "antiguedad_evento_mas_reciente_min": 8.9
+      "evento_mas_reciente_utc": "2026-12-08T01:57:55.640000+00:00",
+      "antiguedad_evento_mas_reciente_min": 14.0
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 980,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-08T01:28:51.251000+00:00",
-      "antiguedad_evento_mas_reciente_min": 38.0
+      "antiguedad_evento_mas_reciente_min": 43.1
     }
   },
   "ultimo_evento": {
@@ -54,11 +54,11 @@
     },
     "emsc": {
       "id": "20261208_0000024",
-      "fecha_hora_utc": "2026-12-08T01:57:55.776984+00:00",
+      "fecha_hora_utc": "2026-12-08T01:57:55.640000+00:00",
       "magnitud": 3.4,
-      "profundidad_km": 10.0,
-      "latitud": 34.6392,
-      "longitud": 25.7447,
+      "profundidad_km": 24.0,
+      "latitud": 34.6093,
+      "longitud": 25.7981,
       "pais": "",
       "ciudad_referencia": "CRETE, GREECE",
       "fuente": "EMSC",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-08T02:06:50.737790+00:00"
+    "hora_consulta_utc": "2026-12-08T02:11:55.332024+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-08T02:06:50.737790+00:00",
-  "combined_after_dedup": 2672
+  "updated_utc": "2026-12-08T02:11:55.332024+00:00",
+  "combined_after_dedup": 2680
 }
