@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-08T14:02:09.393851+00:00",
+  "actualizado_utc": "2026-12-08T14:07:12.469896+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 162,
   "actualizacion_minutos": 5,
@@ -9,7 +9,7 @@
   "usgs": 972,
   "duplicados_eliminados": 881,
   "eventos_publicados": 2654,
-  "evento_mas_reciente_utc": "2026-12-08T13:52:30+00:00",
+  "evento_mas_reciente_utc": "2026-12-08T14:00:37+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 15,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-08T00:01:05+00:00",
-      "antiguedad_evento_mas_reciente_min": 841.1
+      "antiguedad_evento_mas_reciente_min": 846.1
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,8 +26,8 @@
       "eventos_validos": 2401,
       "eventos_recibidos": 2402,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-08T13:52:30+00:00",
-      "antiguedad_evento_mas_reciente_min": 9.7
+      "evento_mas_reciente_utc": "2026-12-08T14:00:37+00:00",
+      "antiguedad_evento_mas_reciente_min": 6.6
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 974,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-08T11:59:43.885000+00:00",
-      "antiguedad_evento_mas_reciente_min": 122.4
+      "antiguedad_evento_mas_reciente_min": 127.5
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-852"
     },
     "emsc": {
-      "id": "20261208_0000159",
-      "fecha_hora_utc": "2026-12-08T13:52:30+00:00",
-      "magnitud": 3.1,
-      "profundidad_km": 216.5,
-      "latitud": -23.72,
-      "longitud": -66.87,
+      "id": "20261208_0000163",
+      "fecha_hora_utc": "2026-12-08T14:00:37+00:00",
+      "magnitud": 2.7,
+      "profundidad_km": 76.4,
+      "latitud": -22.66,
+      "longitud": -68.69,
       "pais": "",
-      "ciudad_referencia": "JUJUY, ARGENTINA",
+      "ciudad_referencia": "ANTOFAGASTA, CHILE",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261208_0000159"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261208_0000163"
     },
     "usgs": {
       "id": "us6000ugyx",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-08T14:02:09.393851+00:00"
+    "hora_consulta_utc": "2026-12-08T14:07:12.469896+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-08T14:02:09.393851+00:00",
+  "updated_utc": "2026-12-08T14:07:12.469896+00:00",
   "combined_after_dedup": 2654
 }
