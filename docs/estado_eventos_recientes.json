@@ -130113,7 +130113,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-853",
     "fecha_primera_recepcion": "2026-12-09T05:02:04.210557+00:00",
-    "fecha_ultima_observacion": "2026-12-09T13:21:59.923159+00:00"
+    "fecha_ultima_observacion": "2026-12-09T13:26:35.778439+00:00"
   },
   "EMSC:20261209_0000059": {
     "id": "20261209_0000059",
@@ -130659,6 +130659,20 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh7m",
     "fecha_primera_recepcion": "2026-12-09T13:16:18.004681+00:00",
-    "fecha_ultima_observacion": "2026-12-09T13:21:59.923159+00:00"
+    "fecha_ultima_observacion": "2026-12-09T13:26:35.778439+00:00"
+  },
+  "EMSC:20261209_0000157": {
+    "id": "20261209_0000157",
+    "fecha_hora_utc": "2026-12-09T13:15:45+00:00",
+    "magnitud": 2.8,
+    "profundidad_km": 24.8,
+    "latitud": -19.89,
+    "longitud": -71.4,
+    "pais": "",
+    "ciudad_referencia": "OFF COAST OF TARAPACA, CHILE",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261209_0000157",
+    "fecha_primera_recepcion": "2026-12-09T13:26:35.778439+00:00",
+    "fecha_ultima_observacion": "2026-12-09T13:26:35.778439+00:00"
   }
 }
