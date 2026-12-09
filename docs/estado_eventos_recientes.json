@@ -130113,7 +130113,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-853",
     "fecha_primera_recepcion": "2026-12-09T05:02:04.210557+00:00",
-    "fecha_ultima_observacion": "2026-12-09T11:17:04.555096+00:00"
+    "fecha_ultima_observacion": "2026-12-09T11:22:10.953310+00:00"
   },
   "EMSC:20261209_0000059": {
     "id": "20261209_0000059",
@@ -130492,5 +130492,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261209_0000128",
     "fecha_primera_recepcion": "2026-12-09T11:17:04.555096+00:00",
     "fecha_ultima_observacion": "2026-12-09T11:17:04.555096+00:00"
+  },
+  "EMSC:20261209_0000129": {
+    "id": "20261209_0000129",
+    "fecha_hora_utc": "2026-12-09T11:17:56.310000+00:00",
+    "magnitud": 3.1,
+    "profundidad_km": 10.0,
+    "latitud": 42.9871,
+    "longitud": 18.7033,
+    "pais": "",
+    "ciudad_referencia": "MONTENEGRO",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261209_0000129",
+    "fecha_primera_recepcion": "2026-12-09T11:22:10.953310+00:00",
+    "fecha_ultima_observacion": "2026-12-09T11:22:10.953310+00:00"
+  },
+  "USGS:us6000uh77": {
+    "id": "us6000uh77",
+    "fecha_hora_utc": "2026-12-09T11:07:18.213000+00:00",
+    "magnitud": 5.3,
+    "profundidad_km": 544.101,
+    "latitud": 3.8238,
+    "longitud": 122.9091,
+    "pais": "",
+    "ciudad_referencia": "268 km SSE of Tabiauan, Philippines",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh77",
+    "fecha_primera_recepcion": "2026-12-09T11:22:10.953310+00:00",
+    "fecha_ultima_observacion": "2026-12-09T11:22:10.953310+00:00"
   }
 }
