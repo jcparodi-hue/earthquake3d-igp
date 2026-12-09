@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-09T15:06:38.197256+00:00",
+  "actualizado_utc": "2026-12-09T15:11:39.197924+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 163,
   "actualizacion_minutos": 5,
@@ -9,7 +9,7 @@
   "usgs": 964,
   "duplicados_eliminados": 869,
   "eventos_publicados": 2645,
-  "evento_mas_reciente_utc": "2026-12-09T14:55:53.290347+00:00",
+  "evento_mas_reciente_utc": "2026-12-09T14:57:14.320000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 12,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-08T23:03:37+00:00",
-      "antiguedad_evento_mas_reciente_min": 963.0
+      "antiguedad_evento_mas_reciente_min": 968.0
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,8 +26,8 @@
       "eventos_validos": 2387,
       "eventos_recibidos": 2388,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-09T14:55:53.290347+00:00",
-      "antiguedad_evento_mas_reciente_min": 10.7
+      "evento_mas_reciente_utc": "2026-12-09T14:57:14.320000+00:00",
+      "antiguedad_evento_mas_reciente_min": 14.4
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 966,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-09T14:49:05.132000+00:00",
-      "antiguedad_evento_mas_reciente_min": 17.6
+      "antiguedad_evento_mas_reciente_min": 22.6
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-853"
     },
     "emsc": {
-      "id": "20261209_0000181",
-      "fecha_hora_utc": "2026-12-09T14:55:53.290347+00:00",
-      "magnitud": 3.1,
-      "profundidad_km": 204.7,
-      "latitud": -40.1528,
-      "longitud": 175.442,
+      "id": "20261209_0000182",
+      "fecha_hora_utc": "2026-12-09T14:57:14.320000+00:00",
+      "magnitud": 2.5,
+      "profundidad_km": 22.0,
+      "latitud": 38.25,
+      "longitud": 21.28,
       "pais": "",
-      "ciudad_referencia": "NORTH ISLAND OF NEW ZEALAND",
+      "ciudad_referencia": "GREECE",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261209_0000181"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261209_0000182"
     },
     "usgs": {
       "id": "us6000uh7x",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-09T15:06:38.197256+00:00"
+    "hora_consulta_utc": "2026-12-09T15:11:39.197924+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-09T15:06:38.197256+00:00",
+  "updated_utc": "2026-12-09T15:11:39.197924+00:00",
   "combined_after_dedup": 2645
 }
