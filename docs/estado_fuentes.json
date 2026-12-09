@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-09T17:07:01.013765+00:00",
+  "actualizado_utc": "2026-12-09T17:12:07.064398+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 163,
   "actualizacion_minutos": 5,
   "igp": 163,
-  "emsc": 2395,
-  "usgs": 969,
-  "duplicados_eliminados": 874,
-  "eventos_publicados": 2653,
-  "evento_mas_reciente_utc": "2026-12-09T16:38:05.560000+00:00",
+  "emsc": 2397,
+  "usgs": 970,
+  "duplicados_eliminados": 875,
+  "eventos_publicados": 2655,
+  "evento_mas_reciente_utc": "2026-12-09T16:48:23.620000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 12,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-08T23:03:37+00:00",
-      "antiguedad_evento_mas_reciente_min": 1083.4
+      "antiguedad_evento_mas_reciente_min": 1088.5
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2395,
-      "eventos_recibidos": 2396,
+      "eventos_validos": 2397,
+      "eventos_recibidos": 2398,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-09T16:38:05.560000+00:00",
-      "antiguedad_evento_mas_reciente_min": 28.9
+      "evento_mas_reciente_utc": "2026-12-09T16:48:23.620000+00:00",
+      "antiguedad_evento_mas_reciente_min": 23.7
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 969,
-      "eventos_recibidos": 971,
+      "eventos_validos": 970,
+      "eventos_recibidos": 972,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-09T16:32:04.084000+00:00",
-      "antiguedad_evento_mas_reciente_min": 34.9
+      "antiguedad_evento_mas_reciente_min": 40.0
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-853"
     },
     "emsc": {
-      "id": "20261209_0000213",
-      "fecha_hora_utc": "2026-12-09T16:38:05.560000+00:00",
-      "magnitud": 3.2,
-      "profundidad_km": 10.5,
-      "latitud": 37.9885,
-      "longitud": 36.5477,
+      "id": "20261209_0000219",
+      "fecha_hora_utc": "2026-12-09T16:48:23.620000+00:00",
+      "magnitud": 2.5,
+      "profundidad_km": 10.0,
+      "latitud": 39.4989,
+      "longitud": -10.6543,
       "pais": "",
-      "ciudad_referencia": "CENTRAL TURKEY",
+      "ciudad_referencia": "NORTH ATLANTIC OCEAN",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261209_0000213"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261209_0000219"
     },
     "usgs": {
       "id": "aka2026yiyoof",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-09T17:07:01.013765+00:00"
+    "hora_consulta_utc": "2026-12-09T17:12:07.064398+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-09T17:07:01.013765+00:00",
-  "combined_after_dedup": 2653
+  "updated_utc": "2026-12-09T17:12:07.064398+00:00",
+  "combined_after_dedup": 2655
 }
