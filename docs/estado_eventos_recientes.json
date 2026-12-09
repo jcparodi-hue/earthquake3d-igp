@@ -128685,7 +128685,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-852",
     "fecha_primera_recepcion": "2026-12-08T08:16:59.753141+00:00",
-    "fecha_ultima_observacion": "2026-12-09T03:37:00.696768+00:00"
+    "fecha_ultima_observacion": "2026-12-09T03:42:01.557148+00:00"
   },
   "EMSC:20261208_0000086": {
     "id": "20261208_0000086",
@@ -129973,6 +129973,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261209_0000034",
     "fecha_primera_recepcion": "2026-12-09T03:37:00.696768+00:00",
-    "fecha_ultima_observacion": "2026-12-09T03:37:00.696768+00:00"
+    "fecha_ultima_observacion": "2026-12-09T03:42:01.557148+00:00"
+  },
+  "USGS:aka2026yhyvkg": {
+    "id": "aka2026yhyvkg",
+    "fecha_hora_utc": "2026-12-09T03:40:24.482000+00:00",
+    "magnitud": 2.5,
+    "profundidad_km": 22.7,
+    "latitud": 61.405,
+    "longitud": -147.736,
+    "pais": "",
+    "ciudad_referencia": "45 km S of Glacier View, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yhyvkg",
+    "fecha_primera_recepcion": "2026-12-09T03:42:01.557148+00:00",
+    "fecha_ultima_observacion": "2026-12-09T03:42:01.557148+00:00"
   }
 }
