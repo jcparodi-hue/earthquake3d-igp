@@ -130113,7 +130113,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-853",
     "fecha_primera_recepcion": "2026-12-09T05:02:04.210557+00:00",
-    "fecha_ultima_observacion": "2026-12-09T14:11:43.899226+00:00"
+    "fecha_ultima_observacion": "2026-12-09T14:16:40.024980+00:00"
   },
   "EMSC:20261209_0000059": {
     "id": "20261209_0000059",
@@ -130702,5 +130702,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261209_0000163",
     "fecha_primera_recepcion": "2026-12-09T14:01:30.949058+00:00",
     "fecha_ultima_observacion": "2026-12-09T14:11:43.899226+00:00"
+  },
+  "EMSC:20261209_0000166": {
+    "id": "20261209_0000166",
+    "fecha_hora_utc": "2026-12-09T14:05:53.790701+00:00",
+    "magnitud": 3.9,
+    "profundidad_km": 250.0,
+    "latitud": -34.7022,
+    "longitud": 178.9136,
+    "pais": "",
+    "ciudad_referencia": "SOUTH OF KERMADEC ISLANDS",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261209_0000166",
+    "fecha_primera_recepcion": "2026-12-09T14:16:40.024980+00:00",
+    "fecha_ultima_observacion": "2026-12-09T14:16:40.024980+00:00"
+  },
+  "USGS:us6000uh7f": {
+    "id": "us6000uh7f",
+    "fecha_hora_utc": "2026-12-09T12:03:12.739000+00:00",
+    "magnitud": 4.5,
+    "profundidad_km": 38.138,
+    "latitud": -6.3793,
+    "longitud": 104.5226,
+    "pais": "",
+    "ciudad_referencia": "133 km SW of Bandar Lampung, Indonesia",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh7f",
+    "fecha_primera_recepcion": "2026-12-09T14:16:40.024980+00:00",
+    "fecha_ultima_observacion": "2026-12-09T14:16:40.024980+00:00"
   }
 }
