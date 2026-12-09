@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-09T13:36:36.804027+00:00",
+  "actualizado_utc": "2026-12-09T13:42:17.955199+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 163,
   "actualizacion_minutos": 5,
@@ -9,7 +9,7 @@
   "usgs": 965,
   "duplicados_eliminados": 870,
   "eventos_publicados": 2637,
-  "evento_mas_reciente_utc": "2026-12-09T13:15:45+00:00",
+  "evento_mas_reciente_utc": "2026-12-09T13:37:42.633069+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 12,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-08T23:03:37+00:00",
-      "antiguedad_evento_mas_reciente_min": 873.0
+      "antiguedad_evento_mas_reciente_min": 878.7
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,8 +26,8 @@
       "eventos_validos": 2379,
       "eventos_recibidos": 2380,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-09T13:15:45+00:00",
-      "antiguedad_evento_mas_reciente_min": 20.9
+      "evento_mas_reciente_utc": "2026-12-09T13:37:42.633069+00:00",
+      "antiguedad_evento_mas_reciente_min": 4.6
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 967,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-09T12:42:17.454000+00:00",
-      "antiguedad_evento_mas_reciente_min": 54.3
+      "antiguedad_evento_mas_reciente_min": 60.0
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-853"
     },
     "emsc": {
-      "id": "20261209_0000157",
-      "fecha_hora_utc": "2026-12-09T13:15:45+00:00",
-      "magnitud": 2.8,
-      "profundidad_km": 24.8,
-      "latitud": -19.89,
-      "longitud": -71.4,
+      "id": "20261209_0000159",
+      "fecha_hora_utc": "2026-12-09T13:37:42.633069+00:00",
+      "magnitud": 3.2,
+      "profundidad_km": 244.5,
+      "latitud": -37.5498,
+      "longitud": 176.4018,
       "pais": "",
-      "ciudad_referencia": "OFF COAST OF TARAPACA, CHILE",
+      "ciudad_referencia": "NORTH ISLAND OF NEW ZEALAND",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261209_0000157"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261209_0000159"
     },
     "usgs": {
       "id": "us6000uh7m",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-09T13:36:36.804027+00:00"
+    "hora_consulta_utc": "2026-12-09T13:42:17.955199+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-09T13:36:36.804027+00:00",
+  "updated_utc": "2026-12-09T13:42:17.955199+00:00",
   "combined_after_dedup": 2637
 }
