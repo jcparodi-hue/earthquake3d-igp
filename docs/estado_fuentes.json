@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-09T04:46:37.876979+00:00",
+  "actualizado_utc": "2026-12-09T04:51:21.144358+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 162,
   "actualizacion_minutos": 5,
   "igp": 162,
   "emsc": 2398,
-  "usgs": 972,
-  "duplicados_eliminados": 871,
-  "eventos_publicados": 2661,
-  "evento_mas_reciente_utc": "2026-12-09T04:39:51+00:00",
+  "usgs": 973,
+  "duplicados_eliminados": 873,
+  "eventos_publicados": 2660,
+  "evento_mas_reciente_utc": "2026-12-09T04:39:50.670000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 12,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-08T00:01:05+00:00",
-      "antiguedad_evento_mas_reciente_min": 1725.5
+      "antiguedad_evento_mas_reciente_min": 1730.3
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,17 +26,17 @@
       "eventos_validos": 2398,
       "eventos_recibidos": 2399,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-09T04:39:51+00:00",
-      "antiguedad_evento_mas_reciente_min": 6.8
+      "evento_mas_reciente_utc": "2026-12-09T04:39:50.670000+00:00",
+      "antiguedad_evento_mas_reciente_min": 11.5
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 972,
-      "eventos_recibidos": 974,
+      "eventos_validos": 973,
+      "eventos_recibidos": 975,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-09T04:14:10.080000+00:00",
-      "antiguedad_evento_mas_reciente_min": 32.5
+      "antiguedad_evento_mas_reciente_min": 37.2
     }
   },
   "ultimo_evento": {
@@ -54,11 +54,11 @@
     },
     "emsc": {
       "id": "20261209_0000054",
-      "fecha_hora_utc": "2026-12-09T04:39:51+00:00",
+      "fecha_hora_utc": "2026-12-09T04:39:50.670000+00:00",
       "magnitud": 3.2,
-      "profundidad_km": 9.8,
-      "latitud": 38.9482,
-      "longitud": 26.7385,
+      "profundidad_km": 6.6,
+      "latitud": 38.9375,
+      "longitud": 26.7585,
       "pais": "",
       "ciudad_referencia": "NEAR THE COAST OF WESTERN TURKEY",
       "fuente": "EMSC",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-09T04:46:37.876979+00:00"
+    "hora_consulta_utc": "2026-12-09T04:51:21.144358+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-09T04:46:37.876979+00:00",
-  "combined_after_dedup": 2661
+  "updated_utc": "2026-12-09T04:51:21.144358+00:00",
+  "combined_after_dedup": 2660
 }
