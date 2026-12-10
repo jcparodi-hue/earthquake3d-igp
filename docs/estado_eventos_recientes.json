@@ -131947,7 +131947,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-854",
     "fecha_primera_recepcion": "2026-12-10T08:02:08.404856+00:00",
-    "fecha_ultima_observacion": "2026-12-10T21:57:06.369535+00:00"
+    "fecha_ultima_observacion": "2026-12-10T22:01:27.629701+00:00"
   },
   "EMSC:20261210_0000089": {
     "id": "20261210_0000089",
@@ -132969,6 +132969,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261210_0000290",
     "fecha_primera_recepcion": "2026-12-10T21:52:02.250535+00:00",
-    "fecha_ultima_observacion": "2026-12-10T21:57:06.369535+00:00"
+    "fecha_ultima_observacion": "2026-12-10T22:01:27.629701+00:00"
+  },
+  "USGS:us6000uhkr": {
+    "id": "us6000uhkr",
+    "fecha_hora_utc": "2026-12-10T21:21:23.250000+00:00",
+    "magnitud": 4.6,
+    "profundidad_km": 10.0,
+    "latitud": 10.6966,
+    "longitud": -66.6947,
+    "pais": "",
+    "ciudad_referencia": "19 km ENE of Caraballeda, Venezuela",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhkr",
+    "fecha_primera_recepcion": "2026-12-10T22:01:27.629701+00:00",
+    "fecha_ultima_observacion": "2026-12-10T22:01:27.629701+00:00"
   }
 }
