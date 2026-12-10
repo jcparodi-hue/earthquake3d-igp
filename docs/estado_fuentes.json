@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-10T08:06:38.900347+00:00",
+  "actualizado_utc": "2026-12-10T08:11:21.939319+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 164,
   "actualizacion_minutos": 5,
   "igp": 164,
   "emsc": 2317,
-  "usgs": 908,
-  "duplicados_eliminados": 810,
+  "usgs": 909,
+  "duplicados_eliminados": 811,
   "eventos_publicados": 2579,
-  "evento_mas_reciente_utc": "2026-12-10T07:51:39+00:00",
+  "evento_mas_reciente_utc": "2026-12-10T08:05:47+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 13,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-10T07:23:35+00:00",
-      "antiguedad_evento_mas_reciente_min": 43.1
+      "antiguedad_evento_mas_reciente_min": 47.8
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,17 +26,17 @@
       "eventos_validos": 2317,
       "eventos_recibidos": 2318,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-10T07:51:39+00:00",
-      "antiguedad_evento_mas_reciente_min": 15.0
+      "evento_mas_reciente_utc": "2026-12-10T08:05:47+00:00",
+      "antiguedad_evento_mas_reciente_min": 5.6
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 908,
-      "eventos_recibidos": 910,
+      "eventos_validos": 909,
+      "eventos_recibidos": 911,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-10T07:39:42.678000+00:00",
-      "antiguedad_evento_mas_reciente_min": 26.9
+      "antiguedad_evento_mas_reciente_min": 31.7
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-854"
     },
     "emsc": {
-      "id": "20261210_0000089",
-      "fecha_hora_utc": "2026-12-10T07:51:39+00:00",
-      "magnitud": 2.5,
-      "profundidad_km": 120.7,
-      "latitud": -21.49,
-      "longitud": -68.45,
+      "id": "20261210_0000095",
+      "fecha_hora_utc": "2026-12-10T08:05:47+00:00",
+      "magnitud": 3.2,
+      "profundidad_km": 18.7,
+      "latitud": -33.18,
+      "longitud": -72.29,
       "pais": "",
-      "ciudad_referencia": "ANTOFAGASTA, CHILE",
+      "ciudad_referencia": "OFFSHORE VALPARAISO, CHILE",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261210_0000089"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261210_0000095"
     },
     "usgs": {
       "id": "us6000uhf7",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-10T08:06:38.900347+00:00"
+    "hora_consulta_utc": "2026-12-10T08:11:21.939319+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-10T08:06:38.900347+00:00",
+  "updated_utc": "2026-12-10T08:11:21.939319+00:00",
   "combined_after_dedup": 2579
 }
