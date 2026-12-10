@@ -131947,7 +131947,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-854",
     "fecha_primera_recepcion": "2026-12-10T08:02:08.404856+00:00",
-    "fecha_ultima_observacion": "2026-12-10T19:31:27.561029+00:00"
+    "fecha_ultima_observacion": "2026-12-10T19:36:26.815436+00:00"
   },
   "EMSC:20261210_0000089": {
     "id": "20261210_0000089",
@@ -132801,6 +132801,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261210_0000251",
     "fecha_primera_recepcion": "2026-12-10T19:02:15.855748+00:00",
-    "fecha_ultima_observacion": "2026-12-10T19:31:27.561029+00:00"
+    "fecha_ultima_observacion": "2026-12-10T19:36:26.815436+00:00"
+  },
+  "USGS:aka2026ylaqed": {
+    "id": "aka2026ylaqed",
+    "fecha_hora_utc": "2026-12-10T19:33:20.656000+00:00",
+    "magnitud": 2.6,
+    "profundidad_km": 60.8,
+    "latitud": 61.086,
+    "longitud": -150.956,
+    "pais": "",
+    "ciudad_referencia": "9 km SE of Beluga, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylaqed",
+    "fecha_primera_recepcion": "2026-12-10T19:36:26.815436+00:00",
+    "fecha_ultima_observacion": "2026-12-10T19:36:26.815436+00:00"
   }
 }
