@@ -131947,7 +131947,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-854",
     "fecha_primera_recepcion": "2026-12-10T08:02:08.404856+00:00",
-    "fecha_ultima_observacion": "2026-12-10T19:36:26.815436+00:00"
+    "fecha_ultima_observacion": "2026-12-10T19:42:04.131233+00:00"
   },
   "EMSC:20261210_0000089": {
     "id": "20261210_0000089",
@@ -132801,7 +132801,7 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261210_0000251",
     "fecha_primera_recepcion": "2026-12-10T19:02:15.855748+00:00",
-    "fecha_ultima_observacion": "2026-12-10T19:36:26.815436+00:00"
+    "fecha_ultima_observacion": "2026-12-10T19:42:04.131233+00:00"
   },
   "USGS:aka2026ylaqed": {
     "id": "aka2026ylaqed",
@@ -132816,5 +132816,19 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylaqed",
     "fecha_primera_recepcion": "2026-12-10T19:36:26.815436+00:00",
     "fecha_ultima_observacion": "2026-12-10T19:36:26.815436+00:00"
+  },
+  "USGS:aka2026ylaryx": {
+    "id": "aka2026ylaryx",
+    "fecha_hora_utc": "2026-12-10T19:35:15.891000+00:00",
+    "magnitud": 2.5,
+    "profundidad_km": 5.0,
+    "latitud": 63.581,
+    "longitud": -150.691,
+    "pais": "",
+    "ciudad_referencia": "51 km E of Denali National Park, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylaryx",
+    "fecha_primera_recepcion": "2026-12-10T19:42:04.131233+00:00",
+    "fecha_ultima_observacion": "2026-12-10T19:42:04.131233+00:00"
   }
 }
