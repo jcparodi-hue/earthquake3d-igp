@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-10T13:27:06.136186+00:00",
+  "actualizado_utc": "2026-12-10T13:32:09.952579+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 164,
   "actualizacion_minutos": 5,
   "igp": 164,
-  "emsc": 2307,
+  "emsc": 2308,
   "usgs": 880,
   "duplicados_eliminados": 781,
-  "eventos_publicados": 2570,
-  "evento_mas_reciente_utc": "2026-12-10T13:16:36.400000+00:00",
+  "eventos_publicados": 2571,
+  "evento_mas_reciente_utc": "2026-12-10T13:24:39+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 13,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-10T07:23:35+00:00",
-      "antiguedad_evento_mas_reciente_min": 363.5
+      "antiguedad_evento_mas_reciente_min": 368.6
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2307,
-      "eventos_recibidos": 2308,
+      "eventos_validos": 2308,
+      "eventos_recibidos": 2309,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-10T13:16:36.400000+00:00",
-      "antiguedad_evento_mas_reciente_min": 10.5
+      "evento_mas_reciente_utc": "2026-12-10T13:24:39+00:00",
+      "antiguedad_evento_mas_reciente_min": 7.5
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 882,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-10T11:29:18.810000+00:00",
-      "antiguedad_evento_mas_reciente_min": 117.8
+      "antiguedad_evento_mas_reciente_min": 122.9
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-854"
     },
     "emsc": {
-      "id": "20261210_0000188",
-      "fecha_hora_utc": "2026-12-10T13:16:36.400000+00:00",
-      "magnitud": 5.2,
-      "profundidad_km": 59.0,
-      "latitud": -3.2353,
-      "longitud": -77.7227,
+      "id": "20261210_0000190",
+      "fecha_hora_utc": "2026-12-10T13:24:39+00:00",
+      "magnitud": 3.0,
+      "profundidad_km": 151.5,
+      "latitud": -21.03,
+      "longitud": -68.45,
       "pais": "",
-      "ciudad_referencia": "PERU-ECUADOR BORDER REGION",
+      "ciudad_referencia": "ANTOFAGASTA, CHILE",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261210_0000188"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261210_0000190"
     },
     "usgs": {
       "id": "pr71541248",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-10T13:27:06.136186+00:00"
+    "hora_consulta_utc": "2026-12-10T13:32:09.952579+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-10T13:27:06.136186+00:00",
-  "combined_after_dedup": 2570
+  "updated_utc": "2026-12-10T13:32:09.952579+00:00",
+  "combined_after_dedup": 2571
 }
