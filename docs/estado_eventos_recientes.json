@@ -131933,7 +131933,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhf7",
     "fecha_primera_recepcion": "2026-12-10T07:56:39.327575+00:00",
-    "fecha_ultima_observacion": "2026-12-10T09:26:44.078725+00:00"
+    "fecha_ultima_observacion": "2026-12-10T09:31:32.558079+00:00"
   },
   "IGP:2026-854": {
     "id": "2026-854",
@@ -131947,7 +131947,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-854",
     "fecha_primera_recepcion": "2026-12-10T08:02:08.404856+00:00",
-    "fecha_ultima_observacion": "2026-12-10T09:26:44.078725+00:00"
+    "fecha_ultima_observacion": "2026-12-10T09:31:32.558079+00:00"
   },
   "EMSC:20261210_0000089": {
     "id": "20261210_0000089",
@@ -132074,5 +132074,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261210_0000126",
     "fecha_primera_recepcion": "2026-12-10T09:21:44.463836+00:00",
     "fecha_ultima_observacion": "2026-12-10T09:26:44.078725+00:00"
+  },
+  "EMSC:20261210_0000129": {
+    "id": "20261210_0000129",
+    "fecha_hora_utc": "2026-12-10T09:19:47+00:00",
+    "magnitud": 3.0,
+    "profundidad_km": 14.0,
+    "latitud": 10.903,
+    "longitud": -86.447,
+    "pais": "",
+    "ciudad_referencia": "OFF COAST OF COSTA RICA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261210_0000129",
+    "fecha_primera_recepcion": "2026-12-10T09:31:32.558079+00:00",
+    "fecha_ultima_observacion": "2026-12-10T09:31:32.558079+00:00"
   }
 }
