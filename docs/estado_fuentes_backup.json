@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-10T11:01:50.370244+00:00",
+  "actualizado_utc": "2026-12-10T11:07:06.992260+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 164,
   "actualizacion_minutos": 5,
   "igp": 164,
   "emsc": 2309,
-  "usgs": 893,
-  "duplicados_eliminados": 796,
+  "usgs": 894,
+  "duplicados_eliminados": 797,
   "eventos_publicados": 2570,
-  "evento_mas_reciente_utc": "2026-12-10T10:53:28+00:00",
+  "evento_mas_reciente_utc": "2026-12-10T11:03:09.040000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 13,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-10T07:23:35+00:00",
-      "antiguedad_evento_mas_reciente_min": 218.3
+      "antiguedad_evento_mas_reciente_min": 223.5
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,17 +26,17 @@
       "eventos_validos": 2309,
       "eventos_recibidos": 2310,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-10T10:53:28+00:00",
-      "antiguedad_evento_mas_reciente_min": 8.4
+      "evento_mas_reciente_utc": "2026-12-10T11:03:09.040000+00:00",
+      "antiguedad_evento_mas_reciente_min": 4.0
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 893,
-      "eventos_recibidos": 895,
+      "eventos_validos": 894,
+      "eventos_recibidos": 896,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-10T10:13:22.650000+00:00",
-      "antiguedad_evento_mas_reciente_min": 48.5
+      "evento_mas_reciente_utc": "2026-12-10T11:03:09.040000+00:00",
+      "antiguedad_evento_mas_reciente_min": 4.0
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-854"
     },
     "emsc": {
-      "id": "20261210_0000155",
-      "fecha_hora_utc": "2026-12-10T10:53:28+00:00",
-      "magnitud": 3.7,
-      "profundidad_km": 15.0,
-      "latitud": -8.55,
-      "longitud": 116.04,
+      "id": "20261210_0000157",
+      "fecha_hora_utc": "2026-12-10T11:03:09.040000+00:00",
+      "magnitud": 3.6,
+      "profundidad_km": 1.4,
+      "latitud": 36.0318,
+      "longitud": -117.7737,
       "pais": "",
-      "ciudad_referencia": "LOMBOK REGION, INDONESIA",
+      "ciudad_referencia": "CENTRAL CALIFORNIA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261210_0000155"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261210_0000157"
     },
     "usgs": {
-      "id": "hv75082957",
-      "fecha_hora_utc": "2026-12-10T10:13:22.650000+00:00",
-      "magnitud": 2.5,
-      "profundidad_km": 29.6599998474121,
-      "latitud": 19.1895008087158,
-      "longitud": -155.511001586914,
+      "id": "ci41588184",
+      "fecha_hora_utc": "2026-12-10T11:03:09.040000+00:00",
+      "magnitud": 3.61,
+      "profundidad_km": 1.44,
+      "latitud": 36.03183,
+      "longitud": -117.77367,
       "pais": "",
-      "ciudad_referencia": "3 km WSW of Pāhala, Hawaii",
+      "ciudad_referencia": "16 km E of Coso Junction, CA",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75082957"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41588184"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-10T11:01:50.370244+00:00"
+    "hora_consulta_utc": "2026-12-10T11:07:06.992260+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-10T11:01:50.370244+00:00",
+  "updated_utc": "2026-12-10T11:07:06.992260+00:00",
   "combined_after_dedup": 2570
 }

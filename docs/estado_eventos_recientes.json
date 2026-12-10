@@ -131947,7 +131947,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-854",
     "fecha_primera_recepcion": "2026-12-10T08:02:08.404856+00:00",
-    "fecha_ultima_observacion": "2026-12-10T11:01:50.370244+00:00"
+    "fecha_ultima_observacion": "2026-12-10T11:07:06.992260+00:00"
   },
   "EMSC:20261210_0000089": {
     "id": "20261210_0000089",
@@ -132214,5 +132214,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261210_0000155",
     "fecha_primera_recepcion": "2026-12-10T11:01:50.370244+00:00",
     "fecha_ultima_observacion": "2026-12-10T11:01:50.370244+00:00"
+  },
+  "EMSC:20261210_0000157": {
+    "id": "20261210_0000157",
+    "fecha_hora_utc": "2026-12-10T11:03:09.040000+00:00",
+    "magnitud": 3.6,
+    "profundidad_km": 1.4,
+    "latitud": 36.0318,
+    "longitud": -117.7737,
+    "pais": "",
+    "ciudad_referencia": "CENTRAL CALIFORNIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261210_0000157",
+    "fecha_primera_recepcion": "2026-12-10T11:07:06.992260+00:00",
+    "fecha_ultima_observacion": "2026-12-10T11:07:06.992260+00:00"
+  },
+  "USGS:ci41588184": {
+    "id": "ci41588184",
+    "fecha_hora_utc": "2026-12-10T11:03:09.040000+00:00",
+    "magnitud": 3.61,
+    "profundidad_km": 1.44,
+    "latitud": 36.03183,
+    "longitud": -117.77367,
+    "pais": "",
+    "ciudad_referencia": "16 km E of Coso Junction, CA",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41588184",
+    "fecha_primera_recepcion": "2026-12-10T11:07:06.992260+00:00",
+    "fecha_ultima_observacion": "2026-12-10T11:07:06.992260+00:00"
   }
 }
