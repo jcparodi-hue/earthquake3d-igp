@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-11T07:46:42.989142+00:00",
+  "actualizado_utc": "2026-12-11T07:51:39.084667+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 168,
   "actualizacion_minutos": 5,
   "igp": 168,
-  "emsc": 2285,
-  "usgs": 860,
+  "emsc": 2288,
+  "usgs": 861,
   "duplicados_eliminados": 739,
-  "eventos_publicados": 2574,
-  "evento_mas_reciente_utc": "2026-12-11T07:32:58.600000+00:00",
+  "eventos_publicados": 2578,
+  "evento_mas_reciente_utc": "2026-12-11T07:46:47.366000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 17,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-10T23:49:55+00:00",
-      "antiguedad_evento_mas_reciente_min": 476.8
+      "antiguedad_evento_mas_reciente_min": 481.7
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2285,
-      "eventos_recibidos": 2286,
+      "eventos_validos": 2288,
+      "eventos_recibidos": 2289,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-11T07:32:58.600000+00:00",
-      "antiguedad_evento_mas_reciente_min": 13.7
+      "evento_mas_reciente_utc": "2026-12-11T07:42:42+00:00",
+      "antiguedad_evento_mas_reciente_min": 9.0
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 860,
-      "eventos_recibidos": 862,
+      "eventos_validos": 861,
+      "eventos_recibidos": 863,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-11T07:02:38.798000+00:00",
-      "antiguedad_evento_mas_reciente_min": 44.1
+      "evento_mas_reciente_utc": "2026-12-11T07:46:47.366000+00:00",
+      "antiguedad_evento_mas_reciente_min": 4.9
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-858"
     },
     "emsc": {
-      "id": "20261211_0000116",
-      "fecha_hora_utc": "2026-12-11T07:32:58.600000+00:00",
-      "magnitud": 2.8,
-      "profundidad_km": 10.4,
-      "latitud": 39.4395,
-      "longitud": 39.1212,
+      "id": "20261211_0000121",
+      "fecha_hora_utc": "2026-12-11T07:42:42+00:00",
+      "magnitud": 4.7,
+      "profundidad_km": 9.0,
+      "latitud": 8.434,
+      "longitud": -82.2247,
       "pais": "",
-      "ciudad_referencia": "EASTERN TURKEY",
+      "ciudad_referencia": "PANAMA-COSTA RICA BORDER REGION",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261211_0000116"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261211_0000121"
     },
     "usgs": {
-      "id": "aka2026ylxpyt",
-      "fecha_hora_utc": "2026-12-11T07:02:38.798000+00:00",
+      "id": "aka2026ylzcgf",
+      "fecha_hora_utc": "2026-12-11T07:46:47.366000+00:00",
       "magnitud": 2.5,
-      "profundidad_km": 5.0,
-      "latitud": 61.727,
-      "longitud": -154.214,
+      "profundidad_km": 93.4,
+      "latitud": 60.006,
+      "longitud": -152.623,
       "pais": "",
-      "ciudad_referencia": "76 km ENE of Lime Village, Alaska",
+      "ciudad_referencia": "50 km W of Happy Valley, Alaska",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylxpyt"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylzcgf"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-11T07:46:42.989142+00:00"
+    "hora_consulta_utc": "2026-12-11T07:51:39.084667+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-11T07:46:42.989142+00:00",
-  "combined_after_dedup": 2574
+  "updated_utc": "2026-12-11T07:51:39.084667+00:00",
+  "combined_after_dedup": 2578
 }
