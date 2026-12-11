@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-11T00:11:47.852837+00:00",
+  "actualizado_utc": "2026-12-11T00:17:08.112961+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 164,
   "actualizacion_minutos": 5,
   "igp": 164,
-  "emsc": 2267,
+  "emsc": 2268,
   "usgs": 856,
   "duplicados_eliminados": 737,
-  "eventos_publicados": 2550,
-  "evento_mas_reciente_utc": "2026-12-10T23:49:55+00:00",
+  "eventos_publicados": 2551,
+  "evento_mas_reciente_utc": "2026-12-11T00:08:35+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 13,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-10T07:23:35+00:00",
-      "antiguedad_evento_mas_reciente_min": 1008.2
+      "antiguedad_evento_mas_reciente_min": 1013.6
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2267,
-      "eventos_recibidos": 2268,
+      "eventos_validos": 2268,
+      "eventos_recibidos": 2269,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-10T23:49:55+00:00",
-      "antiguedad_evento_mas_reciente_min": 21.9
+      "evento_mas_reciente_utc": "2026-12-11T00:08:35+00:00",
+      "antiguedad_evento_mas_reciente_min": 8.6
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 858,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-10T23:02:39.687000+00:00",
-      "antiguedad_evento_mas_reciente_min": 69.1
+      "antiguedad_evento_mas_reciente_min": 74.5
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-854"
     },
     "emsc": {
-      "id": "20261210_0000314",
-      "fecha_hora_utc": "2026-12-10T23:49:55+00:00",
-      "magnitud": 4.0,
-      "profundidad_km": 128.0,
-      "latitud": -11.0,
-      "longitud": -76.17,
+      "id": "20261211_0000001",
+      "fecha_hora_utc": "2026-12-11T00:08:35+00:00",
+      "magnitud": 3.3,
+      "profundidad_km": 47.3,
+      "latitud": -35.64,
+      "longitud": -73.29,
       "pais": "",
-      "ciudad_referencia": "CENTRAL PERU",
+      "ciudad_referencia": "OFFSHORE MAULE, CHILE",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261210_0000314"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261211_0000001"
     },
     "usgs": {
       "id": "aka2026ylhpud",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-11T00:11:47.852837+00:00"
+    "hora_consulta_utc": "2026-12-11T00:17:08.112961+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-11T00:11:47.852837+00:00",
-  "combined_after_dedup": 2550
+  "updated_utc": "2026-12-11T00:17:08.112961+00:00",
+  "combined_after_dedup": 2551
 }
