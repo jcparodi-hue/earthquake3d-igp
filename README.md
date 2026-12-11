@@ -1,5 +1,7 @@
 # GEOPOWER PULSE
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=peru-earthquakes)
+
 **Global Seismic Monitor**  
 **INSPIRED BY GIULIA**  
 **BORN TO SHAKE. BUILT TO STAND.**
