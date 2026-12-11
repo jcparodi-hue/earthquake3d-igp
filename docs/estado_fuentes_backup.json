@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-11T05:36:42.080100+00:00",
+  "actualizado_utc": "2026-12-11T05:42:06.752071+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 168,
   "actualizacion_minutos": 5,
   "igp": 168,
-  "emsc": 2280,
-  "usgs": 855,
-  "duplicados_eliminados": 738,
-  "eventos_publicados": 2565,
-  "evento_mas_reciente_utc": "2026-12-11T05:19:54.752299+00:00",
+  "emsc": 2281,
+  "usgs": 856,
+  "duplicados_eliminados": 739,
+  "eventos_publicados": 2566,
+  "evento_mas_reciente_utc": "2026-12-11T05:36:10.076696+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 17,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-10T23:49:55+00:00",
-      "antiguedad_evento_mas_reciente_min": 346.8
+      "antiguedad_evento_mas_reciente_min": 352.2
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2280,
-      "eventos_recibidos": 2281,
+      "eventos_validos": 2281,
+      "eventos_recibidos": 2282,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-11T05:19:54.752299+00:00",
-      "antiguedad_evento_mas_reciente_min": 16.8
+      "evento_mas_reciente_utc": "2026-12-11T05:36:10.076696+00:00",
+      "antiguedad_evento_mas_reciente_min": 5.9
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 855,
-      "eventos_recibidos": 857,
+      "eventos_validos": 856,
+      "eventos_recibidos": 858,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-11T05:19:54.752000+00:00",
-      "antiguedad_evento_mas_reciente_min": 16.8
+      "evento_mas_reciente_utc": "2026-12-11T05:36:10.076000+00:00",
+      "antiguedad_evento_mas_reciente_min": 5.9
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-858"
     },
     "emsc": {
-      "id": "20261211_0000069",
-      "fecha_hora_utc": "2026-12-11T05:19:54.752299+00:00",
-      "magnitud": 3.2,
-      "profundidad_km": 0.5,
-      "latitud": 65.217,
-      "longitud": -149.407,
+      "id": "20261211_0000078",
+      "fecha_hora_utc": "2026-12-11T05:36:10.076696+00:00",
+      "magnitud": 3.0,
+      "profundidad_km": 5.0,
+      "latitud": 65.178,
+      "longitud": -149.296,
       "pais": "",
       "ciudad_referencia": "NORTHERN ALASKA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261211_0000069"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261211_0000078"
     },
     "usgs": {
-      "id": "aka2026yluewz",
-      "fecha_hora_utc": "2026-12-11T05:19:54.752000+00:00",
-      "magnitud": 3.2,
-      "profundidad_km": 0.5,
-      "latitud": 65.217,
-      "longitud": -149.407,
+      "id": "aka2026ylusym",
+      "fecha_hora_utc": "2026-12-11T05:36:10.076000+00:00",
+      "magnitud": 3.0,
+      "profundidad_km": 5.0,
+      "latitud": 65.178,
+      "longitud": -149.296,
       "pais": "",
-      "ciudad_referencia": "7 km NNW of Minto, Alaska",
+      "ciudad_referencia": "3 km NE of Minto, Alaska",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yluewz"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylusym"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-11T05:36:42.080100+00:00"
+    "hora_consulta_utc": "2026-12-11T05:42:06.752071+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-11T05:36:42.080100+00:00",
-  "combined_after_dedup": 2565
+  "updated_utc": "2026-12-11T05:42:06.752071+00:00",
+  "combined_after_dedup": 2566
 }
