@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-11T18:07:08.759517+00:00",
+  "actualizado_utc": "2026-12-11T18:12:06.579112+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 168,
   "actualizacion_minutos": 5,
   "igp": 168,
-  "emsc": 2308,
-  "usgs": 840,
-  "duplicados_eliminados": 721,
-  "eventos_publicados": 2595,
-  "evento_mas_reciente_utc": "2026-12-11T17:28:57+00:00",
+  "emsc": 2309,
+  "usgs": 839,
+  "duplicados_eliminados": 720,
+  "eventos_publicados": 2596,
+  "evento_mas_reciente_utc": "2026-12-11T18:00:05+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 17,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-10T23:49:55+00:00",
-      "antiguedad_evento_mas_reciente_min": 1097.2
+      "antiguedad_evento_mas_reciente_min": 1102.2
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2308,
-      "eventos_recibidos": 2310,
+      "eventos_validos": 2309,
+      "eventos_recibidos": 2311,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-11T17:28:57+00:00",
-      "antiguedad_evento_mas_reciente_min": 38.2
+      "evento_mas_reciente_utc": "2026-12-11T18:00:05+00:00",
+      "antiguedad_evento_mas_reciente_min": 12.0
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 840,
-      "eventos_recibidos": 843,
+      "eventos_validos": 839,
+      "eventos_recibidos": 842,
       "invalidos_rechazados": 3,
       "evento_mas_reciente_utc": "2026-12-11T16:24:55.582000+00:00",
-      "antiguedad_evento_mas_reciente_min": 102.2
+      "antiguedad_evento_mas_reciente_min": 107.2
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-858"
     },
     "emsc": {
-      "id": "20261211_0000274",
-      "fecha_hora_utc": "2026-12-11T17:28:57+00:00",
-      "magnitud": 2.6,
-      "profundidad_km": 132.4,
-      "latitud": -21.03,
-      "longitud": -68.57,
+      "id": "20261211_0000281",
+      "fecha_hora_utc": "2026-12-11T18:00:05+00:00",
+      "magnitud": 3.3,
+      "profundidad_km": 10.0,
+      "latitud": -7.78,
+      "longitud": 120.5,
       "pais": "",
-      "ciudad_referencia": "ANTOFAGASTA, CHILE",
+      "ciudad_referencia": "FLORES SEA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261211_0000274"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261211_0000281"
     },
     "usgs": {
       "id": "us7000u5m4",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-11T18:07:08.759517+00:00"
+    "hora_consulta_utc": "2026-12-11T18:12:06.579112+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-11T18:07:08.759517+00:00",
-  "combined_after_dedup": 2595
+  "updated_utc": "2026-12-11T18:12:06.579112+00:00",
+  "combined_after_dedup": 2596
 }
