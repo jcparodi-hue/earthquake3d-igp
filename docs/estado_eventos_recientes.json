@@ -133165,7 +133165,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-858",
     "fecha_primera_recepcion": "2026-12-11T01:12:03.345985+00:00",
-    "fecha_ultima_observacion": "2026-12-11T02:56:16.502500+00:00"
+    "fecha_ultima_observacion": "2026-12-11T03:01:28.321072+00:00"
   },
   "EMSC:20261211_0000008": {
     "id": "20261211_0000008",
@@ -133334,5 +133334,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261211_0000027",
     "fecha_primera_recepcion": "2026-12-11T02:52:06.726179+00:00",
     "fecha_ultima_observacion": "2026-12-11T02:56:16.502500+00:00"
+  },
+  "EMSC:20261211_0000032": {
+    "id": "20261211_0000032",
+    "fecha_hora_utc": "2026-12-11T02:51:51+00:00",
+    "magnitud": 2.8,
+    "profundidad_km": 238.3,
+    "latitud": -22.66,
+    "longitud": -67.55,
+    "pais": "",
+    "ciudad_referencia": "POTOSI, BOLIVIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261211_0000032",
+    "fecha_primera_recepcion": "2026-12-11T03:01:28.321072+00:00",
+    "fecha_ultima_observacion": "2026-12-11T03:01:28.321072+00:00"
+  },
+  "USGS:us7000u5ic": {
+    "id": "us7000u5ic",
+    "fecha_hora_utc": "2026-12-11T02:17:07.302000+00:00",
+    "magnitud": 5.0,
+    "profundidad_km": 35.0,
+    "latitud": -7.0379,
+    "longitud": 155.3498,
+    "pais": "",
+    "ciudad_referencia": "81 km S of Panguna, Papua New Guinea",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ic",
+    "fecha_primera_recepcion": "2026-12-11T03:01:28.321072+00:00",
+    "fecha_ultima_observacion": "2026-12-11T03:01:28.321072+00:00"
   }
 }
