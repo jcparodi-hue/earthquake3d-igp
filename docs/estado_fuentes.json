@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-11T15:47:18.738535+00:00",
+  "actualizado_utc": "2026-12-11T15:52:10.362611+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 168,
   "actualizacion_minutos": 5,
   "igp": 168,
-  "emsc": 2311,
-  "usgs": 846,
-  "duplicados_eliminados": 726,
-  "eventos_publicados": 2599,
-  "evento_mas_reciente_utc": "2026-12-11T15:34:30+00:00",
+  "emsc": 2313,
+  "usgs": 845,
+  "duplicados_eliminados": 725,
+  "eventos_publicados": 2601,
+  "evento_mas_reciente_utc": "2026-12-11T15:42:19+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 17,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-10T23:49:55+00:00",
-      "antiguedad_evento_mas_reciente_min": 957.4
+      "antiguedad_evento_mas_reciente_min": 962.3
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2311,
-      "eventos_recibidos": 2312,
+      "eventos_validos": 2313,
+      "eventos_recibidos": 2314,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-11T15:34:30+00:00",
-      "antiguedad_evento_mas_reciente_min": 12.8
+      "evento_mas_reciente_utc": "2026-12-11T15:42:19+00:00",
+      "antiguedad_evento_mas_reciente_min": 9.9
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 846,
-      "eventos_recibidos": 848,
+      "eventos_validos": 845,
+      "eventos_recibidos": 847,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-11T15:29:47.918000+00:00",
-      "antiguedad_evento_mas_reciente_min": 17.5
+      "antiguedad_evento_mas_reciente_min": 22.4
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-858"
     },
     "emsc": {
-      "id": "20261211_0000256",
-      "fecha_hora_utc": "2026-12-11T15:34:30+00:00",
-      "magnitud": 3.2,
+      "id": "20261211_0000258",
+      "fecha_hora_utc": "2026-12-11T15:42:19+00:00",
+      "magnitud": 2.5,
       "profundidad_km": 10.0,
-      "latitud": 37.3,
-      "longitud": 136.7,
+      "latitud": -8.05,
+      "longitud": 120.4,
       "pais": "",
-      "ciudad_referencia": "NEAR WEST COAST OF HONSHU, JAPAN",
+      "ciudad_referencia": "FLORES REGION, INDONESIA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261211_0000256"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261211_0000258"
     },
     "usgs": {
       "id": "aka2026ymonom",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-11T15:47:18.738535+00:00"
+    "hora_consulta_utc": "2026-12-11T15:52:10.362611+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-11T15:47:18.738535+00:00",
-  "combined_after_dedup": 2599
+  "updated_utc": "2026-12-11T15:52:10.362611+00:00",
+  "combined_after_dedup": 2601
 }
