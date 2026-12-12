@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-12T21:56:46.438860+00:00",
+  "actualizado_utc": "2026-12-12T22:01:51.797458+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 169,
   "actualizacion_minutos": 5,
   "igp": 169,
   "emsc": 2175,
-  "usgs": 757,
-  "duplicados_eliminados": 630,
+  "usgs": 756,
+  "duplicados_eliminados": 629,
   "eventos_publicados": 2471,
-  "evento_mas_reciente_utc": "2026-12-12T21:49:02.500000+00:00",
+  "evento_mas_reciente_utc": "2026-12-12T21:52:03.110000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 16,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-11T20:13:00+00:00",
-      "antiguedad_evento_mas_reciente_min": 1543.8
+      "antiguedad_evento_mas_reciente_min": 1548.9
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,17 +26,17 @@
       "eventos_validos": 2175,
       "eventos_recibidos": 2176,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-12T21:49:02.500000+00:00",
-      "antiguedad_evento_mas_reciente_min": 7.7
+      "evento_mas_reciente_utc": "2026-12-12T21:52:03.110000+00:00",
+      "antiguedad_evento_mas_reciente_min": 9.8
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 757,
-      "eventos_recibidos": 759,
+      "eventos_validos": 756,
+      "eventos_recibidos": 758,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-12T21:49:02.500000+00:00",
-      "antiguedad_evento_mas_reciente_min": 7.7
+      "antiguedad_evento_mas_reciente_min": 12.8
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-859"
     },
     "emsc": {
-      "id": "20261212_0000265",
-      "fecha_hora_utc": "2026-12-12T21:49:02.500000+00:00",
-      "magnitud": 3.0,
-      "profundidad_km": 10.8,
-      "latitud": 38.0625,
-      "longitud": -119.2043,
+      "id": "20261212_0000266",
+      "fecha_hora_utc": "2026-12-12T21:52:03.110000+00:00",
+      "magnitud": 5.3,
+      "profundidad_km": 515.1,
+      "latitud": -25.3718,
+      "longitud": 179.9431,
       "pais": "",
-      "ciudad_referencia": "CENTRAL CALIFORNIA",
+      "ciudad_referencia": "SOUTH OF FIJI ISLANDS",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261212_0000265"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261212_0000266"
     },
     "usgs": {
       "id": "nc75477451",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-12T21:56:46.438860+00:00"
+    "hora_consulta_utc": "2026-12-12T22:01:51.797458+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-12T21:56:46.438860+00:00",
+  "updated_utc": "2026-12-12T22:01:51.797458+00:00",
   "combined_after_dedup": 2471
 }
