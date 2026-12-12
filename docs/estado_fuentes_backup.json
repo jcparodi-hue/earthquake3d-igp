@@ -1,14 +1,14 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-12T07:26:40.913912+00:00",
+  "actualizado_utc": "2026-12-12T07:32:04.114667+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 168,
   "actualizacion_minutos": 5,
   "igp": 168,
-  "emsc": 2249,
+  "emsc": 2250,
   "usgs": 816,
   "duplicados_eliminados": 685,
-  "eventos_publicados": 2548,
+  "eventos_publicados": 2549,
   "evento_mas_reciente_utc": "2026-12-12T07:04:55.331000+00:00",
   "salud_fuentes": {
     "igp": {
@@ -18,16 +18,16 @@
       "eventos_recibidos": 16,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-10T23:49:55+00:00",
-      "antiguedad_evento_mas_reciente_min": 1896.8
+      "antiguedad_evento_mas_reciente_min": 1902.2
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2249,
-      "eventos_recibidos": 2251,
+      "eventos_validos": 2250,
+      "eventos_recibidos": 2252,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-12T06:43:12.532911+00:00",
-      "antiguedad_evento_mas_reciente_min": 43.5
+      "evento_mas_reciente_utc": "2026-12-12T07:01:22.400000+00:00",
+      "antiguedad_evento_mas_reciente_min": 30.7
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 819,
       "invalidos_rechazados": 3,
       "evento_mas_reciente_utc": "2026-12-12T07:04:55.331000+00:00",
-      "antiguedad_evento_mas_reciente_min": 21.8
+      "antiguedad_evento_mas_reciente_min": 27.1
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-858"
     },
     "emsc": {
-      "id": "20261212_0000087",
-      "fecha_hora_utc": "2026-12-12T06:43:12.532911+00:00",
-      "magnitud": 2.6,
-      "profundidad_km": 14.0,
-      "latitud": 38.7126,
-      "longitud": 22.5893,
+      "id": "20261212_0000090",
+      "fecha_hora_utc": "2026-12-12T07:01:22.400000+00:00",
+      "magnitud": 4.7,
+      "profundidad_km": 8.2,
+      "latitud": 39.7431,
+      "longitud": 49.2973,
       "pais": "",
-      "ciudad_referencia": "GREECE",
+      "ciudad_referencia": "AZERBAIJAN",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261212_0000087"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261212_0000090"
     },
     "usgs": {
       "id": "aka2026yntssx",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-12T07:26:40.913912+00:00"
+    "hora_consulta_utc": "2026-12-12T07:32:04.114667+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-12T07:26:40.913912+00:00",
-  "combined_after_dedup": 2548
+  "updated_utc": "2026-12-12T07:32:04.114667+00:00",
+  "combined_after_dedup": 2549
 }
