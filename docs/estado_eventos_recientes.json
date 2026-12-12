@@ -135657,7 +135657,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-859",
     "fecha_primera_recepcion": "2026-12-12T08:22:06.446336+00:00",
-    "fecha_ultima_observacion": "2026-12-12T08:22:06.446336+00:00"
+    "fecha_ultima_observacion": "2026-12-12T09:13:05.364202+00:00"
   },
   "EMSC:20261212_0000101": {
     "id": "20261212_0000101",
@@ -135672,5 +135672,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261212_0000101",
     "fecha_primera_recepcion": "2026-12-12T08:22:06.446336+00:00",
     "fecha_ultima_observacion": "2026-12-12T08:22:06.446336+00:00"
+  },
+  "EMSC:20261212_0000112": {
+    "id": "20261212_0000112",
+    "fecha_hora_utc": "2026-12-12T09:06:27+00:00",
+    "magnitud": 3.8,
+    "profundidad_km": 31.8,
+    "latitud": -22.09,
+    "longitud": -70.17,
+    "pais": "",
+    "ciudad_referencia": "ANTOFAGASTA, CHILE",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261212_0000112",
+    "fecha_primera_recepcion": "2026-12-12T09:13:05.364202+00:00",
+    "fecha_ultima_observacion": "2026-12-12T09:13:05.364202+00:00"
+  },
+  "USGS:aka2026ynxcvr": {
+    "id": "aka2026ynxcvr",
+    "fecha_hora_utc": "2026-12-12T08:47:28.620000+00:00",
+    "magnitud": 2.6,
+    "profundidad_km": 134.1,
+    "latitud": 59.489,
+    "longitud": -153.755,
+    "pais": "",
+    "ciudad_referencia": "38 km SSE of Pedro Bay, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ynxcvr",
+    "fecha_primera_recepcion": "2026-12-12T09:13:05.364202+00:00",
+    "fecha_ultima_observacion": "2026-12-12T09:13:05.364202+00:00"
   }
 }
