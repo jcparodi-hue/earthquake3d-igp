@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-12T14:46:51.144966+00:00",
+  "actualizado_utc": "2026-12-12T14:51:35.414696+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 169,
   "actualizacion_minutos": 5,
   "igp": 169,
-  "emsc": 2211,
-  "usgs": 774,
-  "duplicados_eliminados": 645,
-  "eventos_publicados": 2509,
-  "evento_mas_reciente_utc": "2026-12-12T14:33:10.917000+00:00",
+  "emsc": 2212,
+  "usgs": 775,
+  "duplicados_eliminados": 646,
+  "eventos_publicados": 2510,
+  "evento_mas_reciente_utc": "2026-12-12T14:46:47.800000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 16,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-11T20:13:00+00:00",
-      "antiguedad_evento_mas_reciente_min": 1113.9
+      "antiguedad_evento_mas_reciente_min": 1118.6
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2211,
-      "eventos_recibidos": 2213,
+      "eventos_validos": 2212,
+      "eventos_recibidos": 2214,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-12T14:22:58.437803+00:00",
-      "antiguedad_evento_mas_reciente_min": 23.9
+      "evento_mas_reciente_utc": "2026-12-12T14:46:47.800000+00:00",
+      "antiguedad_evento_mas_reciente_min": 4.8
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 774,
-      "eventos_recibidos": 776,
+      "eventos_validos": 775,
+      "eventos_recibidos": 777,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-12T14:33:10.917000+00:00",
-      "antiguedad_evento_mas_reciente_min": 13.7
+      "antiguedad_evento_mas_reciente_min": 18.4
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-859"
     },
     "emsc": {
-      "id": "20261212_0000171",
-      "fecha_hora_utc": "2026-12-12T14:22:58.437803+00:00",
-      "magnitud": 3.7,
-      "profundidad_km": 5.0,
-      "latitud": 62.813,
-      "longitud": -149.482,
+      "id": "20261212_0000182",
+      "fecha_hora_utc": "2026-12-12T14:46:47.800000+00:00",
+      "magnitud": 3.3,
+      "profundidad_km": 10.0,
+      "latitud": 19.94,
+      "longitud": -73.59,
       "pais": "",
-      "ciudad_referencia": "CENTRAL ALASKA",
+      "ciudad_referencia": "HAITI REGION",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261212_0000171"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261212_0000182"
     },
     "usgs": {
       "id": "aka2026yoirej",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-12T14:46:51.144966+00:00"
+    "hora_consulta_utc": "2026-12-12T14:51:35.414696+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-12T14:46:51.144966+00:00",
-  "combined_after_dedup": 2509
+  "updated_utc": "2026-12-12T14:51:35.414696+00:00",
+  "combined_after_dedup": 2510
 }
