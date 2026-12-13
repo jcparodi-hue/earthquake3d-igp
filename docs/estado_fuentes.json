@@ -1,14 +1,14 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-13T21:02:23.147110+00:00",
+  "actualizado_utc": "2026-12-13T21:07:12.660534+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 172,
   "actualizacion_minutos": 5,
   "igp": 172,
-  "emsc": 2098,
-  "usgs": 694,
-  "duplicados_eliminados": 585,
-  "eventos_publicados": 2379,
+  "emsc": 2096,
+  "usgs": 696,
+  "duplicados_eliminados": 586,
+  "eventos_publicados": 2378,
   "evento_mas_reciente_utc": "2026-12-13T20:54:11+00:00",
   "salud_fuentes": {
     "igp": {
@@ -18,25 +18,25 @@
       "eventos_recibidos": 19,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-13T11:01:06+00:00",
-      "antiguedad_evento_mas_reciente_min": 601.3
+      "antiguedad_evento_mas_reciente_min": 606.1
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2098,
-      "eventos_recibidos": 2099,
+      "eventos_validos": 2096,
+      "eventos_recibidos": 2097,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-13T20:54:11+00:00",
-      "antiguedad_evento_mas_reciente_min": 8.2
+      "antiguedad_evento_mas_reciente_min": 13.0
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 694,
-      "eventos_recibidos": 695,
+      "eventos_validos": 696,
+      "eventos_recibidos": 697,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-13T20:31:19.517000+00:00",
-      "antiguedad_evento_mas_reciente_min": 31.1
+      "evento_mas_reciente_utc": "2026-12-13T20:31:35.879000+00:00",
+      "antiguedad_evento_mas_reciente_min": 35.6
     }
   },
   "ultimo_evento": {
@@ -65,24 +65,24 @@
       "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261213_0000229"
     },
     "usgs": {
-      "id": "aka2026yqqqgy",
-      "fecha_hora_utc": "2026-12-13T20:31:19.517000+00:00",
-      "magnitud": 3.1,
-      "profundidad_km": 5.0,
-      "latitud": 64.792,
-      "longitud": -138.494,
+      "id": "us7000u61p",
+      "fecha_hora_utc": "2026-12-13T20:31:35.879000+00:00",
+      "magnitud": 4.3,
+      "profundidad_km": 35.597,
+      "latitud": -36.2784,
+      "longitud": -73.3616,
       "pais": "",
-      "ciudad_referencia": "93 km NNE of Dawson City, Canada",
+      "ciudad_referencia": "52 km NW of Tomé, Chile",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqqqgy"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61p"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-13T21:02:23.147110+00:00"
+    "hora_consulta_utc": "2026-12-13T21:07:12.660534+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-13T21:02:23.147110+00:00",
-  "combined_after_dedup": 2379
+  "updated_utc": "2026-12-13T21:07:12.660534+00:00",
+  "combined_after_dedup": 2378
 }

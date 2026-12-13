@@ -137995,7 +137995,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-862",
     "fecha_primera_recepcion": "2026-12-13T13:37:31.407250+00:00",
-    "fecha_ultima_observacion": "2026-12-13T21:02:23.147110+00:00"
+    "fecha_ultima_observacion": "2026-12-13T21:07:12.660534+00:00"
   },
   "EMSC:20261213_0000150": {
     "id": "20261213_0000150",
@@ -138401,6 +138401,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261213_0000229",
     "fecha_primera_recepcion": "2026-12-13T21:02:23.147110+00:00",
-    "fecha_ultima_observacion": "2026-12-13T21:02:23.147110+00:00"
+    "fecha_ultima_observacion": "2026-12-13T21:07:12.660534+00:00"
+  },
+  "USGS:us7000u61p": {
+    "id": "us7000u61p",
+    "fecha_hora_utc": "2026-12-13T20:31:35.879000+00:00",
+    "magnitud": 4.3,
+    "profundidad_km": 35.597,
+    "latitud": -36.2784,
+    "longitud": -73.3616,
+    "pais": "",
+    "ciudad_referencia": "52 km NW of Tomé, Chile",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61p",
+    "fecha_primera_recepcion": "2026-12-13T21:07:12.660534+00:00",
+    "fecha_ultima_observacion": "2026-12-13T21:07:12.660534+00:00"
   }
 }
