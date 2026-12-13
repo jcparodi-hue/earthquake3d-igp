@@ -136889,7 +136889,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-860",
     "fecha_primera_recepcion": "2026-12-13T00:17:09.497973+00:00",
-    "fecha_ultima_observacion": "2026-12-13T13:21:45.518013+00:00"
+    "fecha_ultima_observacion": "2026-12-13T13:26:22.345062+00:00"
   },
   "EMSC:20261213_0000002": {
     "id": "20261213_0000002",
@@ -137954,5 +137954,33 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqbqdg",
     "fecha_primera_recepcion": "2026-12-13T13:06:45.694819+00:00",
     "fecha_ultima_observacion": "2026-12-13T13:21:45.518013+00:00"
+  },
+  "EMSC:20261213_0000149": {
+    "id": "20261213_0000149",
+    "fecha_hora_utc": "2026-12-13T13:18:02+00:00",
+    "magnitud": 2.8,
+    "profundidad_km": 107.9,
+    "latitud": -21.06,
+    "longitud": -69.1,
+    "pais": "",
+    "ciudad_referencia": "TARAPACA, CHILE",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261213_0000149",
+    "fecha_primera_recepcion": "2026-12-13T13:26:22.345062+00:00",
+    "fecha_ultima_observacion": "2026-12-13T13:26:22.345062+00:00"
+  },
+  "USGS:us7000u60h": {
+    "id": "us7000u60h",
+    "fecha_hora_utc": "2026-12-13T13:06:26.617000+00:00",
+    "magnitud": 4.5,
+    "profundidad_km": 304.53,
+    "latitud": -6.5506,
+    "longitud": 128.169,
+    "pais": "",
+    "ciudad_referencia": "253 km NNE of Lospalos, Timor Leste",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u60h",
+    "fecha_primera_recepcion": "2026-12-13T13:26:22.345062+00:00",
+    "fecha_ultima_observacion": "2026-12-13T13:26:22.345062+00:00"
   }
 }
