@@ -136889,7 +136889,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-860",
     "fecha_primera_recepcion": "2026-12-13T00:17:09.497973+00:00",
-    "fecha_ultima_observacion": "2026-12-13T06:22:12.645644+00:00"
+    "fecha_ultima_observacion": "2026-12-13T06:26:47.696344+00:00"
   },
   "EMSC:20261213_0000002": {
     "id": "20261213_0000002",
@@ -137425,17 +137425,17 @@
   },
   "EMSC:20261213_0000075": {
     "id": "20261213_0000075",
-    "fecha_hora_utc": "2026-12-13T06:12:40.839000+00:00",
+    "fecha_hora_utc": "2026-12-13T06:12:40.985857+00:00",
     "magnitud": 3.0,
-    "profundidad_km": 9.8,
-    "latitud": 31.6039,
-    "longitud": -104.3429,
+    "profundidad_km": 6.4,
+    "latitud": 31.627,
+    "longitud": -104.34,
     "pais": "",
     "ciudad_referencia": "WESTERN TEXAS",
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261213_0000075",
     "fecha_primera_recepcion": "2026-12-13T06:22:12.645644+00:00",
-    "fecha_ultima_observacion": "2026-12-13T06:22:12.645644+00:00"
+    "fecha_ultima_observacion": "2026-12-13T06:26:47.696344+00:00"
   },
   "USGS:us7000u5yk": {
     "id": "us7000u5yk",
@@ -137450,5 +137450,19 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5yk",
     "fecha_primera_recepcion": "2026-12-13T06:22:12.645644+00:00",
     "fecha_ultima_observacion": "2026-12-13T06:22:12.645644+00:00"
+  },
+  "USGS:tx2026ylpprj": {
+    "id": "tx2026ylpprj",
+    "fecha_hora_utc": "2026-12-13T06:12:40.985000+00:00",
+    "magnitud": 3.0,
+    "profundidad_km": 6.4075,
+    "latitud": 31.627,
+    "longitud": -104.34,
+    "pais": "",
+    "ciudad_referencia": "60 km S of Whites City, New Mexico",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026ylpprj",
+    "fecha_primera_recepcion": "2026-12-13T06:26:47.696344+00:00",
+    "fecha_ultima_observacion": "2026-12-13T06:26:47.696344+00:00"
   }
 }
