@@ -136889,7 +136889,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-860",
     "fecha_primera_recepcion": "2026-12-13T00:17:09.497973+00:00",
-    "fecha_ultima_observacion": "2026-12-13T11:11:41.197089+00:00"
+    "fecha_ultima_observacion": "2026-12-13T11:16:25.015726+00:00"
   },
   "EMSC:20261213_0000002": {
     "id": "20261213_0000002",
@@ -137758,5 +137758,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261213_0000127",
     "fecha_primera_recepcion": "2026-12-13T11:11:41.197089+00:00",
     "fecha_ultima_observacion": "2026-12-13T11:11:41.197089+00:00"
+  },
+  "EMSC:20261213_0000128": {
+    "id": "20261213_0000128",
+    "fecha_hora_utc": "2026-12-13T11:11:37.940000+00:00",
+    "magnitud": 2.6,
+    "profundidad_km": 29.8,
+    "latitud": 19.2065,
+    "longitud": -155.3802,
+    "pais": "",
+    "ciudad_referencia": "ISLAND OF HAWAII, HAWAII",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261213_0000128",
+    "fecha_primera_recepcion": "2026-12-13T11:16:25.015726+00:00",
+    "fecha_ultima_observacion": "2026-12-13T11:16:25.015726+00:00"
+  },
+  "USGS:hv75084167": {
+    "id": "hv75084167",
+    "fecha_hora_utc": "2026-12-13T11:11:37.940000+00:00",
+    "magnitud": 2.57,
+    "profundidad_km": 29.7999992370605,
+    "latitud": 19.2064990997314,
+    "longitud": -155.380172729492,
+    "pais": "",
+    "ciudad_referencia": "10 km E of Pāhala, Hawaii",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75084167",
+    "fecha_primera_recepcion": "2026-12-13T11:16:25.015726+00:00",
+    "fecha_ultima_observacion": "2026-12-13T11:16:25.015726+00:00"
   }
 }
