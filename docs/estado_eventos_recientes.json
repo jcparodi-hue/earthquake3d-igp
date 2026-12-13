@@ -136889,7 +136889,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-860",
     "fecha_primera_recepcion": "2026-12-13T00:17:09.497973+00:00",
-    "fecha_ultima_observacion": "2026-12-13T01:17:13.164776+00:00"
+    "fecha_ultima_observacion": "2026-12-13T01:22:12.253940+00:00"
   },
   "EMSC:20261213_0000002": {
     "id": "20261213_0000002",
@@ -137044,5 +137044,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261213_0000014",
     "fecha_primera_recepcion": "2026-12-13T01:17:13.164776+00:00",
     "fecha_ultima_observacion": "2026-12-13T01:17:13.164776+00:00"
+  },
+  "EMSC:20261213_0000016": {
+    "id": "20261213_0000016",
+    "fecha_hora_utc": "2026-12-13T01:16:07+00:00",
+    "magnitud": 2.7,
+    "profundidad_km": 128.7,
+    "latitud": -21.68,
+    "longitud": -68.42,
+    "pais": "",
+    "ciudad_referencia": "ANTOFAGASTA, CHILE",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261213_0000016",
+    "fecha_primera_recepcion": "2026-12-13T01:22:12.253940+00:00",
+    "fecha_ultima_observacion": "2026-12-13T01:22:12.253940+00:00"
+  },
+  "USGS:tx2026ylfdsi": {
+    "id": "tx2026ylfdsi",
+    "fecha_hora_utc": "2026-12-13T00:57:04.365000+00:00",
+    "magnitud": 2.8,
+    "profundidad_km": 5.0232,
+    "latitud": 31.641,
+    "longitud": -104.408,
+    "pais": "",
+    "ciudad_referencia": "59 km S of Whites City, New Mexico",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026ylfdsi",
+    "fecha_primera_recepcion": "2026-12-13T01:22:12.253940+00:00",
+    "fecha_ultima_observacion": "2026-12-13T01:22:12.253940+00:00"
   }
 }
