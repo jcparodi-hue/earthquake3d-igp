@@ -137995,7 +137995,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-862",
     "fecha_primera_recepcion": "2026-12-13T13:37:31.407250+00:00",
-    "fecha_ultima_observacion": "2026-12-13T22:21:21.272355+00:00"
+    "fecha_ultima_observacion": "2026-12-13T22:26:45.632690+00:00"
   },
   "EMSC:20261213_0000150": {
     "id": "20261213_0000150",
@@ -138500,5 +138500,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261213_0000246",
     "fecha_primera_recepcion": "2026-12-13T22:21:21.272355+00:00",
     "fecha_ultima_observacion": "2026-12-13T22:21:21.272355+00:00"
+  },
+  "EMSC:20261213_0000247": {
+    "id": "20261213_0000247",
+    "fecha_hora_utc": "2026-12-13T22:12:08.780000+00:00",
+    "magnitud": 3.2,
+    "profundidad_km": 6.0,
+    "latitud": 40.25,
+    "longitud": 44.7618,
+    "pais": "",
+    "ciudad_referencia": "ARMENIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261213_0000247",
+    "fecha_primera_recepcion": "2026-12-13T22:26:45.632690+00:00",
+    "fecha_ultima_observacion": "2026-12-13T22:26:45.632690+00:00"
+  },
+  "USGS:us7000u61z": {
+    "id": "us7000u61z",
+    "fecha_hora_utc": "2026-12-13T22:09:51.190000+00:00",
+    "magnitud": 5.2,
+    "profundidad_km": 10.0,
+    "latitud": 16.3067,
+    "longitud": -96.4317,
+    "pais": "",
+    "ciudad_referencia": "2 km WSW of San Cristóbal Amatlán, Mexico",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z",
+    "fecha_primera_recepcion": "2026-12-13T22:26:45.632690+00:00",
+    "fecha_ultima_observacion": "2026-12-13T22:26:45.632690+00:00"
   }
 }
