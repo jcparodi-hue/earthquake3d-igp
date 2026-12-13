@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-13T08:46:43.784419+00:00",
+  "actualizado_utc": "2026-12-13T08:51:43.934281+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 170,
   "actualizacion_minutos": 5,
   "igp": 170,
-  "emsc": 2167,
-  "usgs": 725,
-  "duplicados_eliminados": 606,
-  "eventos_publicados": 2456,
-  "evento_mas_reciente_utc": "2026-12-13T08:27:25+00:00",
+  "emsc": 2171,
+  "usgs": 727,
+  "duplicados_eliminados": 608,
+  "eventos_publicados": 2460,
+  "evento_mas_reciente_utc": "2026-12-13T08:47:34.106515+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 17,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-12T11:05:28+00:00",
-      "antiguedad_evento_mas_reciente_min": 1301.3
+      "antiguedad_evento_mas_reciente_min": 1306.3
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2167,
-      "eventos_recibidos": 2168,
+      "eventos_validos": 2171,
+      "eventos_recibidos": 2172,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-13T08:27:25+00:00",
-      "antiguedad_evento_mas_reciente_min": 19.3
+      "evento_mas_reciente_utc": "2026-12-13T08:47:34.106515+00:00",
+      "antiguedad_evento_mas_reciente_min": 4.2
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 725,
-      "eventos_recibidos": 727,
+      "eventos_validos": 727,
+      "eventos_recibidos": 729,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-13T07:52:48.654000+00:00",
-      "antiguedad_evento_mas_reciente_min": 53.9
+      "evento_mas_reciente_utc": "2026-12-13T08:47:34.106000+00:00",
+      "antiguedad_evento_mas_reciente_min": 4.2
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-860"
     },
     "emsc": {
-      "id": "20261213_0000101",
-      "fecha_hora_utc": "2026-12-13T08:27:25+00:00",
-      "magnitud": 3.8,
-      "profundidad_km": 32.9,
-      "latitud": -19.92,
-      "longitud": -71.03,
+      "id": "20261213_0000104",
+      "fecha_hora_utc": "2026-12-13T08:47:34.106515+00:00",
+      "magnitud": 3.5,
+      "profundidad_km": 47.3,
+      "latitud": 57.786,
+      "longitud": -152.92,
       "pais": "",
-      "ciudad_referencia": "OFF COAST OF TARAPACA, CHILE",
+      "ciudad_referencia": "KODIAK ISLAND REGION, ALASKA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261213_0000101"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261213_0000104"
     },
     "usgs": {
-      "id": "us7000u5z8",
-      "fecha_hora_utc": "2026-12-13T07:52:48.654000+00:00",
-      "magnitud": 4.6,
-      "profundidad_km": 6.987,
-      "latitud": 12.8571,
-      "longitud": 144.2507,
+      "id": "aka2026yptdzz",
+      "fecha_hora_utc": "2026-12-13T08:47:34.106000+00:00",
+      "magnitud": 3.5,
+      "profundidad_km": 47.3,
+      "latitud": 57.786,
+      "longitud": -152.92,
       "pais": "",
-      "ciudad_referencia": "64 km SW of Merizo Village, Guam",
+      "ciudad_referencia": "9 km SSW of Port Lions, Alaska",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5z8"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yptdzz"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-13T08:46:43.784419+00:00"
+    "hora_consulta_utc": "2026-12-13T08:51:43.934281+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-13T08:46:43.784419+00:00",
-  "combined_after_dedup": 2456
+  "updated_utc": "2026-12-13T08:51:43.934281+00:00",
+  "combined_after_dedup": 2460
 }
