@@ -136889,7 +136889,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-860",
     "fecha_primera_recepcion": "2026-12-13T00:17:09.497973+00:00",
-    "fecha_ultima_observacion": "2026-12-13T13:01:27.150188+00:00"
+    "fecha_ultima_observacion": "2026-12-13T13:06:45.694819+00:00"
   },
   "EMSC:20261213_0000002": {
     "id": "20261213_0000002",
@@ -137939,6 +137939,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261213_0000143",
     "fecha_primera_recepcion": "2026-12-13T13:01:27.150188+00:00",
-    "fecha_ultima_observacion": "2026-12-13T13:01:27.150188+00:00"
+    "fecha_ultima_observacion": "2026-12-13T13:06:45.694819+00:00"
+  },
+  "USGS:aka2026yqbqdg": {
+    "id": "aka2026yqbqdg",
+    "fecha_hora_utc": "2026-12-13T13:01:20.073000+00:00",
+    "magnitud": 2.9,
+    "profundidad_km": 62.2,
+    "latitud": 56.435,
+    "longitud": -157.3,
+    "pais": "",
+    "ciudad_referencia": "69 km ENE of Chignik, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqbqdg",
+    "fecha_primera_recepcion": "2026-12-13T13:06:45.694819+00:00",
+    "fecha_ultima_observacion": "2026-12-13T13:06:45.694819+00:00"
   }
 }
