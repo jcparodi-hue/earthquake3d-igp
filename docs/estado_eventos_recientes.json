@@ -136889,7 +136889,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-860",
     "fecha_primera_recepcion": "2026-12-13T00:17:09.497973+00:00",
-    "fecha_ultima_observacion": "2026-12-13T08:12:11.517945+00:00"
+    "fecha_ultima_observacion": "2026-12-13T08:16:45.151537+00:00"
   },
   "EMSC:20261213_0000002": {
     "id": "20261213_0000002",
@@ -137562,5 +137562,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261213_0000097",
     "fecha_primera_recepcion": "2026-12-13T07:56:49.127768+00:00",
     "fecha_ultima_observacion": "2026-12-13T08:12:11.517945+00:00"
+  },
+  "EMSC:20261213_0000099": {
+    "id": "20261213_0000099",
+    "fecha_hora_utc": "2026-12-13T07:57:00+00:00",
+    "magnitud": 3.9,
+    "profundidad_km": 1.0,
+    "latitud": 13.5977,
+    "longitud": -88.5847,
+    "pais": "",
+    "ciudad_referencia": "EL SALVADOR",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261213_0000099",
+    "fecha_primera_recepcion": "2026-12-13T08:16:45.151537+00:00",
+    "fecha_ultima_observacion": "2026-12-13T08:16:45.151537+00:00"
+  },
+  "USGS:us7000u5z8": {
+    "id": "us7000u5z8",
+    "fecha_hora_utc": "2026-12-13T07:52:48.654000+00:00",
+    "magnitud": 4.6,
+    "profundidad_km": 6.987,
+    "latitud": 12.8571,
+    "longitud": 144.2507,
+    "pais": "",
+    "ciudad_referencia": "64 km SW of Merizo Village, Guam",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5z8",
+    "fecha_primera_recepcion": "2026-12-13T08:16:45.151537+00:00",
+    "fecha_ultima_observacion": "2026-12-13T08:16:45.151537+00:00"
   }
 }

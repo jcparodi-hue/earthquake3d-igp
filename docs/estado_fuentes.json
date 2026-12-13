@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-13T08:12:11.517945+00:00",
+  "actualizado_utc": "2026-12-13T08:16:45.151537+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 170,
   "actualizacion_minutos": 5,
   "igp": 170,
-  "emsc": 2166,
-  "usgs": 722,
-  "duplicados_eliminados": 603,
-  "eventos_publicados": 2455,
-  "evento_mas_reciente_utc": "2026-12-13T07:46:30+00:00",
+  "emsc": 2168,
+  "usgs": 723,
+  "duplicados_eliminados": 604,
+  "eventos_publicados": 2457,
+  "evento_mas_reciente_utc": "2026-12-13T07:57:00+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 17,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-12T11:05:28+00:00",
-      "antiguedad_evento_mas_reciente_min": 1266.7
+      "antiguedad_evento_mas_reciente_min": 1271.3
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2166,
-      "eventos_recibidos": 2167,
+      "eventos_validos": 2168,
+      "eventos_recibidos": 2169,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-13T07:46:30+00:00",
-      "antiguedad_evento_mas_reciente_min": 25.7
+      "evento_mas_reciente_utc": "2026-12-13T07:57:00+00:00",
+      "antiguedad_evento_mas_reciente_min": 19.8
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 722,
-      "eventos_recibidos": 724,
+      "eventos_validos": 723,
+      "eventos_recibidos": 725,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-13T07:42:09.119000+00:00",
-      "antiguedad_evento_mas_reciente_min": 30.0
+      "evento_mas_reciente_utc": "2026-12-13T07:52:48.654000+00:00",
+      "antiguedad_evento_mas_reciente_min": 23.9
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-860"
     },
     "emsc": {
-      "id": "20261213_0000097",
-      "fecha_hora_utc": "2026-12-13T07:46:30+00:00",
-      "magnitud": 3.4,
-      "profundidad_km": 10.0,
-      "latitud": 35.2,
-      "longitud": 135.4,
+      "id": "20261213_0000099",
+      "fecha_hora_utc": "2026-12-13T07:57:00+00:00",
+      "magnitud": 3.9,
+      "profundidad_km": 1.0,
+      "latitud": 13.5977,
+      "longitud": -88.5847,
       "pais": "",
-      "ciudad_referencia": "WESTERN HONSHU, JAPAN",
+      "ciudad_referencia": "EL SALVADOR",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261213_0000097"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261213_0000099"
     },
     "usgs": {
-      "id": "aka2026ypqzfw",
-      "fecha_hora_utc": "2026-12-13T07:42:09.119000+00:00",
-      "magnitud": 3.5,
-      "profundidad_km": 13.6,
-      "latitud": 55.523,
-      "longitud": -158.105,
+      "id": "us7000u5z8",
+      "fecha_hora_utc": "2026-12-13T07:52:48.654000+00:00",
+      "magnitud": 4.6,
+      "profundidad_km": 6.987,
+      "latitud": 12.8571,
+      "longitud": 144.2507,
       "pais": "",
-      "ciudad_referencia": "78 km SE of Perryville, Alaska",
+      "ciudad_referencia": "64 km SW of Merizo Village, Guam",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypqzfw"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5z8"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-13T08:12:11.517945+00:00"
+    "hora_consulta_utc": "2026-12-13T08:16:45.151537+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-13T08:12:11.517945+00:00",
-  "combined_after_dedup": 2455
+  "updated_utc": "2026-12-13T08:16:45.151537+00:00",
+  "combined_after_dedup": 2457
 }
