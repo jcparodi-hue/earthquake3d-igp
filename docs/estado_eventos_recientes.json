@@ -136889,7 +136889,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-860",
     "fecha_primera_recepcion": "2026-12-13T00:17:09.497973+00:00",
-    "fecha_ultima_observacion": "2026-12-13T01:31:48.335879+00:00"
+    "fecha_ultima_observacion": "2026-12-13T01:36:40.672508+00:00"
   },
   "EMSC:20261213_0000002": {
     "id": "20261213_0000002",
@@ -137085,6 +137085,20 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xh",
     "fecha_primera_recepcion": "2026-12-13T01:31:48.335879+00:00",
-    "fecha_ultima_observacion": "2026-12-13T01:31:48.335879+00:00"
+    "fecha_ultima_observacion": "2026-12-13T01:36:40.672508+00:00"
+  },
+  "EMSC:20261213_0000018": {
+    "id": "20261213_0000018",
+    "fecha_hora_utc": "2026-12-13T01:30:22+00:00",
+    "magnitud": 2.6,
+    "profundidad_km": 26.0,
+    "latitud": -8.28,
+    "longitud": 116.23,
+    "pais": "",
+    "ciudad_referencia": "LOMBOK REGION, INDONESIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261213_0000018",
+    "fecha_primera_recepcion": "2026-12-13T01:36:40.672508+00:00",
+    "fecha_ultima_observacion": "2026-12-13T01:36:40.672508+00:00"
   }
 }
