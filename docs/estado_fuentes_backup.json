@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-14T19:47:22.746586+00:00",
+  "actualizado_utc": "2026-12-14T19:52:24.814560+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 172,
   "actualizacion_minutos": 5,
   "igp": 172,
-  "emsc": 2009,
+  "emsc": 2011,
   "usgs": 604,
   "duplicados_eliminados": 531,
-  "eventos_publicados": 2254,
-  "evento_mas_reciente_utc": "2026-12-14T19:33:38+00:00",
+  "eventos_publicados": 2256,
+  "evento_mas_reciente_utc": "2026-12-14T19:40:30+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 18,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-13T11:01:06+00:00",
-      "antiguedad_evento_mas_reciente_min": 1966.3
+      "antiguedad_evento_mas_reciente_min": 1971.3
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2009,
-      "eventos_recibidos": 2011,
+      "eventos_validos": 2011,
+      "eventos_recibidos": 2013,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-14T19:33:38+00:00",
-      "antiguedad_evento_mas_reciente_min": 13.7
+      "evento_mas_reciente_utc": "2026-12-14T19:40:30+00:00",
+      "antiguedad_evento_mas_reciente_min": 11.9
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 606,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-14T19:16:14.899000+00:00",
-      "antiguedad_evento_mas_reciente_min": 31.1
+      "antiguedad_evento_mas_reciente_min": 36.2
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-862"
     },
     "emsc": {
-      "id": "20261214_0000207",
-      "fecha_hora_utc": "2026-12-14T19:33:38+00:00",
-      "magnitud": 3.3,
-      "profundidad_km": 14.0,
-      "latitud": 7.6453,
-      "longitud": -81.1048,
+      "id": "20261214_0000209",
+      "fecha_hora_utc": "2026-12-14T19:40:30+00:00",
+      "magnitud": 2.5,
+      "profundidad_km": 83.0,
+      "latitud": -31.45,
+      "longitud": -68.56,
       "pais": "",
-      "ciudad_referencia": "PANAMA",
+      "ciudad_referencia": "SAN JUAN, ARGENTINA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261214_0000207"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261214_0000209"
     },
     "usgs": {
       "id": "aka2026yskdsy",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-14T19:47:22.746586+00:00"
+    "hora_consulta_utc": "2026-12-14T19:52:24.814560+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-14T19:47:22.746586+00:00",
-  "combined_after_dedup": 2254
+  "updated_utc": "2026-12-14T19:52:24.814560+00:00",
+  "combined_after_dedup": 2256
 }
