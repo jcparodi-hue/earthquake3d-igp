@@ -137995,7 +137995,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-862",
     "fecha_primera_recepcion": "2026-12-13T13:37:31.407250+00:00",
-    "fecha_ultima_observacion": "2026-12-14T05:11:47.823842+00:00"
+    "fecha_ultima_observacion": "2026-12-14T05:17:13.794813+00:00"
   },
   "EMSC:20261213_0000150": {
     "id": "20261213_0000150",
@@ -139032,5 +139032,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261214_0000058",
     "fecha_primera_recepcion": "2026-12-14T05:01:54.859508+00:00",
     "fecha_ultima_observacion": "2026-12-14T05:11:47.823842+00:00"
+  },
+  "EMSC:20261214_0000059": {
+    "id": "20261214_0000059",
+    "fecha_hora_utc": "2026-12-14T04:55:58.474000+00:00",
+    "magnitud": 5.1,
+    "profundidad_km": 95.5,
+    "latitud": -7.5759,
+    "longitud": 156.0153,
+    "pais": "",
+    "ciudad_referencia": "SOLOMON ISLANDS",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261214_0000059",
+    "fecha_primera_recepcion": "2026-12-14T05:17:13.794813+00:00",
+    "fecha_ultima_observacion": "2026-12-14T05:17:13.794813+00:00"
+  },
+  "USGS:us7000u639": {
+    "id": "us7000u639",
+    "fecha_hora_utc": "2026-12-14T04:55:58.474000+00:00",
+    "magnitud": 5.1,
+    "profundidad_km": 95.477,
+    "latitud": -7.5759,
+    "longitud": 156.0153,
+    "pais": "",
+    "ciudad_referencia": "108 km WNW of Gizo, Solomon Islands",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u639",
+    "fecha_primera_recepcion": "2026-12-14T05:17:13.794813+00:00",
+    "fecha_ultima_observacion": "2026-12-14T05:17:13.794813+00:00"
   }
 }
