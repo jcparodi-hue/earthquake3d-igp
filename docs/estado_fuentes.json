@@ -1,14 +1,14 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-13T23:57:13.068239+00:00",
+  "actualizado_utc": "2026-12-14T00:01:51.821654+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 172,
   "actualizacion_minutos": 5,
   "igp": 172,
   "emsc": 2092,
-  "usgs": 695,
+  "usgs": 694,
   "duplicados_eliminados": 585,
-  "eventos_publicados": 2374,
+  "eventos_publicados": 2373,
   "evento_mas_reciente_utc": "2026-12-13T23:51:13.230000+00:00",
   "salud_fuentes": {
     "igp": {
@@ -18,7 +18,7 @@
       "eventos_recibidos": 19,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-13T11:01:06+00:00",
-      "antiguedad_evento_mas_reciente_min": 776.1
+      "antiguedad_evento_mas_reciente_min": 780.8
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,17 +26,17 @@
       "eventos_validos": 2092,
       "eventos_recibidos": 2093,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-13T23:43:09.440000+00:00",
-      "antiguedad_evento_mas_reciente_min": 14.1
+      "evento_mas_reciente_utc": "2026-12-13T23:43:08.340000+00:00",
+      "antiguedad_evento_mas_reciente_min": 18.7
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 695,
-      "eventos_recibidos": 696,
+      "eventos_validos": 694,
+      "eventos_recibidos": 695,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-13T23:51:13.230000+00:00",
-      "antiguedad_evento_mas_reciente_min": 6.0
+      "antiguedad_evento_mas_reciente_min": 10.6
     }
   },
   "ultimo_evento": {
@@ -54,11 +54,11 @@
     },
     "emsc": {
       "id": "20261213_0000266",
-      "fecha_hora_utc": "2026-12-13T23:43:09.440000+00:00",
+      "fecha_hora_utc": "2026-12-13T23:43:08.340000+00:00",
       "magnitud": 2.7,
-      "profundidad_km": 23.0,
-      "latitud": 44.8851,
-      "longitud": 10.1621,
+      "profundidad_km": 5.9,
+      "latitud": 44.8005,
+      "longitud": 9.9758,
       "pais": "",
       "ciudad_referencia": "NORTHERN ITALY",
       "fuente": "EMSC",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-13T23:57:13.068239+00:00"
+    "hora_consulta_utc": "2026-12-14T00:01:51.821654+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-13T23:57:13.068239+00:00",
-  "combined_after_dedup": 2374
+  "updated_utc": "2026-12-14T00:01:51.821654+00:00",
+  "combined_after_dedup": 2373
 }
