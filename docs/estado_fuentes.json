@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-14T12:27:17.175748+00:00",
+  "actualizado_utc": "2026-12-14T12:32:36.117320+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 172,
   "actualizacion_minutos": 5,
   "igp": 172,
   "emsc": 2030,
-  "usgs": 641,
-  "duplicados_eliminados": 552,
+  "usgs": 640,
+  "duplicados_eliminados": 551,
   "eventos_publicados": 2291,
-  "evento_mas_reciente_utc": "2026-12-14T11:36:21.800000+00:00",
+  "evento_mas_reciente_utc": "2026-12-14T12:12:53+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 18,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-13T11:01:06+00:00",
-      "antiguedad_evento_mas_reciente_min": 1526.2
+      "antiguedad_evento_mas_reciente_min": 1531.5
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,17 +26,17 @@
       "eventos_validos": 2030,
       "eventos_recibidos": 2031,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-14T11:36:21.800000+00:00",
-      "antiguedad_evento_mas_reciente_min": 50.9
+      "evento_mas_reciente_utc": "2026-12-14T12:12:53+00:00",
+      "antiguedad_evento_mas_reciente_min": 19.7
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 641,
-      "eventos_recibidos": 642,
+      "eventos_validos": 640,
+      "eventos_recibidos": 641,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-14T11:06:45.530000+00:00",
-      "antiguedad_evento_mas_reciente_min": 80.5
+      "antiguedad_evento_mas_reciente_min": 85.8
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-862"
     },
     "emsc": {
-      "id": "20261214_0000122",
-      "fecha_hora_utc": "2026-12-14T11:36:21.800000+00:00",
-      "magnitud": 2.6,
-      "profundidad_km": 6.0,
-      "latitud": 35.16,
-      "longitud": 23.57,
+      "id": "20261214_0000124",
+      "fecha_hora_utc": "2026-12-14T12:12:53+00:00",
+      "magnitud": 3.4,
+      "profundidad_km": 32.0,
+      "latitud": 6.71,
+      "longitud": 124.84,
       "pais": "",
-      "ciudad_referencia": "CRETE, GREECE",
+      "ciudad_referencia": "MINDANAO, PHILIPPINES",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261214_0000122"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261214_0000124"
     },
     "usgs": {
       "id": "us7000u642",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-14T12:27:17.175748+00:00"
+    "hora_consulta_utc": "2026-12-14T12:32:36.117320+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-14T12:27:17.175748+00:00",
+  "updated_utc": "2026-12-14T12:32:36.117320+00:00",
   "combined_after_dedup": 2291
 }
