@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-14T22:11:32.526566+00:00",
+  "actualizado_utc": "2026-12-14T22:16:28.391841+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 172,
   "actualizacion_minutos": 5,
@@ -9,7 +9,7 @@
   "usgs": 610,
   "duplicados_eliminados": 533,
   "eventos_publicados": 2255,
-  "evento_mas_reciente_utc": "2026-12-14T21:51:56.910000+00:00",
+  "evento_mas_reciente_utc": "2026-12-14T22:10:24.100000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 18,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-13T11:01:06+00:00",
-      "antiguedad_evento_mas_reciente_min": 2110.4
+      "antiguedad_evento_mas_reciente_min": 2115.4
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,8 +26,8 @@
       "eventos_validos": 2006,
       "eventos_recibidos": 2008,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-14T21:51:56.910000+00:00",
-      "antiguedad_evento_mas_reciente_min": 19.6
+      "evento_mas_reciente_utc": "2026-12-14T22:10:24.100000+00:00",
+      "antiguedad_evento_mas_reciente_min": 6.1
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -35,8 +35,8 @@
       "eventos_validos": 610,
       "eventos_recibidos": 612,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-14T21:39:30.026000+00:00",
-      "antiguedad_evento_mas_reciente_min": 32.0
+      "evento_mas_reciente_utc": "2026-12-14T22:10:24.100000+00:00",
+      "antiguedad_evento_mas_reciente_min": 6.1
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-862"
     },
     "emsc": {
-      "id": "20261214_0000243",
-      "fecha_hora_utc": "2026-12-14T21:51:56.910000+00:00",
-      "magnitud": 3.7,
-      "profundidad_km": 4.4,
-      "latitud": 75.0918,
-      "longitud": 9.4046,
+      "id": "20261214_0000245",
+      "fecha_hora_utc": "2026-12-14T22:10:24.100000+00:00",
+      "magnitud": 2.6,
+      "profundidad_km": 7.1,
+      "latitud": 19.1858,
+      "longitud": -155.5512,
       "pais": "",
-      "ciudad_referencia": "GREENLAND SEA",
+      "ciudad_referencia": "ISLAND OF HAWAII, HAWAII",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261214_0000243"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261214_0000245"
     },
     "usgs": {
-      "id": "aka2026ysoxxw",
-      "fecha_hora_utc": "2026-12-14T21:39:30.026000+00:00",
-      "magnitud": 3.3,
-      "profundidad_km": 3.3,
-      "latitud": 51.59,
-      "longitud": 177.2,
+      "id": "hv75084752",
+      "fecha_hora_utc": "2026-12-14T22:10:24.100000+00:00",
+      "magnitud": 2.58,
+      "profundidad_km": 7.11999988555908,
+      "latitud": 19.1858329772949,
+      "longitud": -155.551162719727,
       "pais": "",
-      "ciudad_referencia": "Rat Islands, Aleutian Islands, Alaska",
+      "ciudad_referencia": "7 km WSW of Pāhala, Hawaii",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysoxxw"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75084752"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-14T22:11:32.526566+00:00"
+    "hora_consulta_utc": "2026-12-14T22:16:28.391841+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-14T22:11:32.526566+00:00",
+  "updated_utc": "2026-12-14T22:16:28.391841+00:00",
   "combined_after_dedup": 2255
 }
