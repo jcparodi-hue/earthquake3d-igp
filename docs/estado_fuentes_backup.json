@@ -1,14 +1,14 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-14T19:56:52.385664+00:00",
+  "actualizado_utc": "2026-12-14T20:02:03.478272+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 172,
   "actualizacion_minutos": 5,
   "igp": 172,
-  "emsc": 2012,
+  "emsc": 2010,
   "usgs": 604,
   "duplicados_eliminados": 531,
-  "eventos_publicados": 2257,
+  "eventos_publicados": 2255,
   "evento_mas_reciente_utc": "2026-12-14T19:47:52+00:00",
   "salud_fuentes": {
     "igp": {
@@ -18,16 +18,16 @@
       "eventos_recibidos": 18,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-13T11:01:06+00:00",
-      "antiguedad_evento_mas_reciente_min": 1975.8
+      "antiguedad_evento_mas_reciente_min": 1981.0
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2012,
-      "eventos_recibidos": 2014,
+      "eventos_validos": 2010,
+      "eventos_recibidos": 2012,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-14T19:47:52+00:00",
-      "antiguedad_evento_mas_reciente_min": 9.0
+      "antiguedad_evento_mas_reciente_min": 14.2
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -35,8 +35,8 @@
       "eventos_validos": 604,
       "eventos_recibidos": 606,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-14T19:16:14.899000+00:00",
-      "antiguedad_evento_mas_reciente_min": 40.6
+      "evento_mas_reciente_utc": "2026-12-14T19:35:58.230000+00:00",
+      "antiguedad_evento_mas_reciente_min": 26.1
     }
   },
   "ultimo_evento": {
@@ -65,24 +65,24 @@
       "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261214_0000210"
     },
     "usgs": {
-      "id": "aka2026yskdsy",
-      "fecha_hora_utc": "2026-12-14T19:16:14.899000+00:00",
+      "id": "pr71541588",
+      "fecha_hora_utc": "2026-12-14T19:35:58.230000+00:00",
       "magnitud": 3.2,
-      "profundidad_km": 8.9,
-      "latitud": 65.954,
-      "longitud": -147.867,
+      "profundidad_km": 27.56,
+      "latitud": 19.4171666666667,
+      "longitud": -67.1946666666667,
       "pais": "",
-      "ciudad_referencia": "49 km SSW of Beaver, Alaska",
+      "ciudad_referencia": "102 km N of San Antonio, Puerto Rico",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yskdsy"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541588"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-14T19:56:52.385664+00:00"
+    "hora_consulta_utc": "2026-12-14T20:02:03.478272+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-14T19:56:52.385664+00:00",
-  "combined_after_dedup": 2257
+  "updated_utc": "2026-12-14T20:02:03.478272+00:00",
+  "combined_after_dedup": 2255
 }
