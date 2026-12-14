@@ -137995,7 +137995,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-862",
     "fecha_primera_recepcion": "2026-12-13T13:37:31.407250+00:00",
-    "fecha_ultima_observacion": "2026-12-14T02:21:44.494996+00:00"
+    "fecha_ultima_observacion": "2026-12-14T02:27:14.429877+00:00"
   },
   "EMSC:20261213_0000150": {
     "id": "20261213_0000150",
@@ -138836,5 +138836,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261214_0000023",
     "fecha_primera_recepcion": "2026-12-14T02:21:44.494996+00:00",
     "fecha_ultima_observacion": "2026-12-14T02:21:44.494996+00:00"
+  },
+  "EMSC:20261214_0000026": {
+    "id": "20261214_0000026",
+    "fecha_hora_utc": "2026-12-14T02:21:47.590000+00:00",
+    "magnitud": 2.9,
+    "profundidad_km": 7.2,
+    "latitud": 36.6255,
+    "longitud": -121.2625,
+    "pais": "",
+    "ciudad_referencia": "CENTRAL CALIFORNIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261214_0000026",
+    "fecha_primera_recepcion": "2026-12-14T02:27:14.429877+00:00",
+    "fecha_ultima_observacion": "2026-12-14T02:27:14.429877+00:00"
+  },
+  "USGS:nc75477986": {
+    "id": "nc75477986",
+    "fecha_hora_utc": "2026-12-14T02:21:47.590000+00:00",
+    "magnitud": 2.86,
+    "profundidad_km": 7.17000007629395,
+    "latitud": 36.6254997253418,
+    "longitud": -121.262496948242,
+    "pais": "",
+    "ciudad_referencia": "15 km NW of Pinnacles, CA",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477986",
+    "fecha_primera_recepcion": "2026-12-14T02:27:14.429877+00:00",
+    "fecha_ultima_observacion": "2026-12-14T02:27:14.429877+00:00"
   }
 }

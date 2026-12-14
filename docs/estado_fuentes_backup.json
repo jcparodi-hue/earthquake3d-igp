@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-14T02:21:44.494996+00:00",
+  "actualizado_utc": "2026-12-14T02:27:14.429877+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 172,
   "actualizacion_minutos": 5,
   "igp": 172,
-  "emsc": 2104,
+  "emsc": 2105,
   "usgs": 695,
   "duplicados_eliminados": 586,
-  "eventos_publicados": 2385,
-  "evento_mas_reciente_utc": "2026-12-14T02:17:21.900000+00:00",
+  "eventos_publicados": 2386,
+  "evento_mas_reciente_utc": "2026-12-14T02:21:47.590000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 19,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-13T11:01:06+00:00",
-      "antiguedad_evento_mas_reciente_min": 920.6
+      "antiguedad_evento_mas_reciente_min": 926.1
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2104,
-      "eventos_recibidos": 2105,
+      "eventos_validos": 2105,
+      "eventos_recibidos": 2106,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-14T02:17:21.900000+00:00",
-      "antiguedad_evento_mas_reciente_min": 4.4
+      "evento_mas_reciente_utc": "2026-12-14T02:21:47.590000+00:00",
+      "antiguedad_evento_mas_reciente_min": 5.4
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -35,8 +35,8 @@
       "eventos_validos": 695,
       "eventos_recibidos": 696,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-14T02:07:45.530000+00:00",
-      "antiguedad_evento_mas_reciente_min": 14.0
+      "evento_mas_reciente_utc": "2026-12-14T02:21:47.590000+00:00",
+      "antiguedad_evento_mas_reciente_min": 5.4
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-862"
     },
     "emsc": {
-      "id": "20261214_0000023",
-      "fecha_hora_utc": "2026-12-14T02:17:21.900000+00:00",
+      "id": "20261214_0000026",
+      "fecha_hora_utc": "2026-12-14T02:21:47.590000+00:00",
       "magnitud": 2.9,
-      "profundidad_km": 7.0,
-      "latitud": 18.14,
-      "longitud": -72.2,
+      "profundidad_km": 7.2,
+      "latitud": 36.6255,
+      "longitud": -121.2625,
       "pais": "",
-      "ciudad_referencia": "HAITI REGION",
+      "ciudad_referencia": "CENTRAL CALIFORNIA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261214_0000023"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261214_0000026"
     },
     "usgs": {
-      "id": "nc75477976",
-      "fecha_hora_utc": "2026-12-14T02:07:45.530000+00:00",
-      "magnitud": 2.99,
-      "profundidad_km": 6.76999998092651,
+      "id": "nc75477986",
+      "fecha_hora_utc": "2026-12-14T02:21:47.590000+00:00",
+      "magnitud": 2.86,
+      "profundidad_km": 7.17000007629395,
       "latitud": 36.6254997253418,
-      "longitud": -121.266502380371,
+      "longitud": -121.262496948242,
       "pais": "",
       "ciudad_referencia": "15 km NW of Pinnacles, CA",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477976"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477986"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-14T02:21:44.494996+00:00"
+    "hora_consulta_utc": "2026-12-14T02:27:14.429877+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-14T02:21:44.494996+00:00",
-  "combined_after_dedup": 2385
+  "updated_utc": "2026-12-14T02:27:14.429877+00:00",
+  "combined_after_dedup": 2386
 }
