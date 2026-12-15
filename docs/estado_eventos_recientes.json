@@ -137995,7 +137995,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-862",
     "fecha_primera_recepcion": "2026-12-13T13:37:31.407250+00:00",
-    "fecha_ultima_observacion": "2026-12-15T02:41:29.203247+00:00"
+    "fecha_ultima_observacion": "2026-12-15T02:47:22.257823+00:00"
   },
   "EMSC:20261213_0000150": {
     "id": "20261213_0000150",
@@ -140334,5 +140334,33 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u693",
     "fecha_primera_recepcion": "2026-12-15T02:37:21.927055+00:00",
     "fecha_ultima_observacion": "2026-12-15T02:41:29.203247+00:00"
+  },
+  "EMSC:20261215_0000025": {
+    "id": "20261215_0000025",
+    "fecha_hora_utc": "2026-12-15T02:25:40.376000+00:00",
+    "magnitud": 4.7,
+    "profundidad_km": 77.8,
+    "latitud": 5.4061,
+    "longitud": 125.3333,
+    "pais": "",
+    "ciudad_referencia": "MINDANAO, PHILIPPINES",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261215_0000025",
+    "fecha_primera_recepcion": "2026-12-15T02:47:22.257823+00:00",
+    "fecha_ultima_observacion": "2026-12-15T02:47:22.257823+00:00"
+  },
+  "USGS:us7000u694": {
+    "id": "us7000u694",
+    "fecha_hora_utc": "2026-12-15T02:25:40.376000+00:00",
+    "magnitud": 4.7,
+    "profundidad_km": 77.804,
+    "latitud": 5.4061,
+    "longitud": 125.3333,
+    "pais": "",
+    "ciudad_referencia": "14 km W of Sarangani, Philippines",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u694",
+    "fecha_primera_recepcion": "2026-12-15T02:47:22.257823+00:00",
+    "fecha_ultima_observacion": "2026-12-15T02:47:22.257823+00:00"
   }
 }
