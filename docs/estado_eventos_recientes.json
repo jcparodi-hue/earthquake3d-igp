@@ -141215,7 +141215,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-863",
     "fecha_primera_recepcion": "2026-12-15T15:42:24.357133+00:00",
-    "fecha_ultima_observacion": "2026-12-15T19:26:54.244602+00:00"
+    "fecha_ultima_observacion": "2026-12-15T19:32:50.835575+00:00"
   },
   "EMSC:20261215_0000187": {
     "id": "20261215_0000187",
@@ -141468,5 +141468,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261215_0000237",
     "fecha_primera_recepcion": "2026-12-15T19:26:54.244602+00:00",
     "fecha_ultima_observacion": "2026-12-15T19:26:54.244602+00:00"
+  },
+  "EMSC:20261215_0000238": {
+    "id": "20261215_0000238",
+    "fecha_hora_utc": "2026-12-15T19:23:06+00:00",
+    "magnitud": 4.4,
+    "profundidad_km": 30.0,
+    "latitud": 2.87,
+    "longitud": 127.08,
+    "pais": "",
+    "ciudad_referencia": "MOLUCCA SEA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261215_0000238",
+    "fecha_primera_recepcion": "2026-12-15T19:32:50.835575+00:00",
+    "fecha_ultima_observacion": "2026-12-15T19:32:50.835575+00:00"
+  },
+  "USGS:us7000u6e1": {
+    "id": "us7000u6e1",
+    "fecha_hora_utc": "2026-12-15T19:12:27.705000+00:00",
+    "magnitud": 5.3,
+    "profundidad_km": 34.061,
+    "latitud": -15.9244,
+    "longitud": 167.218,
+    "pais": "",
+    "ciudad_referencia": "24 km NW of Norsup, Vanuatu",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e1",
+    "fecha_primera_recepcion": "2026-12-15T19:32:50.835575+00:00",
+    "fecha_ultima_observacion": "2026-12-15T19:32:50.835575+00:00"
   }
 }
