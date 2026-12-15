@@ -141215,7 +141215,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-863",
     "fecha_primera_recepcion": "2026-12-15T15:42:24.357133+00:00",
-    "fecha_ultima_observacion": "2026-12-15T22:27:24.661541+00:00"
+    "fecha_ultima_observacion": "2026-12-15T22:32:27.229371+00:00"
   },
   "EMSC:20261215_0000187": {
     "id": "20261215_0000187",
@@ -141734,5 +141734,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261215_0000267",
     "fecha_primera_recepcion": "2026-12-15T22:21:53.343082+00:00",
     "fecha_ultima_observacion": "2026-12-15T22:27:24.661541+00:00"
+  },
+  "EMSC:20261215_0000268": {
+    "id": "20261215_0000268",
+    "fecha_hora_utc": "2026-12-15T22:24:53.610000+00:00",
+    "magnitud": 3.7,
+    "profundidad_km": 11.1,
+    "latitud": 19.55,
+    "longitud": -156.025,
+    "pais": "",
+    "ciudad_referencia": "HAWAII REGION, HAWAII",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261215_0000268",
+    "fecha_primera_recepcion": "2026-12-15T22:32:27.229371+00:00",
+    "fecha_ultima_observacion": "2026-12-15T22:32:27.229371+00:00"
+  },
+  "USGS:hv75085267": {
+    "id": "hv75085267",
+    "fecha_hora_utc": "2026-12-15T22:24:53.610000+00:00",
+    "magnitud": 3.72,
+    "profundidad_km": 11.1400003433228,
+    "latitud": 19.5499992370605,
+    "longitud": -156.024993896484,
+    "pais": "",
+    "ciudad_referencia": "7 km WSW of Kahaluu-Keauhou, Hawaii",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75085267",
+    "fecha_primera_recepcion": "2026-12-15T22:32:27.229371+00:00",
+    "fecha_ultima_observacion": "2026-12-15T22:32:27.229371+00:00"
   }
 }
