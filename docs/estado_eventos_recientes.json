@@ -141215,7 +141215,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-863",
     "fecha_primera_recepcion": "2026-12-15T15:42:24.357133+00:00",
-    "fecha_ultima_observacion": "2026-12-15T21:52:21.499536+00:00"
+    "fecha_ultima_observacion": "2026-12-15T21:57:23.739228+00:00"
   },
   "EMSC:20261215_0000187": {
     "id": "20261215_0000187",
@@ -141607,7 +141607,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6eh",
     "fecha_primera_recepcion": "2026-12-15T21:21:57.758699+00:00",
-    "fecha_ultima_observacion": "2026-12-15T21:52:21.499536+00:00"
+    "fecha_ultima_observacion": "2026-12-15T21:57:23.739228+00:00"
   },
   "EMSC:20261215_0000258": {
     "id": "20261215_0000258",
@@ -141650,5 +141650,19 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ok2026ynlm",
     "fecha_primera_recepcion": "2026-12-15T21:37:26.851093+00:00",
     "fecha_ultima_observacion": "2026-12-15T21:41:59.603387+00:00"
+  },
+  "EMSC:20261215_0000263": {
+    "id": "20261215_0000263",
+    "fecha_hora_utc": "2026-12-15T21:48:37+00:00",
+    "magnitud": 2.6,
+    "profundidad_km": 174.0,
+    "latitud": -31.73,
+    "longitud": -69.23,
+    "pais": "",
+    "ciudad_referencia": "SAN JUAN, ARGENTINA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261215_0000263",
+    "fecha_primera_recepcion": "2026-12-15T21:57:23.739228+00:00",
+    "fecha_ultima_observacion": "2026-12-15T21:57:23.739228+00:00"
   }
 }
