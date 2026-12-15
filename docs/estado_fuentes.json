@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-15T03:36:24.647581+00:00",
+  "actualizado_utc": "2026-12-15T03:42:18.563769+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 172,
   "actualizacion_minutos": 5,
   "igp": 172,
   "emsc": 1997,
-  "usgs": 624,
-  "duplicados_eliminados": 534,
+  "usgs": 623,
+  "duplicados_eliminados": 533,
   "eventos_publicados": 2259,
-  "evento_mas_reciente_utc": "2026-12-15T03:19:28+00:00",
+  "evento_mas_reciente_utc": "2026-12-15T03:38:57.500000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 18,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-13T11:01:06+00:00",
-      "antiguedad_evento_mas_reciente_min": 2435.3
+      "antiguedad_evento_mas_reciente_min": 2441.2
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,17 +26,17 @@
       "eventos_validos": 1997,
       "eventos_recibidos": 1999,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-15T03:19:28+00:00",
-      "antiguedad_evento_mas_reciente_min": 16.9
+      "evento_mas_reciente_utc": "2026-12-15T03:38:57.500000+00:00",
+      "antiguedad_evento_mas_reciente_min": 3.4
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 624,
-      "eventos_recibidos": 626,
+      "eventos_validos": 623,
+      "eventos_recibidos": 625,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-15T02:54:13.684000+00:00",
-      "antiguedad_evento_mas_reciente_min": 42.2
+      "antiguedad_evento_mas_reciente_min": 48.1
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-862"
     },
     "emsc": {
-      "id": "20261215_0000035",
-      "fecha_hora_utc": "2026-12-15T03:19:28+00:00",
-      "magnitud": 3.1,
-      "profundidad_km": 178.0,
-      "latitud": 0.3,
-      "longitud": 122.02,
+      "id": "20261215_0000039",
+      "fecha_hora_utc": "2026-12-15T03:38:57.500000+00:00",
+      "magnitud": 2.5,
+      "profundidad_km": 8.2,
+      "latitud": 36.0692,
+      "longitud": -120.1298,
       "pais": "",
-      "ciudad_referencia": "MINAHASA, SULAWESI, INDONESIA",
+      "ciudad_referencia": "CENTRAL CALIFORNIA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261215_0000035"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261215_0000039"
     },
     "usgs": {
       "id": "us7000u699",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-15T03:36:24.647581+00:00"
+    "hora_consulta_utc": "2026-12-15T03:42:18.563769+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-15T03:36:24.647581+00:00",
+  "updated_utc": "2026-12-15T03:42:18.563769+00:00",
   "combined_after_dedup": 2259
 }
