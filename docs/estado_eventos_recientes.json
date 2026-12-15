@@ -141159,7 +141159,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bw",
     "fecha_primera_recepcion": "2026-12-15T14:32:59.145236+00:00",
-    "fecha_ultima_observacion": "2026-12-15T15:42:24.357133+00:00"
+    "fecha_ultima_observacion": "2026-12-15T15:46:58.823194+00:00"
   },
   "EMSC:20261215_0000180": {
     "id": "20261215_0000180",
@@ -141215,6 +141215,20 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-863",
     "fecha_primera_recepcion": "2026-12-15T15:42:24.357133+00:00",
-    "fecha_ultima_observacion": "2026-12-15T15:42:24.357133+00:00"
+    "fecha_ultima_observacion": "2026-12-15T15:46:58.823194+00:00"
+  },
+  "EMSC:20261215_0000187": {
+    "id": "20261215_0000187",
+    "fecha_hora_utc": "2026-12-15T15:36:08+00:00",
+    "magnitud": 2.9,
+    "profundidad_km": 30.0,
+    "latitud": -29.75,
+    "longitud": -71.62,
+    "pais": "",
+    "ciudad_referencia": "OFFSHORE COQUIMBO, CHILE",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261215_0000187",
+    "fecha_primera_recepcion": "2026-12-15T15:46:58.823194+00:00",
+    "fecha_ultima_observacion": "2026-12-15T15:46:58.823194+00:00"
   }
 }

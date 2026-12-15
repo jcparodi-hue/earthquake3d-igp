@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-15T15:42:24.357133+00:00",
+  "actualizado_utc": "2026-12-15T15:46:58.823194+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 173,
   "actualizacion_minutos": 5,
   "igp": 173,
-  "emsc": 1993,
+  "emsc": 1994,
   "usgs": 610,
   "duplicados_eliminados": 520,
-  "eventos_publicados": 2256,
-  "evento_mas_reciente_utc": "2026-12-15T15:26:46.100000+00:00",
+  "eventos_publicados": 2257,
+  "evento_mas_reciente_utc": "2026-12-15T15:36:08+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 17,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-14T23:31:09+00:00",
-      "antiguedad_evento_mas_reciente_min": 971.3
+      "antiguedad_evento_mas_reciente_min": 975.8
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 1993,
-      "eventos_recibidos": 1995,
+      "eventos_validos": 1994,
+      "eventos_recibidos": 1996,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-15T15:26:46.100000+00:00",
-      "antiguedad_evento_mas_reciente_min": 15.6
+      "evento_mas_reciente_utc": "2026-12-15T15:36:08+00:00",
+      "antiguedad_evento_mas_reciente_min": 10.8
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 612,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-15T14:11:57.536000+00:00",
-      "antiguedad_evento_mas_reciente_min": 90.4
+      "antiguedad_evento_mas_reciente_min": 95.0
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-863"
     },
     "emsc": {
-      "id": "20261215_0000185",
-      "fecha_hora_utc": "2026-12-15T15:26:46.100000+00:00",
-      "magnitud": 4.0,
-      "profundidad_km": 25.0,
-      "latitud": 35.24,
-      "longitud": 23.19,
+      "id": "20261215_0000187",
+      "fecha_hora_utc": "2026-12-15T15:36:08+00:00",
+      "magnitud": 2.9,
+      "profundidad_km": 30.0,
+      "latitud": -29.75,
+      "longitud": -71.62,
       "pais": "",
-      "ciudad_referencia": "CRETE, GREECE",
+      "ciudad_referencia": "OFFSHORE COQUIMBO, CHILE",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261215_0000185"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261215_0000187"
     },
     "usgs": {
       "id": "us7000u6bw",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-15T15:42:24.357133+00:00"
+    "hora_consulta_utc": "2026-12-15T15:46:58.823194+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-15T15:42:24.357133+00:00",
-  "combined_after_dedup": 2256
+  "updated_utc": "2026-12-15T15:46:58.823194+00:00",
+  "combined_after_dedup": 2257
 }
