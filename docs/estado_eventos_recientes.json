@@ -137995,7 +137995,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-862",
     "fecha_primera_recepcion": "2026-12-13T13:37:31.407250+00:00",
-    "fecha_ultima_observacion": "2026-12-15T00:27:21.449021+00:00"
+    "fecha_ultima_observacion": "2026-12-15T00:31:24.442965+00:00"
   },
   "EMSC:20261213_0000150": {
     "id": "20261213_0000150",
@@ -140207,6 +140207,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261215_0000001",
     "fecha_primera_recepcion": "2026-12-15T00:17:39.118402+00:00",
-    "fecha_ultima_observacion": "2026-12-15T00:27:21.449021+00:00"
+    "fecha_ultima_observacion": "2026-12-15T00:31:24.442965+00:00"
+  },
+  "USGS:aka2026ysuleb": {
+    "id": "aka2026ysuleb",
+    "fecha_hora_utc": "2026-12-15T00:25:24.990000+00:00",
+    "magnitud": 2.5,
+    "profundidad_km": 37.7,
+    "latitud": 61.068,
+    "longitud": -149.759,
+    "pais": "",
+    "ciudad_referencia": "17 km NNW of Hope, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ysuleb",
+    "fecha_primera_recepcion": "2026-12-15T00:31:24.442965+00:00",
+    "fecha_ultima_observacion": "2026-12-15T00:31:24.442965+00:00"
   }
 }
