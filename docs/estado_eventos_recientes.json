@@ -141215,7 +141215,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-863",
     "fecha_primera_recepcion": "2026-12-15T15:42:24.357133+00:00",
-    "fecha_ultima_observacion": "2026-12-16T05:06:26.635483+00:00"
+    "fecha_ultima_observacion": "2026-12-16T05:12:25.214038+00:00"
   },
   "EMSC:20261215_0000187": {
     "id": "20261215_0000187",
@@ -142251,7 +142251,7 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261216_0000053",
     "fecha_primera_recepcion": "2026-12-16T04:47:33.998613+00:00",
-    "fecha_ultima_observacion": "2026-12-16T05:06:26.635483+00:00"
+    "fecha_ultima_observacion": "2026-12-16T05:12:25.214038+00:00"
   },
   "USGS:aka2026yuxedx": {
     "id": "aka2026yuxedx",
@@ -142266,5 +142266,19 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuxedx",
     "fecha_primera_recepcion": "2026-12-16T05:01:38.721463+00:00",
     "fecha_ultima_observacion": "2026-12-16T05:06:26.635483+00:00"
+  },
+  "USGS:us7000u6h6": {
+    "id": "us7000u6h6",
+    "fecha_hora_utc": "2026-12-16T04:53:17.389000+00:00",
+    "magnitud": 5.0,
+    "profundidad_km": 10.0,
+    "latitud": 40.0722,
+    "longitud": -29.559,
+    "pais": "",
+    "ciudad_referencia": "150 km ENE of Santa Cruz das Flores, Portugal",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6h6",
+    "fecha_primera_recepcion": "2026-12-16T05:12:25.214038+00:00",
+    "fecha_ultima_observacion": "2026-12-16T05:12:25.214038+00:00"
   }
 }
