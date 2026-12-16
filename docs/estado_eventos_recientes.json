@@ -141215,7 +141215,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-863",
     "fecha_primera_recepcion": "2026-12-15T15:42:24.357133+00:00",
-    "fecha_ultima_observacion": "2026-12-16T02:16:54.072708+00:00"
+    "fecha_ultima_observacion": "2026-12-16T02:22:16.620411+00:00"
   },
   "EMSC:20261215_0000187": {
     "id": "20261215_0000187",
@@ -141989,17 +141989,17 @@
   },
   "USGS:us7000u6fx": {
     "id": "us7000u6fx",
-    "fecha_hora_utc": "2026-12-16T01:00:47.281000+00:00",
+    "fecha_hora_utc": "2026-12-16T01:00:48.563000+00:00",
     "magnitud": 5.7,
-    "profundidad_km": 550.078,
-    "latitud": 27.4429,
-    "longitud": 138.9595,
+    "profundidad_km": 567.115,
+    "latitud": 27.4159,
+    "longitud": 138.92,
     "pais": "",
     "ciudad_referencia": "Bonin Islands, Japan region",
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx",
     "fecha_primera_recepcion": "2026-12-16T01:11:57.640553+00:00",
-    "fecha_ultima_observacion": "2026-12-16T02:16:54.072708+00:00"
+    "fecha_ultima_observacion": "2026-12-16T02:22:16.620411+00:00"
   },
   "EMSC:20261216_0000015": {
     "id": "20261216_0000015",
@@ -142056,5 +142056,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261216_0000022",
     "fecha_primera_recepcion": "2026-12-16T02:06:21.110933+00:00",
     "fecha_ultima_observacion": "2026-12-16T02:16:54.072708+00:00"
+  },
+  "EMSC:20261216_0000024": {
+    "id": "20261216_0000024",
+    "fecha_hora_utc": "2026-12-16T02:13:02+00:00",
+    "magnitud": 2.9,
+    "profundidad_km": 98.0,
+    "latitud": -31.27,
+    "longitud": -68.41,
+    "pais": "",
+    "ciudad_referencia": "SAN JUAN, ARGENTINA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261216_0000024",
+    "fecha_primera_recepcion": "2026-12-16T02:22:16.620411+00:00",
+    "fecha_ultima_observacion": "2026-12-16T02:22:16.620411+00:00"
   }
 }
