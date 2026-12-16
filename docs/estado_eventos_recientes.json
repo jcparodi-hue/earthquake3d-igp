@@ -142419,7 +142419,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-865",
     "fecha_primera_recepcion": "2026-12-16T07:32:24.861075+00:00",
-    "fecha_ultima_observacion": "2026-12-16T08:36:28.457576+00:00"
+    "fecha_ultima_observacion": "2026-12-16T08:42:27.438221+00:00"
   },
   "EMSC:20261216_0000080": {
     "id": "20261216_0000080",
@@ -142504,5 +142504,33 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026350000",
     "fecha_primera_recepcion": "2026-12-16T08:36:28.457576+00:00",
     "fecha_ultima_observacion": "2026-12-16T08:36:28.457576+00:00"
+  },
+  "EMSC:20261216_0000092": {
+    "id": "20261216_0000092",
+    "fecha_hora_utc": "2026-12-16T08:35:49+00:00",
+    "magnitud": 2.9,
+    "profundidad_km": 82.2,
+    "latitud": -21.55,
+    "longitud": -69.24,
+    "pais": "",
+    "ciudad_referencia": "ANTOFAGASTA, CHILE",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261216_0000092",
+    "fecha_primera_recepcion": "2026-12-16T08:42:27.438221+00:00",
+    "fecha_ultima_observacion": "2026-12-16T08:42:27.438221+00:00"
+  },
+  "USGS:us7000u6hu": {
+    "id": "us7000u6hu",
+    "fecha_hora_utc": "2026-12-16T08:09:02.169000+00:00",
+    "magnitud": 4.6,
+    "profundidad_km": 106.562,
+    "latitud": -5.5514,
+    "longitud": 150.1676,
+    "pais": "",
+    "ciudad_referencia": "3 km E of Kimbe, Papua New Guinea",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hu",
+    "fecha_primera_recepcion": "2026-12-16T08:42:27.438221+00:00",
+    "fecha_ultima_observacion": "2026-12-16T08:42:27.438221+00:00"
   }
 }
