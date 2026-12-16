@@ -142377,7 +142377,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yvctwk",
     "fecha_primera_recepcion": "2026-12-16T06:41:32.009113+00:00",
-    "fecha_ultima_observacion": "2026-12-16T07:32:24.861075+00:00"
+    "fecha_ultima_observacion": "2026-12-16T07:36:35.530130+00:00"
   },
   "EMSC:20261216_0000073": {
     "id": "20261216_0000073",
@@ -142419,6 +142419,20 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-865",
     "fecha_primera_recepcion": "2026-12-16T07:32:24.861075+00:00",
-    "fecha_ultima_observacion": "2026-12-16T07:32:24.861075+00:00"
+    "fecha_ultima_observacion": "2026-12-16T07:36:35.530130+00:00"
+  },
+  "EMSC:20261216_0000080": {
+    "id": "20261216_0000080",
+    "fecha_hora_utc": "2026-12-16T07:25:53+00:00",
+    "magnitud": 2.5,
+    "profundidad_km": 43.0,
+    "latitud": 12.505,
+    "longitud": -87.884,
+    "pais": "",
+    "ciudad_referencia": "NEAR COAST OF NICARAGUA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261216_0000080",
+    "fecha_primera_recepcion": "2026-12-16T07:36:35.530130+00:00",
+    "fecha_ultima_observacion": "2026-12-16T07:36:35.530130+00:00"
   }
 }
