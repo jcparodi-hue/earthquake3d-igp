@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-15T23:56:55.268095+00:00",
+  "actualizado_utc": "2026-12-16T00:01:30.477659+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 173,
   "actualizacion_minutos": 5,
@@ -9,7 +9,7 @@
   "usgs": 619,
   "duplicados_eliminados": 516,
   "eventos_publicados": 2264,
-  "evento_mas_reciente_utc": "2026-12-15T23:37:15.375000+00:00",
+  "evento_mas_reciente_utc": "2026-12-15T23:50:07+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 15,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-14T23:31:09+00:00",
-      "antiguedad_evento_mas_reciente_min": 1465.8
+      "antiguedad_evento_mas_reciente_min": 1470.4
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,8 +26,8 @@
       "eventos_validos": 1988,
       "eventos_recibidos": 1990,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-15T23:22:36.680000+00:00",
-      "antiguedad_evento_mas_reciente_min": 34.3
+      "evento_mas_reciente_utc": "2026-12-15T23:50:07+00:00",
+      "antiguedad_evento_mas_reciente_min": 11.4
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 621,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-15T23:37:15.375000+00:00",
-      "antiguedad_evento_mas_reciente_min": 19.7
+      "antiguedad_evento_mas_reciente_min": 24.3
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-863"
     },
     "emsc": {
-      "id": "20261215_0000281",
-      "fecha_hora_utc": "2026-12-15T23:22:36.680000+00:00",
-      "magnitud": 2.6,
-      "profundidad_km": 1.2,
-      "latitud": 39.1567,
-      "longitud": -9.044,
+      "id": "20261215_0000284",
+      "fecha_hora_utc": "2026-12-15T23:50:07+00:00",
+      "magnitud": 3.2,
+      "profundidad_km": 29.0,
+      "latitud": 12.746,
+      "longitud": -88.662,
       "pais": "",
-      "ciudad_referencia": "PORTUGAL",
+      "ciudad_referencia": "OFFSHORE EL SALVADOR",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261215_0000281"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261215_0000284"
     },
     "usgs": {
       "id": "aka2026yuowjv",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-15T23:56:55.268095+00:00"
+    "hora_consulta_utc": "2026-12-16T00:01:30.477659+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-15T23:56:55.268095+00:00",
+  "updated_utc": "2026-12-16T00:01:30.477659+00:00",
   "combined_after_dedup": 2264
 }
