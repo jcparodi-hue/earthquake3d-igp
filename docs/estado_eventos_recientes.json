@@ -141215,7 +141215,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-863",
     "fecha_primera_recepcion": "2026-12-15T15:42:24.357133+00:00",
-    "fecha_ultima_observacion": "2026-12-16T00:47:21.970753+00:00"
+    "fecha_ultima_observacion": "2026-12-16T00:51:45.187124+00:00"
   },
   "EMSC:20261215_0000187": {
     "id": "20261215_0000187",
@@ -141916,5 +141916,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261216_0000004",
     "fecha_primera_recepcion": "2026-12-16T00:47:21.970753+00:00",
     "fecha_ultima_observacion": "2026-12-16T00:47:21.970753+00:00"
+  },
+  "EMSC:20261216_0000006": {
+    "id": "20261216_0000006",
+    "fecha_hora_utc": "2026-12-16T00:30:26.604295+00:00",
+    "magnitud": 3.5,
+    "profundidad_km": 5.0,
+    "latitud": 56.408,
+    "longitud": -149.59,
+    "pais": "",
+    "ciudad_referencia": "GULF OF ALASKA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261216_0000006",
+    "fecha_primera_recepcion": "2026-12-16T00:51:45.187124+00:00",
+    "fecha_ultima_observacion": "2026-12-16T00:51:45.187124+00:00"
+  },
+  "USGS:aka2026yuqqwf": {
+    "id": "aka2026yuqqwf",
+    "fecha_hora_utc": "2026-12-16T00:30:26.604000+00:00",
+    "magnitud": 3.5,
+    "profundidad_km": 5.0,
+    "latitud": 56.408,
+    "longitud": -149.59,
+    "pais": "",
+    "ciudad_referencia": "211 km SE of Chiniak, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuqqwf",
+    "fecha_primera_recepcion": "2026-12-16T00:51:45.187124+00:00",
+    "fecha_ultima_observacion": "2026-12-16T00:51:45.187124+00:00"
   }
 }
