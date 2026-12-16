@@ -1,13 +1,13 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-16T05:21:59.585774+00:00",
+  "actualizado_utc": "2026-12-16T05:27:08.965656+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 173,
   "actualizacion_minutos": 5,
   "igp": 173,
-  "emsc": 1997,
+  "emsc": 1998,
   "usgs": 621,
-  "duplicados_eliminados": 520,
+  "duplicados_eliminados": 521,
   "eventos_publicados": 2271,
   "evento_mas_reciente_utc": "2026-12-16T05:11:20+00:00",
   "salud_fuentes": {
@@ -18,16 +18,16 @@
       "eventos_recibidos": 15,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-14T23:31:09+00:00",
-      "antiguedad_evento_mas_reciente_min": 1790.8
+      "antiguedad_evento_mas_reciente_min": 1796.0
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 1997,
-      "eventos_recibidos": 1999,
+      "eventos_validos": 1998,
+      "eventos_recibidos": 2000,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-16T05:11:20+00:00",
-      "antiguedad_evento_mas_reciente_min": 10.7
+      "antiguedad_evento_mas_reciente_min": 15.8
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 623,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-16T04:53:17.389000+00:00",
-      "antiguedad_evento_mas_reciente_min": 28.7
+      "antiguedad_evento_mas_reciente_min": 33.9
     }
   },
   "ultimo_evento": {
@@ -56,9 +56,9 @@
       "id": "20261216_0000059",
       "fecha_hora_utc": "2026-12-16T05:11:20+00:00",
       "magnitud": 2.7,
-      "profundidad_km": 26.4,
-      "latitud": -25.51,
-      "longitud": -70.83,
+      "profundidad_km": 29.9,
+      "latitud": -25.52,
+      "longitud": -70.8,
       "pais": "",
       "ciudad_referencia": "OFFSHORE ANTOFAGASTA, CHILE",
       "fuente": "EMSC",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-16T05:21:59.585774+00:00"
+    "hora_consulta_utc": "2026-12-16T05:27:08.965656+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-16T05:21:59.585774+00:00",
+  "updated_utc": "2026-12-16T05:27:08.965656+00:00",
   "combined_after_dedup": 2271
 }
