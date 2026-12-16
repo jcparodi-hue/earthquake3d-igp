@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-16T01:06:51.718598+00:00",
+  "actualizado_utc": "2026-12-16T01:11:57.640553+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 173,
   "actualizacion_minutos": 5,
   "igp": 173,
-  "emsc": 1985,
-  "usgs": 618,
-  "duplicados_eliminados": 515,
-  "eventos_publicados": 2261,
-  "evento_mas_reciente_utc": "2026-12-16T00:55:38+00:00",
+  "emsc": 1988,
+  "usgs": 619,
+  "duplicados_eliminados": 516,
+  "eventos_publicados": 2264,
+  "evento_mas_reciente_utc": "2026-12-16T01:01:09+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 15,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-14T23:31:09+00:00",
-      "antiguedad_evento_mas_reciente_min": 1535.7
+      "antiguedad_evento_mas_reciente_min": 1540.8
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 1985,
-      "eventos_recibidos": 1987,
+      "eventos_validos": 1988,
+      "eventos_recibidos": 1990,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-16T00:55:38+00:00",
-      "antiguedad_evento_mas_reciente_min": 11.2
+      "evento_mas_reciente_utc": "2026-12-16T01:01:09+00:00",
+      "antiguedad_evento_mas_reciente_min": 10.8
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 618,
-      "eventos_recibidos": 620,
+      "eventos_validos": 619,
+      "eventos_recibidos": 621,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-16T00:30:26.604000+00:00",
-      "antiguedad_evento_mas_reciente_min": 36.4
+      "evento_mas_reciente_utc": "2026-12-16T01:00:47.281000+00:00",
+      "antiguedad_evento_mas_reciente_min": 11.2
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-863"
     },
     "emsc": {
-      "id": "20261216_0000009",
-      "fecha_hora_utc": "2026-12-16T00:55:38+00:00",
-      "magnitud": 4.0,
-      "profundidad_km": 11.0,
-      "latitud": -7.9,
-      "longitud": 120.31,
+      "id": "20261216_0000010",
+      "fecha_hora_utc": "2026-12-16T01:01:09+00:00",
+      "magnitud": 3.6,
+      "profundidad_km": 242.2,
+      "latitud": -23.79,
+      "longitud": -67.25,
       "pais": "",
-      "ciudad_referencia": "FLORES SEA",
+      "ciudad_referencia": "SALTA, ARGENTINA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261216_0000009"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261216_0000010"
     },
     "usgs": {
-      "id": "aka2026yuqqwf",
-      "fecha_hora_utc": "2026-12-16T00:30:26.604000+00:00",
-      "magnitud": 3.5,
-      "profundidad_km": 5.0,
-      "latitud": 56.408,
-      "longitud": -149.59,
+      "id": "us7000u6fx",
+      "fecha_hora_utc": "2026-12-16T01:00:47.281000+00:00",
+      "magnitud": 5.7,
+      "profundidad_km": 550.078,
+      "latitud": 27.4429,
+      "longitud": 138.9595,
       "pais": "",
-      "ciudad_referencia": "211 km SE of Chiniak, Alaska",
+      "ciudad_referencia": "Bonin Islands, Japan region",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuqqwf"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-16T01:06:51.718598+00:00"
+    "hora_consulta_utc": "2026-12-16T01:11:57.640553+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-16T01:06:51.718598+00:00",
-  "combined_after_dedup": 2261
+  "updated_utc": "2026-12-16T01:11:57.640553+00:00",
+  "combined_after_dedup": 2264
 }
