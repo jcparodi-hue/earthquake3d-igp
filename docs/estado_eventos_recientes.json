@@ -141215,7 +141215,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-863",
     "fecha_primera_recepcion": "2026-12-15T15:42:24.357133+00:00",
-    "fecha_ultima_observacion": "2026-12-16T04:57:00.757506+00:00"
+    "fecha_ultima_observacion": "2026-12-16T05:01:38.721463+00:00"
   },
   "EMSC:20261215_0000187": {
     "id": "20261215_0000187",
@@ -142251,6 +142251,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261216_0000053",
     "fecha_primera_recepcion": "2026-12-16T04:47:33.998613+00:00",
-    "fecha_ultima_observacion": "2026-12-16T04:57:00.757506+00:00"
+    "fecha_ultima_observacion": "2026-12-16T05:01:38.721463+00:00"
+  },
+  "USGS:aka2026yuxedx": {
+    "id": "aka2026yuxedx",
+    "fecha_hora_utc": "2026-12-16T03:45:50.277000+00:00",
+    "magnitud": 3.4,
+    "profundidad_km": 5.0,
+    "latitud": 56.437,
+    "longitud": -149.139,
+    "pais": "",
+    "ciudad_referencia": "231 km SE of Chiniak, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuxedx",
+    "fecha_primera_recepcion": "2026-12-16T05:01:38.721463+00:00",
+    "fecha_ultima_observacion": "2026-12-16T05:01:38.721463+00:00"
   }
 }
