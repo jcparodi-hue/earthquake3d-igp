@@ -142419,7 +142419,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-865",
     "fecha_primera_recepcion": "2026-12-16T07:32:24.861075+00:00",
-    "fecha_ultima_observacion": "2026-12-16T11:12:20.936752+00:00"
+    "fecha_ultima_observacion": "2026-12-16T11:16:39.877658+00:00"
   },
   "EMSC:20261216_0000080": {
     "id": "20261216_0000080",
@@ -142728,5 +142728,33 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ij",
     "fecha_primera_recepcion": "2026-12-16T11:12:20.936752+00:00",
     "fecha_ultima_observacion": "2026-12-16T11:12:20.936752+00:00"
+  },
+  "EMSC:20261216_0000122": {
+    "id": "20261216_0000122",
+    "fecha_hora_utc": "2026-12-16T11:09:10+00:00",
+    "magnitud": 2.5,
+    "profundidad_km": 85.7,
+    "latitud": -28.73,
+    "longitud": -70.65,
+    "pais": "",
+    "ciudad_referencia": "ATACAMA, CHILE",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261216_0000122",
+    "fecha_primera_recepcion": "2026-12-16T11:16:39.877658+00:00",
+    "fecha_ultima_observacion": "2026-12-16T11:16:39.877658+00:00"
+  },
+  "USGS:us7000u6ik": {
+    "id": "us7000u6ik",
+    "fecha_hora_utc": "2026-12-16T10:53:59.428000+00:00",
+    "magnitud": 5.2,
+    "profundidad_km": 10.0,
+    "latitud": -35.9789,
+    "longitud": -100.7414,
+    "pais": "",
+    "ciudad_referencia": "southeast of Easter Island",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ik",
+    "fecha_primera_recepcion": "2026-12-16T11:16:39.877658+00:00",
+    "fecha_ultima_observacion": "2026-12-16T11:16:39.877658+00:00"
   }
 }
