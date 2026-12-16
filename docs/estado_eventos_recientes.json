@@ -141215,7 +141215,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-863",
     "fecha_primera_recepcion": "2026-12-15T15:42:24.357133+00:00",
-    "fecha_ultima_observacion": "2026-12-16T06:06:33.034442+00:00"
+    "fecha_ultima_observacion": "2026-12-16T06:12:50.040787+00:00"
   },
   "EMSC:20261215_0000187": {
     "id": "20261215_0000187",
@@ -142279,7 +142279,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6h6",
     "fecha_primera_recepcion": "2026-12-16T05:12:25.214038+00:00",
-    "fecha_ultima_observacion": "2026-12-16T06:06:33.034442+00:00"
+    "fecha_ultima_observacion": "2026-12-16T06:12:50.040787+00:00"
   },
   "EMSC:20261216_0000059": {
     "id": "20261216_0000059",
@@ -142322,5 +142322,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261216_0000065",
     "fecha_primera_recepcion": "2026-12-16T05:47:27.856749+00:00",
     "fecha_ultima_observacion": "2026-12-16T06:06:33.034442+00:00"
+  },
+  "EMSC:20261216_0000066": {
+    "id": "20261216_0000066",
+    "fecha_hora_utc": "2026-12-16T06:02:03+00:00",
+    "magnitud": 3.1,
+    "profundidad_km": 18.0,
+    "latitud": 10.294,
+    "longitud": -85.3121,
+    "pais": "",
+    "ciudad_referencia": "COSTA RICA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261216_0000066",
+    "fecha_primera_recepcion": "2026-12-16T06:12:50.040787+00:00",
+    "fecha_ultima_observacion": "2026-12-16T06:12:50.040787+00:00"
   }
 }
