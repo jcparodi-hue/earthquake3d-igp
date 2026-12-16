@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-16T22:26:26.494068+00:00",
+  "actualizado_utc": "2026-12-16T22:32:26.786342+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 176,
   "actualizacion_minutos": 5,
   "igp": 176,
   "emsc": 2008,
-  "usgs": 612,
+  "usgs": 613,
   "duplicados_eliminados": 503,
-  "eventos_publicados": 2293,
-  "evento_mas_reciente_utc": "2026-12-16T22:13:47.760429+00:00",
+  "eventos_publicados": 2294,
+  "evento_mas_reciente_utc": "2026-12-16T22:18:27+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 17,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-16T15:12:36+00:00",
-      "antiguedad_evento_mas_reciente_min": 433.8
+      "antiguedad_evento_mas_reciente_min": 439.8
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,17 +26,17 @@
       "eventos_validos": 2008,
       "eventos_recibidos": 2009,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-16T22:13:47.760429+00:00",
-      "antiguedad_evento_mas_reciente_min": 12.6
+      "evento_mas_reciente_utc": "2026-12-16T22:18:27+00:00",
+      "antiguedad_evento_mas_reciente_min": 14.0
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 612,
-      "eventos_recibidos": 613,
+      "eventos_validos": 613,
+      "eventos_recibidos": 614,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-16T22:13:47.760000+00:00",
-      "antiguedad_evento_mas_reciente_min": 12.6
+      "antiguedad_evento_mas_reciente_min": 18.7
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-866"
     },
     "emsc": {
-      "id": "20261216_0000304",
-      "fecha_hora_utc": "2026-12-16T22:13:47.760429+00:00",
-      "magnitud": 3.3,
-      "profundidad_km": 68.1,
-      "latitud": 62.32,
-      "longitud": -150.863,
+      "id": "20261216_0000307",
+      "fecha_hora_utc": "2026-12-16T22:18:27+00:00",
+      "magnitud": 3.6,
+      "profundidad_km": 11.0,
+      "latitud": -5.8,
+      "longitud": -76.23,
       "pais": "",
-      "ciudad_referencia": "CENTRAL ALASKA",
+      "ciudad_referencia": "NORTHERN PERU",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261216_0000304"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261216_0000307"
     },
     "usgs": {
       "id": "aka2026ywicuz",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-16T22:26:26.494068+00:00"
+    "hora_consulta_utc": "2026-12-16T22:32:26.786342+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-16T22:26:26.494068+00:00",
-  "combined_after_dedup": 2293
+  "updated_utc": "2026-12-16T22:32:26.786342+00:00",
+  "combined_after_dedup": 2294
 }
