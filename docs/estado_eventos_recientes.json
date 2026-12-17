@@ -143749,7 +143749,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-868",
     "fecha_primera_recepcion": "2026-12-17T00:12:50.651646+00:00",
-    "fecha_ultima_observacion": "2026-12-17T10:26:43.854679+00:00"
+    "fecha_ultima_observacion": "2026-12-17T10:32:32.005628+00:00"
   },
   "EMSC:20261217_0000002": {
     "id": "20261217_0000002",
@@ -144509,7 +144509,7 @@
   },
   "EMSC:20261217_0000145": {
     "id": "20261217_0000145",
-    "fecha_hora_utc": "2026-12-17T10:05:21.700000+00:00",
+    "fecha_hora_utc": "2026-12-17T10:05:21.620000+00:00",
     "magnitud": 3.5,
     "profundidad_km": 7.0,
     "latitud": 35.45,
@@ -144519,7 +144519,7 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261217_0000145",
     "fecha_primera_recepcion": "2026-12-17T10:12:02.189682+00:00",
-    "fecha_ultima_observacion": "2026-12-17T10:26:43.854679+00:00"
+    "fecha_ultima_observacion": "2026-12-17T10:32:32.005628+00:00"
   },
   "USGS:aka2026yxfzgu": {
     "id": "aka2026yxfzgu",
@@ -144534,5 +144534,19 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxfzgu",
     "fecha_primera_recepcion": "2026-12-17T10:12:02.189682+00:00",
     "fecha_ultima_observacion": "2026-12-17T10:26:43.854679+00:00"
+  },
+  "USGS:aka2026yxgnyr": {
+    "id": "aka2026yxgnyr",
+    "fecha_hora_utc": "2026-12-17T10:26:24.235000+00:00",
+    "magnitud": 2.9,
+    "profundidad_km": 38.3,
+    "latitud": 57.89,
+    "longitud": -155.736,
+    "pais": "",
+    "ciudad_referencia": "84 km WNW of Karluk, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxgnyr",
+    "fecha_primera_recepcion": "2026-12-17T10:32:32.005628+00:00",
+    "fecha_ultima_observacion": "2026-12-17T10:32:32.005628+00:00"
   }
 }
