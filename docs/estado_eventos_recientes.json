@@ -143749,7 +143749,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-868",
     "fecha_primera_recepcion": "2026-12-17T00:12:50.651646+00:00",
-    "fecha_ultima_observacion": "2026-12-17T13:32:26.570181+00:00"
+    "fecha_ultima_observacion": "2026-12-17T13:36:57.537452+00:00"
   },
   "EMSC:20261217_0000002": {
     "id": "20261217_0000002",
@@ -144786,5 +144786,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261217_0000195",
     "fecha_primera_recepcion": "2026-12-17T13:26:53.620208+00:00",
     "fecha_ultima_observacion": "2026-12-17T13:32:26.570181+00:00"
+  },
+  "EMSC:20261217_0000196": {
+    "id": "20261217_0000196",
+    "fecha_hora_utc": "2026-12-17T13:29:07+00:00",
+    "magnitud": 3.2,
+    "profundidad_km": 182.0,
+    "latitud": -24.19,
+    "longitud": -67.06,
+    "pais": "",
+    "ciudad_referencia": "SALTA, ARGENTINA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261217_0000196",
+    "fecha_primera_recepcion": "2026-12-17T13:36:57.537452+00:00",
+    "fecha_ultima_observacion": "2026-12-17T13:36:57.537452+00:00"
+  },
+  "USGS:hv75085952": {
+    "id": "hv75085952",
+    "fecha_hora_utc": "2026-12-17T13:33:25.310000+00:00",
+    "magnitud": 2.65,
+    "profundidad_km": 31.0699996948242,
+    "latitud": 19.1800003051758,
+    "longitud": -155.470336914062,
+    "pais": "",
+    "ciudad_referencia": "2 km SSE of Pāhala, Hawaii",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75085952",
+    "fecha_primera_recepcion": "2026-12-17T13:36:57.537452+00:00",
+    "fecha_ultima_observacion": "2026-12-17T13:36:57.537452+00:00"
   }
 }
