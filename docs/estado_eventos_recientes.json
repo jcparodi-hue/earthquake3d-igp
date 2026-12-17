@@ -143749,7 +143749,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-868",
     "fecha_primera_recepcion": "2026-12-17T00:12:50.651646+00:00",
-    "fecha_ultima_observacion": "2026-12-17T07:27:01.761011+00:00"
+    "fecha_ultima_observacion": "2026-12-17T07:32:09.456968+00:00"
   },
   "EMSC:20261217_0000002": {
     "id": "20261217_0000002",
@@ -144268,5 +144268,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261217_0000105",
     "fecha_primera_recepcion": "2026-12-17T07:27:01.761011+00:00",
     "fecha_ultima_observacion": "2026-12-17T07:27:01.761011+00:00"
+  },
+  "EMSC:20261217_0000108": {
+    "id": "20261217_0000108",
+    "fecha_hora_utc": "2026-12-17T07:18:30+00:00",
+    "magnitud": 2.5,
+    "profundidad_km": 10.0,
+    "latitud": -38.08,
+    "longitud": -68.61,
+    "pais": "",
+    "ciudad_referencia": "NEUQUEN, ARGENTINA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261217_0000108",
+    "fecha_primera_recepcion": "2026-12-17T07:32:09.456968+00:00",
+    "fecha_ultima_observacion": "2026-12-17T07:32:09.456968+00:00"
+  },
+  "USGS:us7000u6ra": {
+    "id": "us7000u6ra",
+    "fecha_hora_utc": "2026-12-17T06:51:14.550000+00:00",
+    "magnitud": 4.2,
+    "profundidad_km": 320.875,
+    "latitud": -19.1166,
+    "longitud": -176.9054,
+    "pais": "",
+    "ciudad_referencia": "278 km WNW of Pangai, Tonga",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ra",
+    "fecha_primera_recepcion": "2026-12-17T07:32:09.456968+00:00",
+    "fecha_ultima_observacion": "2026-12-17T07:32:09.456968+00:00"
   }
 }
