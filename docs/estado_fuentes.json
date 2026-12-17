@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-17T19:27:09.565742+00:00",
+  "actualizado_utc": "2026-12-17T19:32:33.674903+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 178,
   "actualizacion_minutos": 5,
   "igp": 178,
   "emsc": 2020,
-  "usgs": 634,
-  "duplicados_eliminados": 490,
+  "usgs": 635,
+  "duplicados_eliminados": 491,
   "eventos_publicados": 2342,
-  "evento_mas_reciente_utc": "2026-12-17T19:14:40+00:00",
+  "evento_mas_reciente_utc": "2026-12-17T19:27:10.320000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 17,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-16T23:05:48+00:00",
-      "antiguedad_evento_mas_reciente_min": 1221.4
+      "antiguedad_evento_mas_reciente_min": 1226.8
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,17 +26,17 @@
       "eventos_validos": 2020,
       "eventos_recibidos": 2022,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-17T19:14:40+00:00",
-      "antiguedad_evento_mas_reciente_min": 12.5
+      "evento_mas_reciente_utc": "2026-12-17T19:27:10.320000+00:00",
+      "antiguedad_evento_mas_reciente_min": 5.4
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 634,
-      "eventos_recibidos": 636,
+      "eventos_validos": 635,
+      "eventos_recibidos": 637,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-17T17:43:15.002000+00:00",
-      "antiguedad_evento_mas_reciente_min": 103.9
+      "evento_mas_reciente_utc": "2026-12-17T18:57:20.125000+00:00",
+      "antiguedad_evento_mas_reciente_min": 35.2
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-868"
     },
     "emsc": {
-      "id": "20261217_0000303",
-      "fecha_hora_utc": "2026-12-17T19:14:40+00:00",
-      "magnitud": 2.9,
-      "profundidad_km": 225.2,
-      "latitud": -23.93,
-      "longitud": -67.22,
+      "id": "20261217_0000305",
+      "fecha_hora_utc": "2026-12-17T19:27:10.320000+00:00",
+      "magnitud": 3.8,
+      "profundidad_km": 45.8,
+      "latitud": 36.7267,
+      "longitud": -6.9557,
       "pais": "",
-      "ciudad_referencia": "SALTA, ARGENTINA",
+      "ciudad_referencia": "STRAIT OF GIBRALTAR",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261217_0000303"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261217_0000305"
     },
     "usgs": {
-      "id": "aka2026yxvcto",
-      "fecha_hora_utc": "2026-12-17T17:43:15.002000+00:00",
-      "magnitud": 2.8,
-      "profundidad_km": 11.1,
-      "latitud": 55.377,
-      "longitud": -158.52,
+      "id": "usd001616m",
+      "fecha_hora_utc": "2026-12-17T18:57:20.125000+00:00",
+      "magnitud": 4.8,
+      "profundidad_km": 103.648,
+      "latitud": -58.9473,
+      "longitud": -25.6355,
       "pais": "",
-      "ciudad_referencia": "71 km SSE of Perryville, Alaska",
+      "ciudad_referencia": "South Sandwich Islands region",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxvcto"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/usd001616m"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-17T19:27:09.565742+00:00"
+    "hora_consulta_utc": "2026-12-17T19:32:33.674903+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-17T19:27:09.565742+00:00",
+  "updated_utc": "2026-12-17T19:32:33.674903+00:00",
   "combined_after_dedup": 2342
 }
