@@ -143749,7 +143749,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-868",
     "fecha_primera_recepcion": "2026-12-17T00:12:50.651646+00:00",
-    "fecha_ultima_observacion": "2026-12-17T04:47:04.300716+00:00"
+    "fecha_ultima_observacion": "2026-12-17T04:52:30.853831+00:00"
   },
   "EMSC:20261217_0000002": {
     "id": "20261217_0000002",
@@ -144030,5 +144030,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261217_0000068",
     "fecha_primera_recepcion": "2026-12-17T04:47:04.300716+00:00",
     "fecha_ultima_observacion": "2026-12-17T04:47:04.300716+00:00"
+  },
+  "EMSC:20261217_0000070": {
+    "id": "20261217_0000070",
+    "fecha_hora_utc": "2026-12-17T04:50:37.290000+00:00",
+    "magnitud": 2.7,
+    "profundidad_km": 2.0,
+    "latitud": 38.8263,
+    "longitud": -122.8128,
+    "pais": "",
+    "ciudad_referencia": "NORTHERN CALIFORNIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261217_0000070",
+    "fecha_primera_recepcion": "2026-12-17T04:52:30.853831+00:00",
+    "fecha_ultima_observacion": "2026-12-17T04:52:30.853831+00:00"
+  },
+  "USGS:nc75479351": {
+    "id": "nc75479351",
+    "fecha_hora_utc": "2026-12-17T04:50:37.290000+00:00",
+    "magnitud": 2.66,
+    "profundidad_km": 2.0,
+    "latitud": 38.8263320922852,
+    "longitud": -122.812835693359,
+    "pais": "",
+    "ciudad_referencia": "7 km NW of The Geysers, CA",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75479351",
+    "fecha_primera_recepcion": "2026-12-17T04:52:30.853831+00:00",
+    "fecha_ultima_observacion": "2026-12-17T04:52:30.853831+00:00"
   }
 }
