@@ -143735,7 +143735,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6nv",
     "fecha_primera_recepcion": "2026-12-17T00:07:33.818692+00:00",
-    "fecha_ultima_observacion": "2026-12-17T02:46:27.121057+00:00"
+    "fecha_ultima_observacion": "2026-12-17T02:52:25.924422+00:00"
   },
   "IGP:2026-868": {
     "id": "2026-868",
@@ -143749,7 +143749,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-868",
     "fecha_primera_recepcion": "2026-12-17T00:12:50.651646+00:00",
-    "fecha_ultima_observacion": "2026-12-17T02:46:27.121057+00:00"
+    "fecha_ultima_observacion": "2026-12-17T02:52:25.924422+00:00"
   },
   "EMSC:20261217_0000002": {
     "id": "20261217_0000002",
@@ -143876,5 +143876,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261217_0000043",
     "fecha_primera_recepcion": "2026-12-17T02:46:27.121057+00:00",
     "fecha_ultima_observacion": "2026-12-17T02:46:27.121057+00:00"
+  },
+  "EMSC:20261217_0000044": {
+    "id": "20261217_0000044",
+    "fecha_hora_utc": "2026-12-17T02:48:30.684475+00:00",
+    "magnitud": 3.2,
+    "profundidad_km": 5.0,
+    "latitud": -38.6027,
+    "longitud": 176.052,
+    "pais": "",
+    "ciudad_referencia": "NORTH ISLAND OF NEW ZEALAND",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261217_0000044",
+    "fecha_primera_recepcion": "2026-12-17T02:52:25.924422+00:00",
+    "fecha_ultima_observacion": "2026-12-17T02:52:25.924422+00:00"
   }
 }

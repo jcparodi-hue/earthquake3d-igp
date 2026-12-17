@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-17T02:46:27.121057+00:00",
+  "actualizado_utc": "2026-12-17T02:52:25.924422+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 178,
   "actualizacion_minutos": 5,
   "igp": 178,
-  "emsc": 2012,
-  "usgs": 644,
-  "duplicados_eliminados": 506,
-  "eventos_publicados": 2328,
-  "evento_mas_reciente_utc": "2026-12-17T02:41:05.700000+00:00",
+  "emsc": 2013,
+  "usgs": 643,
+  "duplicados_eliminados": 505,
+  "eventos_publicados": 2329,
+  "evento_mas_reciente_utc": "2026-12-17T02:48:30.684475+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 19,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-16T23:05:48+00:00",
-      "antiguedad_evento_mas_reciente_min": 220.7
+      "antiguedad_evento_mas_reciente_min": 226.6
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2012,
-      "eventos_recibidos": 2014,
+      "eventos_validos": 2013,
+      "eventos_recibidos": 2015,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-17T02:41:05.700000+00:00",
-      "antiguedad_evento_mas_reciente_min": 5.4
+      "evento_mas_reciente_utc": "2026-12-17T02:48:30.684475+00:00",
+      "antiguedad_evento_mas_reciente_min": 3.9
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 644,
-      "eventos_recibidos": 646,
+      "eventos_validos": 643,
+      "eventos_recibidos": 645,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-16T23:36:59.391000+00:00",
-      "antiguedad_evento_mas_reciente_min": 189.5
+      "antiguedad_evento_mas_reciente_min": 195.4
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-868"
     },
     "emsc": {
-      "id": "20261217_0000043",
-      "fecha_hora_utc": "2026-12-17T02:41:05.700000+00:00",
-      "magnitud": 3.1,
-      "profundidad_km": 10.0,
-      "latitud": 18.54,
-      "longitud": -73.62,
+      "id": "20261217_0000044",
+      "fecha_hora_utc": "2026-12-17T02:48:30.684475+00:00",
+      "magnitud": 3.2,
+      "profundidad_km": 5.0,
+      "latitud": -38.6027,
+      "longitud": 176.052,
       "pais": "",
-      "ciudad_referencia": "HAITI REGION",
+      "ciudad_referencia": "NORTH ISLAND OF NEW ZEALAND",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261217_0000043"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261217_0000044"
     },
     "usgs": {
       "id": "us7000u6nv",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-17T02:46:27.121057+00:00"
+    "hora_consulta_utc": "2026-12-17T02:52:25.924422+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-17T02:46:27.121057+00:00",
-  "combined_after_dedup": 2328
+  "updated_utc": "2026-12-17T02:52:25.924422+00:00",
+  "combined_after_dedup": 2329
 }
