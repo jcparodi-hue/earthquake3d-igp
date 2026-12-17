@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-17T18:52:25.501745+00:00",
+  "actualizado_utc": "2026-12-17T18:56:23.160990+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 178,
   "actualizacion_minutos": 5,
   "igp": 178,
-  "emsc": 2020,
+  "emsc": 2021,
   "usgs": 637,
   "duplicados_eliminados": 493,
-  "eventos_publicados": 2342,
-  "evento_mas_reciente_utc": "2026-12-17T18:25:41+00:00",
+  "eventos_publicados": 2343,
+  "evento_mas_reciente_utc": "2026-12-17T18:49:09+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 17,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-16T23:05:48+00:00",
-      "antiguedad_evento_mas_reciente_min": 1186.6
+      "antiguedad_evento_mas_reciente_min": 1190.6
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2020,
-      "eventos_recibidos": 2022,
+      "eventos_validos": 2021,
+      "eventos_recibidos": 2023,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-17T18:25:41+00:00",
-      "antiguedad_evento_mas_reciente_min": 26.7
+      "evento_mas_reciente_utc": "2026-12-17T18:49:09+00:00",
+      "antiguedad_evento_mas_reciente_min": 7.2
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 639,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-17T17:43:15.002000+00:00",
-      "antiguedad_evento_mas_reciente_min": 69.2
+      "antiguedad_evento_mas_reciente_min": 73.1
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-868"
     },
     "emsc": {
-      "id": "20261217_0000293",
-      "fecha_hora_utc": "2026-12-17T18:25:41+00:00",
-      "magnitud": 3.4,
-      "profundidad_km": 12.0,
-      "latitud": 7.44,
-      "longitud": 127.09,
+      "id": "20261217_0000295",
+      "fecha_hora_utc": "2026-12-17T18:49:09+00:00",
+      "magnitud": 3.0,
+      "profundidad_km": 30.8,
+      "latitud": -20.04,
+      "longitud": -70.31,
       "pais": "",
-      "ciudad_referencia": "PHILIPPINE ISLANDS REGION",
+      "ciudad_referencia": "OFFSHORE TARAPACA, CHILE",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261217_0000293"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261217_0000295"
     },
     "usgs": {
       "id": "aka2026yxvcto",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-17T18:52:25.501745+00:00"
+    "hora_consulta_utc": "2026-12-17T18:56:23.160990+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-17T18:52:25.501745+00:00",
-  "combined_after_dedup": 2342
+  "updated_utc": "2026-12-17T18:56:23.160990+00:00",
+  "combined_after_dedup": 2343
 }
