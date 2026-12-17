@@ -143749,7 +143749,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-868",
     "fecha_primera_recepcion": "2026-12-17T00:12:50.651646+00:00",
-    "fecha_ultima_observacion": "2026-12-17T06:47:24.270054+00:00"
+    "fecha_ultima_observacion": "2026-12-17T06:52:09.694183+00:00"
   },
   "EMSC:20261217_0000002": {
     "id": "20261217_0000002",
@@ -144197,7 +144197,7 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261217_0000095",
     "fecha_primera_recepcion": "2026-12-17T06:37:25.070223+00:00",
-    "fecha_ultima_observacion": "2026-12-17T06:47:24.270054+00:00"
+    "fecha_ultima_observacion": "2026-12-17T06:52:09.694183+00:00"
   },
   "USGS:us7000u6r1": {
     "id": "us7000u6r1",
@@ -144212,5 +144212,19 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6r1",
     "fecha_primera_recepcion": "2026-12-17T06:47:24.270054+00:00",
     "fecha_ultima_observacion": "2026-12-17T06:47:24.270054+00:00"
+  },
+  "USGS:pr71541718": {
+    "id": "pr71541718",
+    "fecha_hora_utc": "2026-12-17T06:29:44.280000+00:00",
+    "magnitud": 2.56,
+    "profundidad_km": 6.72,
+    "latitud": 17.7823333333333,
+    "longitud": -66.1445,
+    "pais": "",
+    "ciudad_referencia": "19 km S of Jobos, Puerto Rico",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541718",
+    "fecha_primera_recepcion": "2026-12-17T06:52:09.694183+00:00",
+    "fecha_ultima_observacion": "2026-12-17T06:52:09.694183+00:00"
   }
 }
