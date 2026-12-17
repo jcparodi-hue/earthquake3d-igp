@@ -143749,7 +143749,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-868",
     "fecha_primera_recepcion": "2026-12-17T00:12:50.651646+00:00",
-    "fecha_ultima_observacion": "2026-12-17T16:27:32.843083+00:00"
+    "fecha_ultima_observacion": "2026-12-17T16:33:01.192158+00:00"
   },
   "EMSC:20261217_0000002": {
     "id": "20261217_0000002",
@@ -145024,5 +145024,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261217_0000259",
     "fecha_primera_recepcion": "2026-12-17T16:22:37.781191+00:00",
     "fecha_ultima_observacion": "2026-12-17T16:27:32.843083+00:00"
+  },
+  "EMSC:20261217_0000262": {
+    "id": "20261217_0000262",
+    "fecha_hora_utc": "2026-12-17T16:26:51.506522+00:00",
+    "magnitud": 3.9,
+    "profundidad_km": 98.6,
+    "latitud": 62.913,
+    "longitud": -150.519,
+    "pais": "",
+    "ciudad_referencia": "CENTRAL ALASKA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261217_0000262",
+    "fecha_primera_recepcion": "2026-12-17T16:33:01.192158+00:00",
+    "fecha_ultima_observacion": "2026-12-17T16:33:01.192158+00:00"
+  },
+  "USGS:aka2026yxsoot": {
+    "id": "aka2026yxsoot",
+    "fecha_hora_utc": "2026-12-17T16:26:51.506000+00:00",
+    "magnitud": 3.9,
+    "profundidad_km": 98.6,
+    "latitud": 62.913,
+    "longitud": -150.519,
+    "pais": "",
+    "ciudad_referencia": "48 km NNE of Petersville, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxsoot",
+    "fecha_primera_recepcion": "2026-12-17T16:33:01.192158+00:00",
+    "fecha_ultima_observacion": "2026-12-17T16:33:01.192158+00:00"
   }
 }
