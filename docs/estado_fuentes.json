@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-17T11:57:08.855521+00:00",
+  "actualizado_utc": "2026-12-17T12:01:47.029414+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 178,
   "actualizacion_minutos": 5,
   "igp": 178,
-  "emsc": 1996,
+  "emsc": 1997,
   "usgs": 637,
   "duplicados_eliminados": 493,
-  "eventos_publicados": 2318,
-  "evento_mas_reciente_utc": "2026-12-17T11:39:22.954307+00:00",
+  "eventos_publicados": 2319,
+  "evento_mas_reciente_utc": "2026-12-17T11:43:20.890000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 17,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-16T23:05:48+00:00",
-      "antiguedad_evento_mas_reciente_min": 771.3
+      "antiguedad_evento_mas_reciente_min": 776.0
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 1996,
-      "eventos_recibidos": 1998,
+      "eventos_validos": 1997,
+      "eventos_recibidos": 1999,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-17T11:39:22.954307+00:00",
-      "antiguedad_evento_mas_reciente_min": 17.8
+      "evento_mas_reciente_utc": "2026-12-17T11:43:20.890000+00:00",
+      "antiguedad_evento_mas_reciente_min": 18.4
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 639,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-17T11:39:22.954000+00:00",
-      "antiguedad_evento_mas_reciente_min": 17.8
+      "antiguedad_evento_mas_reciente_min": 22.4
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-868"
     },
     "emsc": {
-      "id": "20261217_0000165",
-      "fecha_hora_utc": "2026-12-17T11:39:22.954307+00:00",
-      "magnitud": 3.0,
-      "profundidad_km": 5.0,
-      "latitud": 55.244,
-      "longitud": -158.392,
+      "id": "20261217_0000170",
+      "fecha_hora_utc": "2026-12-17T11:43:20.890000+00:00",
+      "magnitud": 2.6,
+      "profundidad_km": 0.0,
+      "latitud": 35.79,
+      "longitud": 27.34,
       "pais": "",
-      "ciudad_referencia": "ALASKA PENINSULA",
+      "ciudad_referencia": "DODECANESE ISLANDS, GREECE",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261217_0000165"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261217_0000170"
     },
     "usgs": {
       "id": "aka2026yxizhx",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-17T11:57:08.855521+00:00"
+    "hora_consulta_utc": "2026-12-17T12:01:47.029414+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-17T11:57:08.855521+00:00",
-  "combined_after_dedup": 2318
+  "updated_utc": "2026-12-17T12:01:47.029414+00:00",
+  "combined_after_dedup": 2319
 }
