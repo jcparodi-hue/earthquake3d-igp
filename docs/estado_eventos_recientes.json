@@ -143735,7 +143735,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6nv",
     "fecha_primera_recepcion": "2026-12-17T00:07:33.818692+00:00",
-    "fecha_ultima_observacion": "2026-12-17T01:31:58.551097+00:00"
+    "fecha_ultima_observacion": "2026-12-17T01:36:50.762914+00:00"
   },
   "IGP:2026-868": {
     "id": "2026-868",
@@ -143749,7 +143749,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-868",
     "fecha_primera_recepcion": "2026-12-17T00:12:50.651646+00:00",
-    "fecha_ultima_observacion": "2026-12-17T01:31:58.551097+00:00"
+    "fecha_ultima_observacion": "2026-12-17T01:36:50.762914+00:00"
   },
   "EMSC:20261217_0000002": {
     "id": "20261217_0000002",
@@ -143792,5 +143792,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261217_0000012",
     "fecha_primera_recepcion": "2026-12-17T01:16:45.828952+00:00",
     "fecha_ultima_observacion": "2026-12-17T01:31:58.551097+00:00"
+  },
+  "EMSC:20261217_0000016": {
+    "id": "20261217_0000016",
+    "fecha_hora_utc": "2026-12-17T01:20:04+00:00",
+    "magnitud": 3.1,
+    "profundidad_km": 175.7,
+    "latitud": -24.0,
+    "longitud": -67.25,
+    "pais": "",
+    "ciudad_referencia": "SALTA, ARGENTINA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261217_0000016",
+    "fecha_primera_recepcion": "2026-12-17T01:36:50.762914+00:00",
+    "fecha_ultima_observacion": "2026-12-17T01:36:50.762914+00:00"
   }
 }
