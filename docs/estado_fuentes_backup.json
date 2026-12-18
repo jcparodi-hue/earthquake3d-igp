@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-18T19:51:36.643844+00:00",
+  "actualizado_utc": "2026-12-18T19:57:33.587349+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 180,
   "actualizacion_minutos": 5,
   "igp": 180,
-  "emsc": 2006,
-  "usgs": 625,
-  "duplicados_eliminados": 486,
-  "eventos_publicados": 2325,
-  "evento_mas_reciente_utc": "2026-12-18T19:05:07+00:00",
+  "emsc": 2008,
+  "usgs": 626,
+  "duplicados_eliminados": 487,
+  "eventos_publicados": 2327,
+  "evento_mas_reciente_utc": "2026-12-18T19:42:59.680000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 18,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-18T17:06:14+00:00",
-      "antiguedad_evento_mas_reciente_min": 165.4
+      "antiguedad_evento_mas_reciente_min": 171.3
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2006,
-      "eventos_recibidos": 2008,
+      "eventos_validos": 2008,
+      "eventos_recibidos": 2010,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-18T19:05:07+00:00",
-      "antiguedad_evento_mas_reciente_min": 46.5
+      "evento_mas_reciente_utc": "2026-12-18T19:42:59.680000+00:00",
+      "antiguedad_evento_mas_reciente_min": 14.6
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 625,
-      "eventos_recibidos": 627,
+      "eventos_validos": 626,
+      "eventos_recibidos": 628,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-18T18:29:01.169000+00:00",
-      "antiguedad_evento_mas_reciente_min": 82.6
+      "antiguedad_evento_mas_reciente_min": 88.5
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-870"
     },
     "emsc": {
-      "id": "20261218_0000229",
-      "fecha_hora_utc": "2026-12-18T19:05:07+00:00",
-      "magnitud": 3.0,
-      "profundidad_km": 10.0,
-      "latitud": 32.31,
-      "longitud": 93.87,
+      "id": "20261218_0000234",
+      "fecha_hora_utc": "2026-12-18T19:42:59.680000+00:00",
+      "magnitud": 5.0,
+      "profundidad_km": 16.0,
+      "latitud": 1.1178,
+      "longitud": -26.3351,
       "pais": "",
-      "ciudad_referencia": "XIZANG-QINGHAI BORDER REGION",
+      "ciudad_referencia": "CENTRAL MID-ATLANTIC RIDGE",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261218_0000229"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261218_0000234"
     },
     "usgs": {
       "id": "us7000u751",
@@ -79,10 +79,10 @@
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
-    "eventos_rechazados_registrados": 2,
-    "hora_consulta_utc": "2026-12-18T19:51:36.643844+00:00"
+    "eventos_rechazados_registrados": 0,
+    "hora_consulta_utc": "2026-12-18T19:57:33.587349+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-18T19:51:36.643844+00:00",
-  "combined_after_dedup": 2325
+  "updated_utc": "2026-12-18T19:57:33.587349+00:00",
+  "combined_after_dedup": 2327
 }
