@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-18T08:32:16.745615+00:00",
+  "actualizado_utc": "2026-12-18T08:36:30.627799+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 179,
   "actualizacion_minutos": 5,
   "igp": 179,
-  "emsc": 1995,
+  "emsc": 1994,
   "usgs": 634,
   "duplicados_eliminados": 487,
-  "eventos_publicados": 2321,
-  "evento_mas_reciente_utc": "2026-12-18T08:28:36.751562+00:00",
+  "eventos_publicados": 2320,
+  "evento_mas_reciente_utc": "2026-12-18T08:28:36.865830+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 17,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-18T06:04:18+00:00",
-      "antiguedad_evento_mas_reciente_min": 148.0
+      "antiguedad_evento_mas_reciente_min": 152.2
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 1995,
-      "eventos_recibidos": 1997,
+      "eventos_validos": 1994,
+      "eventos_recibidos": 1996,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-18T08:28:36.751562+00:00",
-      "antiguedad_evento_mas_reciente_min": 3.7
+      "evento_mas_reciente_utc": "2026-12-18T08:28:36.865830+00:00",
+      "antiguedad_evento_mas_reciente_min": 7.9
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -35,8 +35,8 @@
       "eventos_validos": 634,
       "eventos_recibidos": 636,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-18T08:28:36.869000+00:00",
-      "antiguedad_evento_mas_reciente_min": 3.7
+      "evento_mas_reciente_utc": "2026-12-18T08:28:36.865000+00:00",
+      "antiguedad_evento_mas_reciente_min": 7.9
     }
   },
   "ultimo_evento": {
@@ -54,11 +54,11 @@
     },
     "emsc": {
       "id": "20261218_0000084",
-      "fecha_hora_utc": "2026-12-18T08:28:36.751562+00:00",
-      "magnitud": 3.5,
+      "fecha_hora_utc": "2026-12-18T08:28:36.865830+00:00",
+      "magnitud": 4.1,
       "profundidad_km": 5.0,
-      "latitud": 67.526,
-      "longitud": -141.437,
+      "latitud": 67.542,
+      "longitud": -141.43,
       "pais": "",
       "ciudad_referencia": "NORTHERN ALASKA",
       "fuente": "EMSC",
@@ -66,11 +66,11 @@
     },
     "usgs": {
       "id": "aka2026yyyrak",
-      "fecha_hora_utc": "2026-12-18T08:28:36.869000+00:00",
-      "magnitud": 3.8,
+      "fecha_hora_utc": "2026-12-18T08:28:36.865000+00:00",
+      "magnitud": 4.1,
       "profundidad_km": 5.0,
-      "latitud": 67.541,
-      "longitud": -141.425,
+      "latitud": 67.542,
+      "longitud": -141.43,
       "pais": "",
       "ciudad_referencia": "140 km NE of Chalkyitsik, Alaska",
       "fuente": "USGS",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-18T08:32:16.745615+00:00"
+    "hora_consulta_utc": "2026-12-18T08:36:30.627799+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-18T08:32:16.745615+00:00",
-  "combined_after_dedup": 2321
+  "updated_utc": "2026-12-18T08:36:30.627799+00:00",
+  "combined_after_dedup": 2320
 }
