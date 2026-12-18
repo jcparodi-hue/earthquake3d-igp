@@ -143749,7 +143749,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-868",
     "fecha_primera_recepcion": "2026-12-17T00:12:50.651646+00:00",
-    "fecha_ultima_observacion": "2026-12-18T05:27:36.093713+00:00"
+    "fecha_ultima_observacion": "2026-12-18T05:32:26.512278+00:00"
   },
   "EMSC:20261217_0000002": {
     "id": "20261217_0000002",
@@ -145895,16 +145895,30 @@
   },
   "USGS:aka2026yysnyg": {
     "id": "aka2026yysnyg",
-    "fecha_hora_utc": "2026-12-18T05:25:51.086000+00:00",
-    "magnitud": 2.6,
-    "profundidad_km": 27.7,
-    "latitud": 62.336,
-    "longitud": -148.556,
+    "fecha_hora_utc": "2026-12-18T05:25:50.824000+00:00",
+    "magnitud": 2.7,
+    "profundidad_km": 23.4,
+    "latitud": 62.33,
+    "longitud": -148.574,
     "pais": "",
-    "ciudad_referencia": "60 km N of Chickaloon, Alaska",
+    "ciudad_referencia": "59 km N of Chickaloon, Alaska",
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yysnyg",
     "fecha_primera_recepcion": "2026-12-18T05:27:36.093713+00:00",
-    "fecha_ultima_observacion": "2026-12-18T05:27:36.093713+00:00"
+    "fecha_ultima_observacion": "2026-12-18T05:32:26.512278+00:00"
+  },
+  "EMSC:20261218_0000060": {
+    "id": "20261218_0000060",
+    "fecha_hora_utc": "2026-12-18T05:23:57+00:00",
+    "magnitud": 3.1,
+    "profundidad_km": 10.0,
+    "latitud": -38.08,
+    "longitud": -68.6,
+    "pais": "",
+    "ciudad_referencia": "NEUQUEN, ARGENTINA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261218_0000060",
+    "fecha_primera_recepcion": "2026-12-18T05:32:26.512278+00:00",
+    "fecha_ultima_observacion": "2026-12-18T05:32:26.512278+00:00"
   }
 }
