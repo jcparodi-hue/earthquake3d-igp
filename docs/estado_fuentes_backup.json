@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-18T08:42:07.020237+00:00",
+  "actualizado_utc": "2026-12-18T08:47:12.876173+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 179,
   "actualizacion_minutos": 5,
@@ -18,7 +18,7 @@
       "eventos_recibidos": 17,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-18T06:04:18+00:00",
-      "antiguedad_evento_mas_reciente_min": 157.8
+      "antiguedad_evento_mas_reciente_min": 162.9
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -27,7 +27,7 @@
       "eventos_recibidos": 1997,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-18T08:32:44+00:00",
-      "antiguedad_evento_mas_reciente_min": 9.4
+      "antiguedad_evento_mas_reciente_min": 14.5
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -35,8 +35,8 @@
       "eventos_validos": 634,
       "eventos_recibidos": 636,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-18T08:28:36.865000+00:00",
-      "antiguedad_evento_mas_reciente_min": 13.5
+      "evento_mas_reciente_utc": "2026-12-18T08:28:38.013000+00:00",
+      "antiguedad_evento_mas_reciente_min": 18.6
     }
   },
   "ultimo_evento": {
@@ -66,13 +66,13 @@
     },
     "usgs": {
       "id": "aka2026yyyrak",
-      "fecha_hora_utc": "2026-12-18T08:28:36.865000+00:00",
+      "fecha_hora_utc": "2026-12-18T08:28:38.013000+00:00",
       "magnitud": 4.1,
-      "profundidad_km": 5.0,
-      "latitud": 67.542,
-      "longitud": -141.43,
+      "profundidad_km": 10.0,
+      "latitud": 67.518,
+      "longitud": -141.309,
       "pais": "",
-      "ciudad_referencia": "140 km NE of Chalkyitsik, Alaska",
+      "ciudad_referencia": "142 km NE of Chalkyitsik, Alaska",
       "fuente": "USGS",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yyyrak"
     }
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-18T08:42:07.020237+00:00"
+    "hora_consulta_utc": "2026-12-18T08:47:12.876173+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-18T08:42:07.020237+00:00",
+  "updated_utc": "2026-12-18T08:47:12.876173+00:00",
   "combined_after_dedup": 2321
 }
