@@ -146927,7 +146927,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-870",
     "fecha_primera_recepcion": "2026-12-18T18:07:55.024333+00:00",
-    "fecha_ultima_observacion": "2026-12-18T19:57:33.587349+00:00"
+    "fecha_ultima_observacion": "2026-12-18T20:12:03.613589+00:00"
   },
   "EMSC:20261218_0000216": {
     "id": "20261218_0000216",
@@ -147026,5 +147026,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261218_0000234",
     "fecha_primera_recepcion": "2026-12-18T19:57:33.587349+00:00",
     "fecha_ultima_observacion": "2026-12-18T19:57:33.587349+00:00"
+  },
+  "EMSC:20261218_0000239": {
+    "id": "20261218_0000239",
+    "fecha_hora_utc": "2026-12-18T20:00:51+00:00",
+    "magnitud": 3.6,
+    "profundidad_km": 10.0,
+    "latitud": 7.6626,
+    "longitud": -81.3926,
+    "pais": "",
+    "ciudad_referencia": "PANAMA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261218_0000239",
+    "fecha_primera_recepcion": "2026-12-18T20:12:03.613589+00:00",
+    "fecha_ultima_observacion": "2026-12-18T20:12:03.613589+00:00"
+  },
+  "USGS:us7000u75e": {
+    "id": "us7000u75e",
+    "fecha_hora_utc": "2026-12-18T19:42:55.555000+00:00",
+    "magnitud": 5.5,
+    "profundidad_km": 10.0,
+    "latitud": 0.6797,
+    "longitud": -26.5235,
+    "pais": "",
+    "ciudad_referencia": "central Mid-Atlantic Ridge",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75e",
+    "fecha_primera_recepcion": "2026-12-18T20:12:03.613589+00:00",
+    "fecha_ultima_observacion": "2026-12-18T20:12:03.613589+00:00"
   }
 }
