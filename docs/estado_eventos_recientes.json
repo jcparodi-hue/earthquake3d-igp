@@ -145989,7 +145989,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-869",
     "fecha_primera_recepcion": "2026-12-18T06:22:23.736733+00:00",
-    "fecha_ultima_observacion": "2026-12-18T13:37:11.441222+00:00"
+    "fecha_ultima_observacion": "2026-12-18T13:42:08.295666+00:00"
   },
   "EMSC:20261218_0000070": {
     "id": "20261218_0000070",
@@ -146550,5 +146550,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261218_0000154",
     "fecha_primera_recepcion": "2026-12-18T13:27:39.604185+00:00",
     "fecha_ultima_observacion": "2026-12-18T13:37:11.441222+00:00"
+  },
+  "EMSC:20261218_0000159": {
+    "id": "20261218_0000159",
+    "fecha_hora_utc": "2026-12-18T13:39:45.620000+00:00",
+    "magnitud": 2.5,
+    "profundidad_km": 7.6,
+    "latitud": 35.9953,
+    "longitud": -121.4752,
+    "pais": "",
+    "ciudad_referencia": "CENTRAL CALIFORNIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261218_0000159",
+    "fecha_primera_recepcion": "2026-12-18T13:42:08.295666+00:00",
+    "fecha_ultima_observacion": "2026-12-18T13:42:08.295666+00:00"
+  },
+  "USGS:nc75480151": {
+    "id": "nc75480151",
+    "fecha_hora_utc": "2026-12-18T13:39:45.620000+00:00",
+    "magnitud": 2.54,
+    "profundidad_km": 7.59000015258789,
+    "latitud": 35.9953346252441,
+    "longitud": -121.475166320801,
+    "pais": "",
+    "ciudad_referencia": "9 km ESE of Lopez Point, CA",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480151",
+    "fecha_primera_recepcion": "2026-12-18T13:42:08.295666+00:00",
+    "fecha_ultima_observacion": "2026-12-18T13:42:08.295666+00:00"
   }
 }
