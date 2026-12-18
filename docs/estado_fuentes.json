@@ -1,24 +1,24 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-18T18:02:43.789422+00:00",
+  "actualizado_utc": "2026-12-18T18:07:55.024333+00:00",
   "periodo_mundial_dias": 10,
-  "igp_historico": 179,
+  "igp_historico": 180,
   "actualizacion_minutos": 5,
-  "igp": 179,
+  "igp": 180,
   "emsc": 2008,
   "usgs": 630,
-  "duplicados_eliminados": 488,
+  "duplicados_eliminados": 489,
   "eventos_publicados": 2329,
   "evento_mas_reciente_utc": "2026-12-18T17:51:17.603000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 179,
-      "eventos_recibidos": 17,
+      "eventos_validos": 180,
+      "eventos_recibidos": 18,
       "invalidos_rechazados": 0,
-      "evento_mas_reciente_utc": "2026-12-18T06:04:18+00:00",
-      "antiguedad_evento_mas_reciente_min": 718.4
+      "evento_mas_reciente_utc": "2026-12-18T17:06:14+00:00",
+      "antiguedad_evento_mas_reciente_min": 61.7
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -27,7 +27,7 @@
       "eventos_recibidos": 2010,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-18T17:13:48+00:00",
-      "antiguedad_evento_mas_reciente_min": 48.9
+      "antiguedad_evento_mas_reciente_min": 54.1
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,21 +36,21 @@
       "eventos_recibidos": 632,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-18T17:51:17.603000+00:00",
-      "antiguedad_evento_mas_reciente_min": 11.4
+      "antiguedad_evento_mas_reciente_min": 16.6
     }
   },
   "ultimo_evento": {
     "igp": {
-      "id": "2026-869",
-      "fecha_hora_utc": "2026-12-18T06:04:18+00:00",
-      "magnitud": 4.1,
-      "profundidad_km": 63.0,
-      "latitud": -5.26,
-      "longitud": -80.19,
+      "id": "2026-870",
+      "fecha_hora_utc": "2026-12-18T17:06:14+00:00",
+      "magnitud": 3.5,
+      "profundidad_km": 16.0,
+      "latitud": -15.29,
+      "longitud": -72.96,
       "pais": "Perú",
-      "ciudad_referencia": "18 km al S de Chulucanas, Morropón - Piura",
+      "ciudad_referencia": "11 km al SO de Cotahuasi, La Unión - Arequipa",
       "fuente": "IGP",
-      "url": "https://ultimosismo.igp.gob.pe/evento/2026-869"
+      "url": "https://ultimosismo.igp.gob.pe/evento/2026-870"
     },
     "emsc": {
       "id": "20261218_0000209",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-18T18:02:43.789422+00:00"
+    "hora_consulta_utc": "2026-12-18T18:07:55.024333+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-18T18:02:43.789422+00:00",
+  "updated_utc": "2026-12-18T18:07:55.024333+00:00",
   "combined_after_dedup": 2329
 }
