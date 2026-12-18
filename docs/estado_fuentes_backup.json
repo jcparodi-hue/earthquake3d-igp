@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-18T20:57:08.665309+00:00",
+  "actualizado_utc": "2026-12-18T21:02:14.997640+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 180,
   "actualizacion_minutos": 5,
   "igp": 180,
-  "emsc": 2006,
-  "usgs": 625,
-  "duplicados_eliminados": 485,
-  "eventos_publicados": 2326,
-  "evento_mas_reciente_utc": "2026-12-18T20:29:58+00:00",
+  "emsc": 2007,
+  "usgs": 627,
+  "duplicados_eliminados": 487,
+  "eventos_publicados": 2327,
+  "evento_mas_reciente_utc": "2026-12-18T20:57:34.179000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 18,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-18T17:06:14+00:00",
-      "antiguedad_evento_mas_reciente_min": 230.9
+      "antiguedad_evento_mas_reciente_min": 236.0
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2006,
-      "eventos_recibidos": 2008,
+      "eventos_validos": 2007,
+      "eventos_recibidos": 2009,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-18T20:29:58+00:00",
-      "antiguedad_evento_mas_reciente_min": 27.2
+      "evento_mas_reciente_utc": "2026-12-18T20:57:34.179000+00:00",
+      "antiguedad_evento_mas_reciente_min": 4.7
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 625,
-      "eventos_recibidos": 627,
+      "eventos_validos": 627,
+      "eventos_recibidos": 629,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-18T19:42:55.555000+00:00",
-      "antiguedad_evento_mas_reciente_min": 74.2
+      "evento_mas_reciente_utc": "2026-12-18T20:57:34.179000+00:00",
+      "antiguedad_evento_mas_reciente_min": 4.7
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-870"
     },
     "emsc": {
-      "id": "20261218_0000251",
-      "fecha_hora_utc": "2026-12-18T20:29:58+00:00",
-      "magnitud": 3.2,
-      "profundidad_km": 21.0,
-      "latitud": -9.37,
-      "longitud": 114.07,
+      "id": "20261218_0000254",
+      "fecha_hora_utc": "2026-12-18T20:57:34.179000+00:00",
+      "magnitud": 3.4,
+      "profundidad_km": 9.6,
+      "latitud": 38.2023,
+      "longitud": -117.7817,
       "pais": "",
-      "ciudad_referencia": "SOUTH OF BALI, INDONESIA",
+      "ciudad_referencia": "NEVADA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261218_0000251"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261218_0000254"
     },
     "usgs": {
-      "id": "us7000u75e",
-      "fecha_hora_utc": "2026-12-18T19:42:55.555000+00:00",
-      "magnitud": 5.5,
-      "profundidad_km": 10.0,
-      "latitud": 0.6797,
-      "longitud": -26.5235,
+      "id": "nn00928393",
+      "fecha_hora_utc": "2026-12-18T20:57:34.179000+00:00",
+      "magnitud": 3.39,
+      "profundidad_km": 9.639,
+      "latitud": 38.2023,
+      "longitud": -117.7817,
       "pais": "",
-      "ciudad_referencia": "central Mid-Atlantic Ridge",
+      "ciudad_referencia": "35 km SE of Mina, Nevada",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75e"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928393"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-18T20:57:08.665309+00:00"
+    "hora_consulta_utc": "2026-12-18T21:02:14.997640+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-18T20:57:08.665309+00:00",
-  "combined_after_dedup": 2326
+  "updated_utc": "2026-12-18T21:02:14.997640+00:00",
+  "combined_after_dedup": 2327
 }
