@@ -143749,7 +143749,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-868",
     "fecha_primera_recepcion": "2026-12-17T00:12:50.651646+00:00",
-    "fecha_ultima_observacion": "2026-12-18T05:32:26.512278+00:00"
+    "fecha_ultima_observacion": "2026-12-18T05:37:28.798232+00:00"
   },
   "EMSC:20261217_0000002": {
     "id": "20261217_0000002",
@@ -145905,7 +145905,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yysnyg",
     "fecha_primera_recepcion": "2026-12-18T05:27:36.093713+00:00",
-    "fecha_ultima_observacion": "2026-12-18T05:32:26.512278+00:00"
+    "fecha_ultima_observacion": "2026-12-18T05:37:28.798232+00:00"
   },
   "EMSC:20261218_0000060": {
     "id": "20261218_0000060",
@@ -145920,5 +145920,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261218_0000060",
     "fecha_primera_recepcion": "2026-12-18T05:32:26.512278+00:00",
     "fecha_ultima_observacion": "2026-12-18T05:32:26.512278+00:00"
+  },
+  "EMSC:20261218_0000061": {
+    "id": "20261218_0000061",
+    "fecha_hora_utc": "2026-12-18T05:25:28+00:00",
+    "magnitud": 2.6,
+    "profundidad_km": 88.1,
+    "latitud": -24.66,
+    "longitud": -69.25,
+    "pais": "",
+    "ciudad_referencia": "ANTOFAGASTA, CHILE",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261218_0000061",
+    "fecha_primera_recepcion": "2026-12-18T05:37:28.798232+00:00",
+    "fecha_ultima_observacion": "2026-12-18T05:37:28.798232+00:00"
   }
 }
