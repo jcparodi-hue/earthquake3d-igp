@@ -145989,7 +145989,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-869",
     "fecha_primera_recepcion": "2026-12-18T06:22:23.736733+00:00",
-    "fecha_ultima_observacion": "2026-12-18T11:17:11.412962+00:00"
+    "fecha_ultima_observacion": "2026-12-18T11:22:56.463286+00:00"
   },
   "EMSC:20261218_0000070": {
     "id": "20261218_0000070",
@@ -146326,5 +146326,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261218_0000119",
     "fecha_primera_recepcion": "2026-12-18T11:17:11.412962+00:00",
     "fecha_ultima_observacion": "2026-12-18T11:17:11.412962+00:00"
+  },
+  "EMSC:20261218_0000120": {
+    "id": "20261218_0000120",
+    "fecha_hora_utc": "2026-12-18T11:15:23.990000+00:00",
+    "magnitud": 3.0,
+    "profundidad_km": 0.1,
+    "latitud": 31.8373,
+    "longitud": -114.9855,
+    "pais": "",
+    "ciudad_referencia": "BAJA CALIFORNIA, MEXICO",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261218_0000120",
+    "fecha_primera_recepcion": "2026-12-18T11:22:56.463286+00:00",
+    "fecha_ultima_observacion": "2026-12-18T11:22:56.463286+00:00"
+  },
+  "USGS:ci41591784": {
+    "id": "ci41591784",
+    "fecha_hora_utc": "2026-12-18T11:15:23.990000+00:00",
+    "magnitud": 3.02,
+    "profundidad_km": 0.06,
+    "latitud": 31.83733,
+    "longitud": -114.9855,
+    "pais": "",
+    "ciudad_referencia": "40 km S of Estacion Coahuila, B.C., MX",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591784",
+    "fecha_primera_recepcion": "2026-12-18T11:22:56.463286+00:00",
+    "fecha_ultima_observacion": "2026-12-18T11:22:56.463286+00:00"
   }
 }
