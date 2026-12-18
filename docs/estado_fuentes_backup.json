@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-18T18:12:13.944777+00:00",
+  "actualizado_utc": "2026-12-18T18:17:39.675722+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 180,
   "actualizacion_minutos": 5,
   "igp": 180,
   "emsc": 2007,
-  "usgs": 630,
-  "duplicados_eliminados": 489,
+  "usgs": 629,
+  "duplicados_eliminados": 488,
   "eventos_publicados": 2328,
-  "evento_mas_reciente_utc": "2026-12-18T17:51:17.603000+00:00",
+  "evento_mas_reciente_utc": "2026-12-18T18:09:40+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 18,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-18T17:06:14+00:00",
-      "antiguedad_evento_mas_reciente_min": 66.0
+      "antiguedad_evento_mas_reciente_min": 71.4
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,17 +26,17 @@
       "eventos_validos": 2007,
       "eventos_recibidos": 2009,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-18T17:13:48+00:00",
-      "antiguedad_evento_mas_reciente_min": 58.4
+      "evento_mas_reciente_utc": "2026-12-18T18:09:40+00:00",
+      "antiguedad_evento_mas_reciente_min": 8.0
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 630,
-      "eventos_recibidos": 632,
+      "eventos_validos": 629,
+      "eventos_recibidos": 631,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-18T17:51:17.603000+00:00",
-      "antiguedad_evento_mas_reciente_min": 20.9
+      "antiguedad_evento_mas_reciente_min": 26.4
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-870"
     },
     "emsc": {
-      "id": "20261218_0000209",
-      "fecha_hora_utc": "2026-12-18T17:13:48+00:00",
-      "magnitud": 2.9,
-      "profundidad_km": 35.0,
-      "latitud": 1.08,
-      "longitud": 126.87,
+      "id": "20261218_0000216",
+      "fecha_hora_utc": "2026-12-18T18:09:40+00:00",
+      "magnitud": 4.4,
+      "profundidad_km": 10.0,
+      "latitud": 22.1222,
+      "longitud": 79.8169,
       "pais": "",
-      "ciudad_referencia": "MOLUCCA SEA",
+      "ciudad_referencia": "MADHYA PRADESH, INDIA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261218_0000209"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261218_0000216"
     },
     "usgs": {
       "id": "aka2026yzrkjf",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-18T18:12:13.944777+00:00"
+    "hora_consulta_utc": "2026-12-18T18:17:39.675722+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-18T18:12:13.944777+00:00",
+  "updated_utc": "2026-12-18T18:17:39.675722+00:00",
   "combined_after_dedup": 2328
 }
