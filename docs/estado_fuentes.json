@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-18T00:27:01.364033+00:00",
+  "actualizado_utc": "2026-12-18T00:32:41.647187+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 178,
   "actualizacion_minutos": 5,
   "igp": 178,
-  "emsc": 1996,
+  "emsc": 1994,
   "usgs": 634,
   "duplicados_eliminados": 488,
-  "eventos_publicados": 2320,
-  "evento_mas_reciente_utc": "2026-12-18T00:22:14+00:00",
+  "eventos_publicados": 2318,
+  "evento_mas_reciente_utc": "2026-12-18T00:22:13+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 16,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-16T23:05:48+00:00",
-      "antiguedad_evento_mas_reciente_min": 1521.2
+      "antiguedad_evento_mas_reciente_min": 1526.9
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 1996,
-      "eventos_recibidos": 1998,
+      "eventos_validos": 1994,
+      "eventos_recibidos": 1996,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-18T00:22:14+00:00",
-      "antiguedad_evento_mas_reciente_min": 4.8
+      "evento_mas_reciente_utc": "2026-12-18T00:22:13+00:00",
+      "antiguedad_evento_mas_reciente_min": 10.5
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 636,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-17T22:40:47.160000+00:00",
-      "antiguedad_evento_mas_reciente_min": 106.2
+      "antiguedad_evento_mas_reciente_min": 111.9
     }
   },
   "ultimo_evento": {
@@ -54,11 +54,11 @@
     },
     "emsc": {
       "id": "20261218_0000001",
-      "fecha_hora_utc": "2026-12-18T00:22:14+00:00",
-      "magnitud": 4.0,
-      "profundidad_km": 216.1,
-      "latitud": -20.97,
-      "longitud": -68.05,
+      "fecha_hora_utc": "2026-12-18T00:22:13+00:00",
+      "magnitud": 4.2,
+      "profundidad_km": 193.9,
+      "latitud": -20.94,
+      "longitud": -67.74,
       "pais": "",
       "ciudad_referencia": "POTOSI, BOLIVIA",
       "fuente": "EMSC",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-18T00:27:01.364033+00:00"
+    "hora_consulta_utc": "2026-12-18T00:32:41.647187+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-18T00:27:01.364033+00:00",
-  "combined_after_dedup": 2320
+  "updated_utc": "2026-12-18T00:32:41.647187+00:00",
+  "combined_after_dedup": 2318
 }
