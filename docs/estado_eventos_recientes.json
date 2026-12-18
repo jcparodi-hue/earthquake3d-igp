@@ -143749,7 +143749,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-868",
     "fecha_primera_recepcion": "2026-12-17T00:12:50.651646+00:00",
-    "fecha_ultima_observacion": "2026-12-18T02:06:40.199609+00:00"
+    "fecha_ultima_observacion": "2026-12-18T02:12:02.965968+00:00"
   },
   "EMSC:20261217_0000002": {
     "id": "20261217_0000002",
@@ -145625,6 +145625,20 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6xp",
     "fecha_primera_recepcion": "2026-12-18T02:02:36.277869+00:00",
-    "fecha_ultima_observacion": "2026-12-18T02:06:40.199609+00:00"
+    "fecha_ultima_observacion": "2026-12-18T02:12:02.965968+00:00"
+  },
+  "EMSC:20261218_0000014": {
+    "id": "20261218_0000014",
+    "fecha_hora_utc": "2026-12-18T02:02:12+00:00",
+    "magnitud": 3.8,
+    "profundidad_km": 10.0,
+    "latitud": -3.12,
+    "longitud": 120.98,
+    "pais": "",
+    "ciudad_referencia": "SULAWESI, INDONESIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261218_0000014",
+    "fecha_primera_recepcion": "2026-12-18T02:12:02.965968+00:00",
+    "fecha_ultima_observacion": "2026-12-18T02:12:02.965968+00:00"
   }
 }
