@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-19T08:43:04.325959+00:00",
+  "actualizado_utc": "2026-12-19T08:47:29.925920+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 181,
   "actualizacion_minutos": 5,
@@ -9,7 +9,7 @@
   "usgs": 637,
   "duplicados_eliminados": 489,
   "eventos_publicados": 2346,
-  "evento_mas_reciente_utc": "2026-12-19T08:30:46.900000+00:00",
+  "evento_mas_reciente_utc": "2026-12-19T08:30:46.300000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 18,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-19T05:50:02+00:00",
-      "antiguedad_evento_mas_reciente_min": 173.0
+      "antiguedad_evento_mas_reciente_min": 177.5
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,8 +26,8 @@
       "eventos_validos": 2017,
       "eventos_recibidos": 2019,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-19T08:30:46.900000+00:00",
-      "antiguedad_evento_mas_reciente_min": 12.3
+      "evento_mas_reciente_utc": "2026-12-19T08:30:46.300000+00:00",
+      "antiguedad_evento_mas_reciente_min": 16.7
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 639,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-19T06:03:01.622000+00:00",
-      "antiguedad_evento_mas_reciente_min": 160.0
+      "antiguedad_evento_mas_reciente_min": 164.5
     }
   },
   "ultimo_evento": {
@@ -54,10 +54,10 @@
     },
     "emsc": {
       "id": "20261219_0000100",
-      "fecha_hora_utc": "2026-12-19T08:30:46.900000+00:00",
-      "magnitud": 4.3,
-      "profundidad_km": 112.0,
-      "latitud": 36.24,
+      "fecha_hora_utc": "2026-12-19T08:30:46.300000+00:00",
+      "magnitud": 4.2,
+      "profundidad_km": 121.0,
+      "latitud": 36.27,
       "longitud": 26.71,
       "pais": "",
       "ciudad_referencia": "DODECANESE ISLANDS, GREECE",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-19T08:43:04.325959+00:00"
+    "hora_consulta_utc": "2026-12-19T08:47:29.925920+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-19T08:43:04.325959+00:00",
+  "updated_utc": "2026-12-19T08:47:29.925920+00:00",
   "combined_after_dedup": 2346
 }
