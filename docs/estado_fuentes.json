@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-19T01:36:40.499681+00:00",
+  "actualizado_utc": "2026-12-19T01:42:03.351737+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 180,
   "actualizacion_minutos": 5,
@@ -9,7 +9,7 @@
   "usgs": 649,
   "duplicados_eliminados": 496,
   "eventos_publicados": 2358,
-  "evento_mas_reciente_utc": "2026-12-19T00:42:29.094989+00:00",
+  "evento_mas_reciente_utc": "2026-12-19T01:27:29+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 17,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-18T17:06:14+00:00",
-      "antiguedad_evento_mas_reciente_min": 510.4
+      "antiguedad_evento_mas_reciente_min": 515.8
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,8 +26,8 @@
       "eventos_validos": 2025,
       "eventos_recibidos": 2027,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-19T00:42:29.094989+00:00",
-      "antiguedad_evento_mas_reciente_min": 54.2
+      "evento_mas_reciente_utc": "2026-12-19T01:27:29+00:00",
+      "antiguedad_evento_mas_reciente_min": 14.6
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 651,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-18T23:22:59.820000+00:00",
-      "antiguedad_evento_mas_reciente_min": 133.7
+      "antiguedad_evento_mas_reciente_min": 139.1
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-870"
     },
     "emsc": {
-      "id": "20261219_0000006",
-      "fecha_hora_utc": "2026-12-19T00:42:29.094989+00:00",
-      "magnitud": 3.3,
-      "profundidad_km": 252.0,
-      "latitud": -35.3618,
-      "longitud": 178.3577,
+      "id": "20261219_0000016",
+      "fecha_hora_utc": "2026-12-19T01:27:29+00:00",
+      "magnitud": 2.6,
+      "profundidad_km": 56.6,
+      "latitud": -33.51,
+      "longitud": -70.96,
       "pais": "",
-      "ciudad_referencia": "OFF E. COAST OF N. ISLAND, N.Z.",
+      "ciudad_referencia": "REGION METROPOLITANA, CHILE",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261219_0000006"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261219_0000016"
     },
     "usgs": {
       "id": "aka2026zaclxt",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-19T01:36:40.499681+00:00"
+    "hora_consulta_utc": "2026-12-19T01:42:03.351737+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-19T01:36:40.499681+00:00",
+  "updated_utc": "2026-12-19T01:42:03.351737+00:00",
   "combined_after_dedup": 2358
 }
