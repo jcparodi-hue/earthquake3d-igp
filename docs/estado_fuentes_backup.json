@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-19T16:17:34.698287+00:00",
+  "actualizado_utc": "2026-12-19T16:22:13.317596+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 181,
   "actualizacion_minutos": 5,
@@ -9,7 +9,7 @@
   "usgs": 631,
   "duplicados_eliminados": 482,
   "eventos_publicados": 2339,
-  "evento_mas_reciente_utc": "2026-12-19T15:56:20.596000+00:00",
+  "evento_mas_reciente_utc": "2026-12-19T16:15:22+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 18,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-19T05:50:02+00:00",
-      "antiguedad_evento_mas_reciente_min": 627.5
+      "antiguedad_evento_mas_reciente_min": 632.2
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,8 +26,8 @@
       "eventos_validos": 2009,
       "eventos_recibidos": 2011,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-19T15:31:24+00:00",
-      "antiguedad_evento_mas_reciente_min": 46.2
+      "evento_mas_reciente_utc": "2026-12-19T16:15:22+00:00",
+      "antiguedad_evento_mas_reciente_min": 6.9
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 633,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-19T15:56:20.596000+00:00",
-      "antiguedad_evento_mas_reciente_min": 21.2
+      "antiguedad_evento_mas_reciente_min": 25.9
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-871"
     },
     "emsc": {
-      "id": "20261219_0000186",
-      "fecha_hora_utc": "2026-12-19T15:31:24+00:00",
-      "magnitud": 4.2,
+      "id": "20261219_0000189",
+      "fecha_hora_utc": "2026-12-19T16:15:22+00:00",
+      "magnitud": 3.2,
       "profundidad_km": 10.0,
-      "latitud": 14.316,
-      "longitud": -93.356,
+      "latitud": 31.2944,
+      "longitud": 77.8859,
       "pais": "",
-      "ciudad_referencia": "OFF COAST OF CHIAPAS, MEXICO",
+      "ciudad_referencia": "HIMACHAL PRADESH, INDIA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261219_0000186"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261219_0000189"
     },
     "usgs": {
       "id": "aka2026zbjomx",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-19T16:17:34.698287+00:00"
+    "hora_consulta_utc": "2026-12-19T16:22:13.317596+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-19T16:17:34.698287+00:00",
+  "updated_utc": "2026-12-19T16:22:13.317596+00:00",
   "combined_after_dedup": 2339
 }
