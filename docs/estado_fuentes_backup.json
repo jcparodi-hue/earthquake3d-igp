@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-19T04:12:06.901748+00:00",
+  "actualizado_utc": "2026-12-19T04:16:38.301004+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 180,
   "actualizacion_minutos": 5,
@@ -18,7 +18,7 @@
       "eventos_recibidos": 17,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-18T17:06:14+00:00",
-      "antiguedad_evento_mas_reciente_min": 665.9
+      "antiguedad_evento_mas_reciente_min": 670.4
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -27,7 +27,7 @@
       "eventos_recibidos": 2023,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-19T04:02:54+00:00",
-      "antiguedad_evento_mas_reciente_min": 9.2
+      "antiguedad_evento_mas_reciente_min": 13.7
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -35,8 +35,8 @@
       "eventos_validos": 643,
       "eventos_recibidos": 645,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-18T23:22:59.820000+00:00",
-      "antiguedad_evento_mas_reciente_min": 289.1
+      "evento_mas_reciente_utc": "2026-12-19T04:00:35.529000+00:00",
+      "antiguedad_evento_mas_reciente_min": 16.0
     }
   },
   "ultimo_evento": {
@@ -65,24 +65,24 @@
       "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261219_0000036"
     },
     "usgs": {
-      "id": "aka2026zaclxt",
-      "fecha_hora_utc": "2026-12-18T23:22:59.820000+00:00",
-      "magnitud": 2.6,
-      "profundidad_km": 27.3,
-      "latitud": 62.042,
-      "longitud": -148.473,
+      "id": "us7000u789",
+      "fecha_hora_utc": "2026-12-19T04:00:35.529000+00:00",
+      "magnitud": 4.6,
+      "profundidad_km": 10.0,
+      "latitud": 16.9002,
+      "longitud": 95.6609,
       "pais": "",
-      "ciudad_referencia": "27 km N of Chickaloon, Alaska",
+      "ciudad_referencia": "16 km S of Nyaungdon, Burma (Myanmar)",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zaclxt"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u789"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-19T04:12:06.901748+00:00"
+    "hora_consulta_utc": "2026-12-19T04:16:38.301004+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-19T04:12:06.901748+00:00",
+  "updated_utc": "2026-12-19T04:16:38.301004+00:00",
   "combined_after_dedup": 2351
 }
