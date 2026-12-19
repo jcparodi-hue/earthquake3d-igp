@@ -1,7 +1,7 @@
 {
-  "actualizado_utc": "2026-12-19T02:40:57.947744+00:00",
+  "actualizado_utc": "2026-12-19T08:36:09.422256+00:00",
   "estado": "OK",
-  "volcanes_mundiales": 1470,
+  "volcanes_mundiales": 0,
   "volcanes_usgs": 161,
   "volcanes_usgs_elevados": 3,
   "boletines_cenvul": 10,
@@ -14,5 +14,7 @@
     "peru": "IGP/CENVUL - boletines vulcanológicos oficiales",
     "ceniza": "NOAA Washington VAAC - avisos de ceniza de las últimas 24 horas"
   },
-  "errores": []
+  "errores": [
+    "Inventario mundial: HTTP Error 522: <none>"
+  ]
 }
