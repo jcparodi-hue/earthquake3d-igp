@@ -147739,7 +147739,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-871",
     "fecha_primera_recepcion": "2026-12-19T06:02:06.838357+00:00",
-    "fecha_ultima_observacion": "2026-12-19T15:57:08.949152+00:00"
+    "fecha_ultima_observacion": "2026-12-19T16:02:20.884685+00:00"
   },
   "EMSC:20261219_0000068": {
     "id": "20261219_0000068",
@@ -148454,5 +148454,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261219_0000184",
     "fecha_primera_recepcion": "2026-12-19T15:27:03.624230+00:00",
     "fecha_ultima_observacion": "2026-12-19T15:57:08.949152+00:00"
+  },
+  "EMSC:20261219_0000186": {
+    "id": "20261219_0000186",
+    "fecha_hora_utc": "2026-12-19T15:31:24+00:00",
+    "magnitud": 4.2,
+    "profundidad_km": 10.0,
+    "latitud": 14.316,
+    "longitud": -93.356,
+    "pais": "",
+    "ciudad_referencia": "OFF COAST OF CHIAPAS, MEXICO",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261219_0000186",
+    "fecha_primera_recepcion": "2026-12-19T16:02:20.884685+00:00",
+    "fecha_ultima_observacion": "2026-12-19T16:02:20.884685+00:00"
+  },
+  "USGS:aka2026zbjomx": {
+    "id": "aka2026zbjomx",
+    "fecha_hora_utc": "2026-12-19T15:56:20.596000+00:00",
+    "magnitud": 2.5,
+    "profundidad_km": 127.7,
+    "latitud": 59.78,
+    "longitud": -153.165,
+    "pais": "",
+    "ciudad_referencia": "52 km E of Pedro Bay, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zbjomx",
+    "fecha_primera_recepcion": "2026-12-19T16:02:20.884685+00:00",
+    "fecha_ultima_observacion": "2026-12-19T16:02:20.884685+00:00"
   }
 }
