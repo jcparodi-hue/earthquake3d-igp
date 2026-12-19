@@ -147739,7 +147739,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-871",
     "fecha_primera_recepcion": "2026-12-19T06:02:06.838357+00:00",
-    "fecha_ultima_observacion": "2026-12-19T10:07:08.203336+00:00"
+    "fecha_ultima_observacion": "2026-12-19T10:12:38.756426+00:00"
   },
   "EMSC:20261219_0000068": {
     "id": "20261219_0000068",
@@ -148048,5 +148048,33 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714150352",
     "fecha_primera_recepcion": "2026-12-19T09:26:31.947583+00:00",
     "fecha_ultima_observacion": "2026-12-19T10:07:08.203336+00:00"
+  },
+  "EMSC:20261219_0000119": {
+    "id": "20261219_0000119",
+    "fecha_hora_utc": "2026-12-19T10:03:23+00:00",
+    "magnitud": 3.6,
+    "profundidad_km": 10.0,
+    "latitud": 4.65,
+    "longitud": 96.4,
+    "pais": "",
+    "ciudad_referencia": "NORTHERN SUMATRA, INDONESIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261219_0000119",
+    "fecha_primera_recepcion": "2026-12-19T10:12:38.756426+00:00",
+    "fecha_ultima_observacion": "2026-12-19T10:12:38.756426+00:00"
+  },
+  "USGS:aka2026zaxzox": {
+    "id": "aka2026zaxzox",
+    "fecha_hora_utc": "2026-12-19T10:08:23.702000+00:00",
+    "magnitud": 2.5,
+    "profundidad_km": 14.7,
+    "latitud": 59.61,
+    "longitud": -139.348,
+    "pais": "",
+    "ciudad_referencia": "22 km ENE of Yakutat, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zaxzox",
+    "fecha_primera_recepcion": "2026-12-19T10:12:38.756426+00:00",
+    "fecha_ultima_observacion": "2026-12-19T10:12:38.756426+00:00"
   }
 }
