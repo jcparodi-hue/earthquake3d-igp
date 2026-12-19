@@ -147739,7 +147739,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-871",
     "fecha_primera_recepcion": "2026-12-19T06:02:06.838357+00:00",
-    "fecha_ultima_observacion": "2026-12-19T10:33:05.109967+00:00"
+    "fecha_ultima_observacion": "2026-12-19T10:37:31.732944+00:00"
   },
   "EMSC:20261219_0000068": {
     "id": "20261219_0000068",
@@ -148104,5 +148104,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261219_0000123",
     "fecha_primera_recepcion": "2026-12-19T10:33:05.109967+00:00",
     "fecha_ultima_observacion": "2026-12-19T10:33:05.109967+00:00"
+  },
+  "EMSC:20261219_0000126": {
+    "id": "20261219_0000126",
+    "fecha_hora_utc": "2026-12-19T10:34:09.090000+00:00",
+    "magnitud": 3.6,
+    "profundidad_km": 10.2,
+    "latitud": 34.2978,
+    "longitud": -118.6872,
+    "pais": "",
+    "ciudad_referencia": "GREATER LOS ANGELES AREA, CALIF.",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261219_0000126",
+    "fecha_primera_recepcion": "2026-12-19T10:37:31.732944+00:00",
+    "fecha_ultima_observacion": "2026-12-19T10:37:31.732944+00:00"
+  },
+  "USGS:ci41592192": {
+    "id": "ci41592192",
+    "fecha_hora_utc": "2026-12-19T10:34:09.090000+00:00",
+    "magnitud": 3.57,
+    "profundidad_km": 10.15,
+    "latitud": 34.29783,
+    "longitud": -118.68716,
+    "pais": "",
+    "ciudad_referencia": "6 km ENE of Simi Valley, CA",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592192",
+    "fecha_primera_recepcion": "2026-12-19T10:37:31.732944+00:00",
+    "fecha_ultima_observacion": "2026-12-19T10:37:31.732944+00:00"
   }
 }
