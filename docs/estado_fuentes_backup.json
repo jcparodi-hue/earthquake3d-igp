@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-19T09:06:31.745309+00:00",
+  "actualizado_utc": "2026-12-19T09:12:38.440099+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 181,
   "actualizacion_minutos": 5,
   "igp": 181,
-  "emsc": 2017,
-  "usgs": 639,
-  "duplicados_eliminados": 489,
-  "eventos_publicados": 2348,
-  "evento_mas_reciente_utc": "2026-12-19T09:04:16.774000+00:00",
+  "emsc": 2015,
+  "usgs": 636,
+  "duplicados_eliminados": 487,
+  "eventos_publicados": 2345,
+  "evento_mas_reciente_utc": "2026-12-19T09:04:16.617000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 18,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-19T05:50:02+00:00",
-      "antiguedad_evento_mas_reciente_min": 196.5
+      "antiguedad_evento_mas_reciente_min": 202.6
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2017,
-      "eventos_recibidos": 2019,
+      "eventos_validos": 2015,
+      "eventos_recibidos": 2017,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-19T08:52:46+00:00",
-      "antiguedad_evento_mas_reciente_min": 13.8
+      "antiguedad_evento_mas_reciente_min": 19.9
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 639,
-      "eventos_recibidos": 641,
+      "eventos_validos": 636,
+      "eventos_recibidos": 638,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-19T09:04:16.774000+00:00",
-      "antiguedad_evento_mas_reciente_min": 2.2
+      "evento_mas_reciente_utc": "2026-12-19T09:04:16.617000+00:00",
+      "antiguedad_evento_mas_reciente_min": 8.4
     }
   },
   "ultimo_evento": {
@@ -66,11 +66,11 @@
     },
     "usgs": {
       "id": "aka2026zavvyw",
-      "fecha_hora_utc": "2026-12-19T09:04:16.774000+00:00",
-      "magnitud": 2.6,
-      "profundidad_km": 83.2,
-      "latitud": 56.837,
-      "longitud": -157.41,
+      "fecha_hora_utc": "2026-12-19T09:04:16.617000+00:00",
+      "magnitud": 2.9,
+      "profundidad_km": 85.0,
+      "latitud": 56.834,
+      "longitud": -157.404,
       "pais": "",
       "ciudad_referencia": "75 km S of Ugashik, Alaska",
       "fuente": "USGS",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-19T09:06:31.745309+00:00"
+    "hora_consulta_utc": "2026-12-19T09:12:38.440099+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-19T09:06:31.745309+00:00",
-  "combined_after_dedup": 2348
+  "updated_utc": "2026-12-19T09:12:38.440099+00:00",
+  "combined_after_dedup": 2345
 }
