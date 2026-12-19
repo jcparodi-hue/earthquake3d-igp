@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-19T16:22:13.317596+00:00",
+  "actualizado_utc": "2026-12-19T16:27:06.464537+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 181,
   "actualizacion_minutos": 5,
   "igp": 181,
   "emsc": 2009,
-  "usgs": 631,
-  "duplicados_eliminados": 482,
+  "usgs": 632,
+  "duplicados_eliminados": 483,
   "eventos_publicados": 2339,
-  "evento_mas_reciente_utc": "2026-12-19T16:15:22+00:00",
+  "evento_mas_reciente_utc": "2026-12-19T16:23:17.540000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 18,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-19T05:50:02+00:00",
-      "antiguedad_evento_mas_reciente_min": 632.2
+      "antiguedad_evento_mas_reciente_min": 637.1
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,17 +26,17 @@
       "eventos_validos": 2009,
       "eventos_recibidos": 2011,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-19T16:15:22+00:00",
-      "antiguedad_evento_mas_reciente_min": 6.9
+      "evento_mas_reciente_utc": "2026-12-19T16:23:17.540000+00:00",
+      "antiguedad_evento_mas_reciente_min": 3.8
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 631,
-      "eventos_recibidos": 633,
+      "eventos_validos": 632,
+      "eventos_recibidos": 634,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-19T15:56:20.596000+00:00",
-      "antiguedad_evento_mas_reciente_min": 25.9
+      "evento_mas_reciente_utc": "2026-12-19T16:23:17.540000+00:00",
+      "antiguedad_evento_mas_reciente_min": 3.8
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-871"
     },
     "emsc": {
-      "id": "20261219_0000189",
-      "fecha_hora_utc": "2026-12-19T16:15:22+00:00",
-      "magnitud": 3.2,
-      "profundidad_km": 10.0,
-      "latitud": 31.2944,
-      "longitud": 77.8859,
+      "id": "20261219_0000191",
+      "fecha_hora_utc": "2026-12-19T16:23:17.540000+00:00",
+      "magnitud": 3.9,
+      "profundidad_km": 6.3,
+      "latitud": 35.8408,
+      "longitud": -120.3915,
       "pais": "",
-      "ciudad_referencia": "HIMACHAL PRADESH, INDIA",
+      "ciudad_referencia": "CENTRAL CALIFORNIA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261219_0000189"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261219_0000191"
     },
     "usgs": {
-      "id": "aka2026zbjomx",
-      "fecha_hora_utc": "2026-12-19T15:56:20.596000+00:00",
-      "magnitud": 2.5,
-      "profundidad_km": 127.7,
-      "latitud": 59.78,
-      "longitud": -153.165,
+      "id": "nc75480661",
+      "fecha_hora_utc": "2026-12-19T16:23:17.540000+00:00",
+      "magnitud": 3.93,
+      "profundidad_km": 6.26000022888184,
+      "latitud": 35.8408317565918,
+      "longitud": -120.391502380371,
       "pais": "",
-      "ciudad_referencia": "52 km E of Pedro Bay, Alaska",
+      "ciudad_referencia": "7 km SSE of Parkfield, CA",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zbjomx"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480661"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-19T16:22:13.317596+00:00"
+    "hora_consulta_utc": "2026-12-19T16:27:06.464537+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-19T16:22:13.317596+00:00",
+  "updated_utc": "2026-12-19T16:27:06.464537+00:00",
   "combined_after_dedup": 2339
 }

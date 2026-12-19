@@ -147739,7 +147739,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-871",
     "fecha_primera_recepcion": "2026-12-19T06:02:06.838357+00:00",
-    "fecha_ultima_observacion": "2026-12-19T16:22:13.317596+00:00"
+    "fecha_ultima_observacion": "2026-12-19T16:27:06.464537+00:00"
   },
   "EMSC:20261219_0000068": {
     "id": "20261219_0000068",
@@ -148496,5 +148496,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261219_0000189",
     "fecha_primera_recepcion": "2026-12-19T16:22:13.317596+00:00",
     "fecha_ultima_observacion": "2026-12-19T16:22:13.317596+00:00"
+  },
+  "EMSC:20261219_0000191": {
+    "id": "20261219_0000191",
+    "fecha_hora_utc": "2026-12-19T16:23:17.540000+00:00",
+    "magnitud": 3.9,
+    "profundidad_km": 6.3,
+    "latitud": 35.8408,
+    "longitud": -120.3915,
+    "pais": "",
+    "ciudad_referencia": "CENTRAL CALIFORNIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261219_0000191",
+    "fecha_primera_recepcion": "2026-12-19T16:27:06.464537+00:00",
+    "fecha_ultima_observacion": "2026-12-19T16:27:06.464537+00:00"
+  },
+  "USGS:nc75480661": {
+    "id": "nc75480661",
+    "fecha_hora_utc": "2026-12-19T16:23:17.540000+00:00",
+    "magnitud": 3.93,
+    "profundidad_km": 6.26000022888184,
+    "latitud": 35.8408317565918,
+    "longitud": -120.391502380371,
+    "pais": "",
+    "ciudad_referencia": "7 km SSE of Parkfield, CA",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480661",
+    "fecha_primera_recepcion": "2026-12-19T16:27:06.464537+00:00",
+    "fecha_ultima_observacion": "2026-12-19T16:27:06.464537+00:00"
   }
 }
