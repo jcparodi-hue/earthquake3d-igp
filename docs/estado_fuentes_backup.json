@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-19T15:02:13.240173+00:00",
+  "actualizado_utc": "2026-12-19T15:06:39.586104+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 181,
   "actualizacion_minutos": 5,
   "igp": 181,
   "emsc": 2017,
-  "usgs": 633,
-  "duplicados_eliminados": 484,
+  "usgs": 634,
+  "duplicados_eliminados": 485,
   "eventos_publicados": 2347,
-  "evento_mas_reciente_utc": "2026-12-19T14:57:54+00:00",
+  "evento_mas_reciente_utc": "2026-12-19T14:57:55+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 18,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-19T05:50:02+00:00",
-      "antiguedad_evento_mas_reciente_min": 552.2
+      "antiguedad_evento_mas_reciente_min": 556.6
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,17 +26,17 @@
       "eventos_validos": 2017,
       "eventos_recibidos": 2019,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-19T14:57:54+00:00",
-      "antiguedad_evento_mas_reciente_min": 4.3
+      "evento_mas_reciente_utc": "2026-12-19T14:57:55+00:00",
+      "antiguedad_evento_mas_reciente_min": 8.7
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 633,
-      "eventos_recibidos": 635,
+      "eventos_validos": 634,
+      "eventos_recibidos": 636,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-19T14:43:33.467000+00:00",
-      "antiguedad_evento_mas_reciente_min": 18.7
+      "antiguedad_evento_mas_reciente_min": 23.1
     }
   },
   "ultimo_evento": {
@@ -54,11 +54,11 @@
     },
     "emsc": {
       "id": "20261219_0000181",
-      "fecha_hora_utc": "2026-12-19T14:57:54+00:00",
-      "magnitud": 3.8,
-      "profundidad_km": 5.0,
-      "latitud": -32.29,
-      "longitud": -71.73,
+      "fecha_hora_utc": "2026-12-19T14:57:55+00:00",
+      "magnitud": 3.7,
+      "profundidad_km": 37.1,
+      "latitud": -32.24,
+      "longitud": -71.61,
       "pais": "",
       "ciudad_referencia": "OFFSHORE VALPARAISO, CHILE",
       "fuente": "EMSC",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-19T15:02:13.240173+00:00"
+    "hora_consulta_utc": "2026-12-19T15:06:39.586104+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-19T15:02:13.240173+00:00",
+  "updated_utc": "2026-12-19T15:06:39.586104+00:00",
   "combined_after_dedup": 2347
 }
