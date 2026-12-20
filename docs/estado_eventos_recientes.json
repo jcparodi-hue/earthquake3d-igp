@@ -149783,7 +149783,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-872",
     "fecha_primera_recepcion": "2026-12-20T06:52:41.245987+00:00",
-    "fecha_ultima_observacion": "2026-12-20T08:32:41.521240+00:00"
+    "fecha_ultima_observacion": "2026-12-20T08:37:07.673103+00:00"
   },
   "EMSC:20261220_0000185": {
     "id": "20261220_0000185",
@@ -149910,5 +149910,33 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e2",
     "fecha_primera_recepcion": "2026-12-20T08:22:04.283550+00:00",
     "fecha_ultima_observacion": "2026-12-20T08:32:41.521240+00:00"
+  },
+  "EMSC:20261220_0000212": {
+    "id": "20261220_0000212",
+    "fecha_hora_utc": "2026-12-20T08:16:55.179000+00:00",
+    "magnitud": 4.9,
+    "profundidad_km": 35.0,
+    "latitud": 0.5122,
+    "longitud": 126.098,
+    "pais": "",
+    "ciudad_referencia": "MOLUCCA SEA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261220_0000212",
+    "fecha_primera_recepcion": "2026-12-20T08:37:07.673103+00:00",
+    "fecha_ultima_observacion": "2026-12-20T08:37:07.673103+00:00"
+  },
+  "USGS:us7000u7e5": {
+    "id": "us7000u7e5",
+    "fecha_hora_utc": "2026-12-20T08:16:55.179000+00:00",
+    "magnitud": 4.9,
+    "profundidad_km": 35.0,
+    "latitud": 0.5122,
+    "longitud": 126.098,
+    "pais": "",
+    "ciudad_referencia": "146 km WSW of Ternate, Indonesia",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e5",
+    "fecha_primera_recepcion": "2026-12-20T08:37:07.673103+00:00",
+    "fecha_ultima_observacion": "2026-12-20T08:37:07.673103+00:00"
   }
 }

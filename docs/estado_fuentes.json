@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-20T08:32:41.521240+00:00",
+  "actualizado_utc": "2026-12-20T08:37:07.673103+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 182,
   "actualizacion_minutos": 5,
   "igp": 182,
   "emsc": 2005,
-  "usgs": 614,
-  "duplicados_eliminados": 477,
+  "usgs": 615,
+  "duplicados_eliminados": 478,
   "eventos_publicados": 2324,
-  "evento_mas_reciente_utc": "2026-12-20T08:16:00+00:00",
+  "evento_mas_reciente_utc": "2026-12-20T08:16:55.179000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 18,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-20T01:54:27+00:00",
-      "antiguedad_evento_mas_reciente_min": 398.2
+      "antiguedad_evento_mas_reciente_min": 402.7
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,17 +26,17 @@
       "eventos_validos": 2005,
       "eventos_recibidos": 2007,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-20T08:16:00+00:00",
-      "antiguedad_evento_mas_reciente_min": 16.7
+      "evento_mas_reciente_utc": "2026-12-20T08:16:55.179000+00:00",
+      "antiguedad_evento_mas_reciente_min": 20.2
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 614,
-      "eventos_recibidos": 616,
+      "eventos_validos": 615,
+      "eventos_recibidos": 617,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-20T08:01:10.839000+00:00",
-      "antiguedad_evento_mas_reciente_min": 31.5
+      "evento_mas_reciente_utc": "2026-12-20T08:16:55.179000+00:00",
+      "antiguedad_evento_mas_reciente_min": 20.2
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-872"
     },
     "emsc": {
-      "id": "20261220_0000211",
-      "fecha_hora_utc": "2026-12-20T08:16:00+00:00",
-      "magnitud": 2.8,
-      "profundidad_km": 20.0,
-      "latitud": 10.7044,
-      "longitud": -85.2175,
+      "id": "20261220_0000212",
+      "fecha_hora_utc": "2026-12-20T08:16:55.179000+00:00",
+      "magnitud": 4.9,
+      "profundidad_km": 35.0,
+      "latitud": 0.5122,
+      "longitud": 126.098,
       "pais": "",
-      "ciudad_referencia": "COSTA RICA",
+      "ciudad_referencia": "MOLUCCA SEA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261220_0000211"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261220_0000212"
     },
     "usgs": {
-      "id": "us7000u7e2",
-      "fecha_hora_utc": "2026-12-20T08:01:10.839000+00:00",
+      "id": "us7000u7e5",
+      "fecha_hora_utc": "2026-12-20T08:16:55.179000+00:00",
       "magnitud": 4.9,
-      "profundidad_km": 10.0,
-      "latitud": -36.1957,
-      "longitud": -100.3591,
+      "profundidad_km": 35.0,
+      "latitud": 0.5122,
+      "longitud": 126.098,
       "pais": "",
-      "ciudad_referencia": "southeast of Easter Island",
+      "ciudad_referencia": "146 km WSW of Ternate, Indonesia",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e2"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e5"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-20T08:32:41.521240+00:00"
+    "hora_consulta_utc": "2026-12-20T08:37:07.673103+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-20T08:32:41.521240+00:00",
+  "updated_utc": "2026-12-20T08:37:07.673103+00:00",
   "combined_after_dedup": 2324
 }
