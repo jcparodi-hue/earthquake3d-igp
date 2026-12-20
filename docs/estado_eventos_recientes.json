@@ -149783,7 +149783,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-872",
     "fecha_primera_recepcion": "2026-12-20T06:52:41.245987+00:00",
-    "fecha_ultima_observacion": "2026-12-20T08:16:39.203974+00:00"
+    "fecha_ultima_observacion": "2026-12-20T08:22:04.283550+00:00"
   },
   "EMSC:20261220_0000185": {
     "id": "20261220_0000185",
@@ -149882,5 +149882,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261220_0000210",
     "fecha_primera_recepcion": "2026-12-20T08:16:39.203974+00:00",
     "fecha_ultima_observacion": "2026-12-20T08:16:39.203974+00:00"
+  },
+  "EMSC:20261220_0000211": {
+    "id": "20261220_0000211",
+    "fecha_hora_utc": "2026-12-20T08:16:00+00:00",
+    "magnitud": 2.8,
+    "profundidad_km": 20.0,
+    "latitud": 10.7044,
+    "longitud": -85.2175,
+    "pais": "",
+    "ciudad_referencia": "COSTA RICA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261220_0000211",
+    "fecha_primera_recepcion": "2026-12-20T08:22:04.283550+00:00",
+    "fecha_ultima_observacion": "2026-12-20T08:22:04.283550+00:00"
+  },
+  "USGS:us7000u7e2": {
+    "id": "us7000u7e2",
+    "fecha_hora_utc": "2026-12-20T08:01:10.839000+00:00",
+    "magnitud": 4.9,
+    "profundidad_km": 10.0,
+    "latitud": -36.1957,
+    "longitud": -100.3591,
+    "pais": "",
+    "ciudad_referencia": "southeast of Easter Island",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e2",
+    "fecha_primera_recepcion": "2026-12-20T08:22:04.283550+00:00",
+    "fecha_ultima_observacion": "2026-12-20T08:22:04.283550+00:00"
   }
 }
