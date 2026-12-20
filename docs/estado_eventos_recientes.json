@@ -149783,7 +149783,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-872",
     "fecha_primera_recepcion": "2026-12-20T06:52:41.245987+00:00",
-    "fecha_ultima_observacion": "2026-12-20T09:36:33.979747+00:00"
+    "fecha_ultima_observacion": "2026-12-20T09:42:39.021470+00:00"
   },
   "EMSC:20261220_0000185": {
     "id": "20261220_0000185",
@@ -150022,5 +150022,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261220_0000227",
     "fecha_primera_recepcion": "2026-12-20T09:32:49.647683+00:00",
     "fecha_ultima_observacion": "2026-12-20T09:36:33.979747+00:00"
+  },
+  "EMSC:20261220_0000232": {
+    "id": "20261220_0000232",
+    "fecha_hora_utc": "2026-12-20T09:38:49+00:00",
+    "magnitud": 3.8,
+    "profundidad_km": 19.6,
+    "latitud": -28.2,
+    "longitud": -71.34,
+    "pais": "",
+    "ciudad_referencia": "OFFSHORE ATACAMA, CHILE",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261220_0000232",
+    "fecha_primera_recepcion": "2026-12-20T09:42:39.021470+00:00",
+    "fecha_ultima_observacion": "2026-12-20T09:42:39.021470+00:00"
+  },
+  "USGS:aka2026zcsyjg": {
+    "id": "aka2026zcsyjg",
+    "fecha_hora_utc": "2026-12-20T09:36:24.378000+00:00",
+    "magnitud": 3.5,
+    "profundidad_km": 5.0,
+    "latitud": 69.537,
+    "longitud": -144.214,
+    "pais": "",
+    "ciudad_referencia": "70 km SSW of Kaktovik, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zcsyjg",
+    "fecha_primera_recepcion": "2026-12-20T09:42:39.021470+00:00",
+    "fecha_ultima_observacion": "2026-12-20T09:42:39.021470+00:00"
   }
 }
