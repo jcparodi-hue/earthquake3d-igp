@@ -147739,7 +147739,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-871",
     "fecha_primera_recepcion": "2026-12-19T06:02:06.838357+00:00",
-    "fecha_ultima_observacion": "2026-12-20T05:17:41.925430+00:00"
+    "fecha_ultima_observacion": "2026-12-20T05:22:10.957262+00:00"
   },
   "EMSC:20261219_0000068": {
     "id": "20261219_0000068",
@@ -149658,5 +149658,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261220_0000156",
     "fecha_primera_recepcion": "2026-12-20T05:02:42.837475+00:00",
     "fecha_ultima_observacion": "2026-12-20T05:17:41.925430+00:00"
+  },
+  "EMSC:20261220_0000166": {
+    "id": "20261220_0000166",
+    "fecha_hora_utc": "2026-12-20T05:09:13+00:00",
+    "magnitud": 2.9,
+    "profundidad_km": 234.7,
+    "latitud": -23.12,
+    "longitud": -67.14,
+    "pais": "",
+    "ciudad_referencia": "ANTOFAGASTA, CHILE",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261220_0000166",
+    "fecha_primera_recepcion": "2026-12-20T05:22:10.957262+00:00",
+    "fecha_ultima_observacion": "2026-12-20T05:22:10.957262+00:00"
+  },
+  "USGS:us7000u7df": {
+    "id": "us7000u7df",
+    "fecha_hora_utc": "2026-12-20T04:49:09.350000+00:00",
+    "magnitud": 4.6,
+    "profundidad_km": 73.315,
+    "latitud": -5.3676,
+    "longitud": 130.3766,
+    "pais": "",
+    "ciudad_referencia": "264 km W of Tual, Indonesia",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7df",
+    "fecha_primera_recepcion": "2026-12-20T05:22:10.957262+00:00",
+    "fecha_ultima_observacion": "2026-12-20T05:22:10.957262+00:00"
   }
 }
