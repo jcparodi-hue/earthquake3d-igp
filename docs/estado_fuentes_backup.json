@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-20T07:07:36.618347+00:00",
+  "actualizado_utc": "2026-12-20T07:11:42.169812+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 182,
   "actualizacion_minutos": 5,
   "igp": 182,
-  "emsc": 2018,
-  "usgs": 615,
-  "duplicados_eliminados": 479,
-  "eventos_publicados": 2336,
-  "evento_mas_reciente_utc": "2026-12-20T06:52:10+00:00",
+  "emsc": 2020,
+  "usgs": 616,
+  "duplicados_eliminados": 480,
+  "eventos_publicados": 2338,
+  "evento_mas_reciente_utc": "2026-12-20T06:57:56.930000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 19,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-20T01:54:27+00:00",
-      "antiguedad_evento_mas_reciente_min": 313.2
+      "antiguedad_evento_mas_reciente_min": 317.3
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2018,
-      "eventos_recibidos": 2020,
+      "eventos_validos": 2020,
+      "eventos_recibidos": 2022,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-20T06:52:10+00:00",
-      "antiguedad_evento_mas_reciente_min": 15.4
+      "evento_mas_reciente_utc": "2026-12-20T06:57:56.930000+00:00",
+      "antiguedad_evento_mas_reciente_min": 13.8
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 615,
-      "eventos_recibidos": 617,
+      "eventos_validos": 616,
+      "eventos_recibidos": 618,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-20T05:48:14.452000+00:00",
-      "antiguedad_evento_mas_reciente_min": 79.4
+      "evento_mas_reciente_utc": "2026-12-20T06:57:56.930000+00:00",
+      "antiguedad_evento_mas_reciente_min": 13.8
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-872"
     },
     "emsc": {
-      "id": "20261220_0000192",
-      "fecha_hora_utc": "2026-12-20T06:52:10+00:00",
-      "magnitud": 2.6,
-      "profundidad_km": 116.7,
-      "latitud": -21.13,
-      "longitud": -69.01,
+      "id": "20261220_0000193",
+      "fecha_hora_utc": "2026-12-20T06:57:56.930000+00:00",
+      "magnitud": 4.3,
+      "profundidad_km": 10.0,
+      "latitud": 43.3418,
+      "longitud": -126.683,
       "pais": "",
-      "ciudad_referencia": "TARAPACA, CHILE",
+      "ciudad_referencia": "OFF COAST OF OREGON",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261220_0000192"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261220_0000193"
     },
     "usgs": {
-      "id": "us7000u7dn",
-      "fecha_hora_utc": "2026-12-20T05:48:14.452000+00:00",
-      "magnitud": 4.9,
-      "profundidad_km": 123.393,
-      "latitud": 12.4815,
-      "longitud": -87.1141,
+      "id": "us7000u7ds",
+      "fecha_hora_utc": "2026-12-20T06:57:56.930000+00:00",
+      "magnitud": 4.3,
+      "profundidad_km": 10.0,
+      "latitud": 43.3418,
+      "longitud": -126.683,
       "pais": "",
-      "ciudad_referencia": "6 km E of Corinto, Nicaragua",
+      "ciudad_referencia": "186 km W of Bandon, Oregon",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7dn"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ds"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-20T07:07:36.618347+00:00"
+    "hora_consulta_utc": "2026-12-20T07:11:42.169812+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-20T07:07:36.618347+00:00",
-  "combined_after_dedup": 2336
+  "updated_utc": "2026-12-20T07:11:42.169812+00:00",
+  "combined_after_dedup": 2338
 }
