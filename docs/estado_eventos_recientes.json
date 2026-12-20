@@ -147739,7 +147739,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-871",
     "fecha_primera_recepcion": "2026-12-19T06:02:06.838357+00:00",
-    "fecha_ultima_observacion": "2026-12-20T04:27:11.698352+00:00"
+    "fecha_ultima_observacion": "2026-12-20T04:32:14.456521+00:00"
   },
   "EMSC:20261219_0000068": {
     "id": "20261219_0000068",
@@ -149629,6 +149629,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261220_0000139",
     "fecha_primera_recepcion": "2026-12-20T04:22:33.400440+00:00",
-    "fecha_ultima_observacion": "2026-12-20T04:27:11.698352+00:00"
+    "fecha_ultima_observacion": "2026-12-20T04:32:14.456521+00:00"
+  },
+  "USGS:us7000u7db": {
+    "id": "us7000u7db",
+    "fecha_hora_utc": "2026-12-20T04:03:16.056000+00:00",
+    "magnitud": 4.7,
+    "profundidad_km": 10.0,
+    "latitud": -31.17,
+    "longitud": 58.5184,
+    "pais": "",
+    "ciudad_referencia": "Southwest Indian Ridge",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7db",
+    "fecha_primera_recepcion": "2026-12-20T04:32:14.456521+00:00",
+    "fecha_ultima_observacion": "2026-12-20T04:32:14.456521+00:00"
   }
 }
