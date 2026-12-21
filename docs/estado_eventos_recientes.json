@@ -152681,7 +152681,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-874",
     "fecha_primera_recepcion": "2026-12-21T20:02:23.588268+00:00",
-    "fecha_ultima_observacion": "2026-12-21T22:02:25.754123+00:00"
+    "fecha_ultima_observacion": "2026-12-21T22:07:48.752711+00:00"
   },
   "EMSC:20261221_0000379": {
     "id": "20261221_0000379",
@@ -152863,6 +152863,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261221_0000421",
     "fecha_primera_recepcion": "2026-12-21T21:57:49.319116+00:00",
-    "fecha_ultima_observacion": "2026-12-21T22:02:25.754123+00:00"
+    "fecha_ultima_observacion": "2026-12-21T22:07:48.752711+00:00"
+  },
+  "USGS:aka2026zfmdmd": {
+    "id": "aka2026zfmdmd",
+    "fecha_hora_utc": "2026-12-21T21:11:18.666000+00:00",
+    "magnitud": 3.7,
+    "profundidad_km": 12.9,
+    "latitud": 51.443,
+    "longitud": -174.948,
+    "pais": "",
+    "ciudad_referencia": "98 km SSW of Atka, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfmdmd",
+    "fecha_primera_recepcion": "2026-12-21T22:07:48.752711+00:00",
+    "fecha_ultima_observacion": "2026-12-21T22:07:48.752711+00:00"
   }
 }
