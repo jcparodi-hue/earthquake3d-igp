@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-21T19:16:44.759485+00:00",
+  "actualizado_utc": "2026-12-21T19:22:51.963304+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 183,
   "actualizacion_minutos": 5,
   "igp": 183,
-  "emsc": 2003,
-  "usgs": 639,
-  "duplicados_eliminados": 483,
-  "eventos_publicados": 2342,
-  "evento_mas_reciente_utc": "2026-12-21T18:57:21.980000+00:00",
+  "emsc": 2005,
+  "usgs": 642,
+  "duplicados_eliminados": 485,
+  "eventos_publicados": 2345,
+  "evento_mas_reciente_utc": "2026-12-21T19:17:39+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 15,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-21T01:46:13+00:00",
-      "antiguedad_evento_mas_reciente_min": 1050.5
+      "antiguedad_evento_mas_reciente_min": 1056.6
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2003,
-      "eventos_recibidos": 2004,
+      "eventos_validos": 2005,
+      "eventos_recibidos": 2006,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-21T18:57:21.980000+00:00",
-      "antiguedad_evento_mas_reciente_min": 19.4
+      "evento_mas_reciente_utc": "2026-12-21T19:17:39+00:00",
+      "antiguedad_evento_mas_reciente_min": 5.2
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 639,
-      "eventos_recibidos": 640,
+      "eventos_validos": 642,
+      "eventos_recibidos": 643,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-21T18:18:45.994000+00:00",
-      "antiguedad_evento_mas_reciente_min": 58.0
+      "evento_mas_reciente_utc": "2026-12-21T18:55:31.717000+00:00",
+      "antiguedad_evento_mas_reciente_min": 27.3
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-873"
     },
     "emsc": {
-      "id": "20261221_0000355",
-      "fecha_hora_utc": "2026-12-21T18:57:21.980000+00:00",
-      "magnitud": 2.5,
-      "profundidad_km": 8.8,
-      "latitud": 38.9427,
-      "longitud": 43.7088,
+      "id": "20261221_0000359",
+      "fecha_hora_utc": "2026-12-21T19:17:39+00:00",
+      "magnitud": 4.1,
+      "profundidad_km": 6.0,
+      "latitud": 11.6274,
+      "longitud": -88.0473,
       "pais": "",
-      "ciudad_referencia": "EASTERN TURKEY",
+      "ciudad_referencia": "OFF COAST OF CENTRAL AMERICA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261221_0000355"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261221_0000359"
     },
     "usgs": {
-      "id": "aka2026zfgjvw",
-      "fecha_hora_utc": "2026-12-21T18:18:45.994000+00:00",
-      "magnitud": 3.3,
-      "profundidad_km": 23.0,
-      "latitud": 56.55,
-      "longitud": -156.43,
+      "id": "us7000u7pn",
+      "fecha_hora_utc": "2026-12-21T18:55:31.717000+00:00",
+      "magnitud": 5.1,
+      "profundidad_km": 54.115,
+      "latitud": 29.1149,
+      "longitud": 141.4622,
       "pais": "",
-      "ciudad_referencia": "122 km SSE of Ugashik, Alaska",
+      "ciudad_referencia": "Izu Islands, Japan region",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfgjvw"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7pn"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-21T19:16:44.759485+00:00"
+    "hora_consulta_utc": "2026-12-21T19:22:51.963304+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-21T19:16:44.759485+00:00",
-  "combined_after_dedup": 2342
+  "updated_utc": "2026-12-21T19:22:51.963304+00:00",
+  "combined_after_dedup": 2345
 }
