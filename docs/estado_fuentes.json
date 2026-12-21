@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-21T05:01:50.932458+00:00",
+  "actualizado_utc": "2026-12-21T05:07:45.157180+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 183,
   "actualizacion_minutos": 5,
   "igp": 183,
-  "emsc": 2003,
-  "usgs": 622,
+  "emsc": 2001,
+  "usgs": 624,
   "duplicados_eliminados": 483,
   "eventos_publicados": 2325,
-  "evento_mas_reciente_utc": "2026-12-21T04:56:37+00:00",
+  "evento_mas_reciente_utc": "2026-12-21T05:04:33.077000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 15,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-21T01:46:13+00:00",
-      "antiguedad_evento_mas_reciente_min": 195.6
+      "antiguedad_evento_mas_reciente_min": 201.5
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2003,
-      "eventos_recibidos": 2005,
+      "eventos_validos": 2001,
+      "eventos_recibidos": 2003,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-21T04:56:37+00:00",
-      "antiguedad_evento_mas_reciente_min": 5.2
+      "antiguedad_evento_mas_reciente_min": 11.1
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 622,
-      "eventos_recibidos": 624,
+      "eventos_validos": 624,
+      "eventos_recibidos": 626,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-21T04:08:12.710000+00:00",
-      "antiguedad_evento_mas_reciente_min": 53.6
+      "evento_mas_reciente_utc": "2026-12-21T05:04:33.077000+00:00",
+      "antiguedad_evento_mas_reciente_min": 3.2
     }
   },
   "ultimo_evento": {
@@ -65,24 +65,24 @@
       "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261221_0000082"
     },
     "usgs": {
-      "id": "us7000u7iy",
-      "fecha_hora_utc": "2026-12-21T04:08:12.710000+00:00",
-      "magnitud": 4.2,
-      "profundidad_km": 119.902,
-      "latitud": -15.9571,
-      "longitud": -71.9557,
+      "id": "aka2026zefxfz",
+      "fecha_hora_utc": "2026-12-21T05:04:33.077000+00:00",
+      "magnitud": 2.5,
+      "profundidad_km": 44.1,
+      "latitud": 62.201,
+      "longitud": -149.449,
       "pais": "",
-      "ciudad_referencia": "8 km NE of Lluta, Peru",
+      "ciudad_referencia": "21 km ENE of Susitna North, Alaska",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7iy"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zefxfz"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-21T05:01:50.932458+00:00"
+    "hora_consulta_utc": "2026-12-21T05:07:45.157180+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-21T05:01:50.932458+00:00",
+  "updated_utc": "2026-12-21T05:07:45.157180+00:00",
   "combined_after_dedup": 2325
 }
