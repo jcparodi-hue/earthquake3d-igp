@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-21T09:58:11.149360+00:00",
+  "actualizado_utc": "2026-12-21T10:03:02.102095+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 183,
   "actualizacion_minutos": 5,
@@ -9,7 +9,7 @@
   "usgs": 621,
   "duplicados_eliminados": 479,
   "eventos_publicados": 2308,
-  "evento_mas_reciente_utc": "2026-12-21T09:39:37+00:00",
+  "evento_mas_reciente_utc": "2026-12-21T09:54:04.543652+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 15,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-21T01:46:13+00:00",
-      "antiguedad_evento_mas_reciente_min": 492.0
+      "antiguedad_evento_mas_reciente_min": 496.8
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,8 +26,8 @@
       "eventos_validos": 1983,
       "eventos_recibidos": 1985,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-21T09:39:37+00:00",
-      "antiguedad_evento_mas_reciente_min": 18.6
+      "evento_mas_reciente_utc": "2026-12-21T09:54:04.543652+00:00",
+      "antiguedad_evento_mas_reciente_min": 9.0
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 623,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-21T08:16:51.392000+00:00",
-      "antiguedad_evento_mas_reciente_min": 101.3
+      "antiguedad_evento_mas_reciente_min": 106.2
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-873"
     },
     "emsc": {
-      "id": "20261221_0000164",
-      "fecha_hora_utc": "2026-12-21T09:39:37+00:00",
-      "magnitud": 3.2,
-      "profundidad_km": 125.0,
-      "latitud": 10.703,
-      "longitud": -84.948,
+      "id": "20261221_0000171",
+      "fecha_hora_utc": "2026-12-21T09:54:04.543652+00:00",
+      "magnitud": 3.4,
+      "profundidad_km": 12.0,
+      "latitud": -36.5646,
+      "longitud": 179.9998,
       "pais": "",
-      "ciudad_referencia": "COSTA RICA",
+      "ciudad_referencia": "OFF E. COAST OF N. ISLAND, N.Z.",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261221_0000164"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261221_0000171"
     },
     "usgs": {
       "id": "aka2026zemhzn",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-21T09:58:11.149360+00:00"
+    "hora_consulta_utc": "2026-12-21T10:03:02.102095+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-21T09:58:11.149360+00:00",
+  "updated_utc": "2026-12-21T10:03:02.102095+00:00",
   "combined_after_dedup": 2308
 }
