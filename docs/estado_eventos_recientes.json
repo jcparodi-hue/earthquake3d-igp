@@ -152639,7 +152639,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfirrz",
     "fecha_primera_recepcion": "2026-12-21T19:33:12.432314+00:00",
-    "fecha_ultima_observacion": "2026-12-21T20:27:22.182208+00:00"
+    "fecha_ultima_observacion": "2026-12-21T20:32:46.401956+00:00"
   },
   "EMSC:20261221_0000365": {
     "id": "20261221_0000365",
@@ -152681,7 +152681,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-874",
     "fecha_primera_recepcion": "2026-12-21T20:02:23.588268+00:00",
-    "fecha_ultima_observacion": "2026-12-21T20:27:22.182208+00:00"
+    "fecha_ultima_observacion": "2026-12-21T20:32:46.401956+00:00"
   },
   "EMSC:20261221_0000379": {
     "id": "20261221_0000379",
@@ -152710,5 +152710,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261221_0000386",
     "fecha_primera_recepcion": "2026-12-21T20:22:15.589814+00:00",
     "fecha_ultima_observacion": "2026-12-21T20:27:22.182208+00:00"
+  },
+  "EMSC:20261221_0000390": {
+    "id": "20261221_0000390",
+    "fecha_hora_utc": "2026-12-21T20:22:15.070000+00:00",
+    "magnitud": 2.7,
+    "profundidad_km": 9.9,
+    "latitud": 39.2125,
+    "longitud": 27.85,
+    "pais": "",
+    "ciudad_referencia": "WESTERN TURKEY",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261221_0000390",
+    "fecha_primera_recepcion": "2026-12-21T20:32:46.401956+00:00",
+    "fecha_ultima_observacion": "2026-12-21T20:32:46.401956+00:00"
   }
 }
