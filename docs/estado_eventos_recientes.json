@@ -151337,7 +151337,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-873",
     "fecha_primera_recepcion": "2026-12-21T03:16:41.343712+00:00",
-    "fecha_ultima_observacion": "2026-12-21T16:41:40.467790+00:00"
+    "fecha_ultima_observacion": "2026-12-21T16:47:14.330973+00:00"
   },
   "EMSC:20261221_0000050": {
     "id": "20261221_0000050",
@@ -152233,7 +152233,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zeyjbs",
     "fecha_primera_recepcion": "2026-12-21T14:22:14.555072+00:00",
-    "fecha_ultima_observacion": "2026-12-21T16:41:40.467790+00:00"
+    "fecha_ultima_observacion": "2026-12-21T16:47:14.330973+00:00"
   },
   "EMSC:20261221_0000278": {
     "id": "20261221_0000278",
@@ -152374,5 +152374,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261221_0000311",
     "fecha_primera_recepcion": "2026-12-21T16:37:11.492203+00:00",
     "fecha_ultima_observacion": "2026-12-21T16:41:40.467790+00:00"
+  },
+  "EMSC:20261221_0000316": {
+    "id": "20261221_0000316",
+    "fecha_hora_utc": "2026-12-21T16:35:00.751148+00:00",
+    "magnitud": 3.2,
+    "profundidad_km": 12.0,
+    "latitud": -47.3362,
+    "longitud": 166.049,
+    "pais": "",
+    "ciudad_referencia": "OFF W. COAST OF S. ISLAND, N.Z.",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261221_0000316",
+    "fecha_primera_recepcion": "2026-12-21T16:47:14.330973+00:00",
+    "fecha_ultima_observacion": "2026-12-21T16:47:14.330973+00:00"
   }
 }
