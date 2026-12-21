@@ -152681,7 +152681,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-874",
     "fecha_primera_recepcion": "2026-12-21T20:02:23.588268+00:00",
-    "fecha_ultima_observacion": "2026-12-21T20:47:20.806188+00:00"
+    "fecha_ultima_observacion": "2026-12-21T20:52:46.462758+00:00"
   },
   "EMSC:20261221_0000379": {
     "id": "20261221_0000379",
@@ -152752,5 +152752,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261221_0000396",
     "fecha_primera_recepcion": "2026-12-21T20:47:20.806188+00:00",
     "fecha_ultima_observacion": "2026-12-21T20:47:20.806188+00:00"
+  },
+  "EMSC:20261221_0000398": {
+    "id": "20261221_0000398",
+    "fecha_hora_utc": "2026-12-21T20:40:06+00:00",
+    "magnitud": 2.9,
+    "profundidad_km": 10.0,
+    "latitud": -7.03,
+    "longitud": 106.3,
+    "pais": "",
+    "ciudad_referencia": "JAVA, INDONESIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261221_0000398",
+    "fecha_primera_recepcion": "2026-12-21T20:52:46.462758+00:00",
+    "fecha_ultima_observacion": "2026-12-21T20:52:46.462758+00:00"
+  },
+  "USGS:aka2026zfliol": {
+    "id": "aka2026zfliol",
+    "fecha_hora_utc": "2026-12-21T20:47:05.445000+00:00",
+    "magnitud": 5.2,
+    "profundidad_km": 115.1,
+    "latitud": 52.178,
+    "longitud": -174.965,
+    "pais": "",
+    "ciudad_referencia": "52 km W of Atka, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfliol",
+    "fecha_primera_recepcion": "2026-12-21T20:52:46.462758+00:00",
+    "fecha_ultima_observacion": "2026-12-21T20:52:46.462758+00:00"
   }
 }
