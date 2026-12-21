@@ -151337,7 +151337,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-873",
     "fecha_primera_recepcion": "2026-12-21T03:16:41.343712+00:00",
-    "fecha_ultima_observacion": "2026-12-21T18:02:52.954746+00:00"
+    "fecha_ultima_observacion": "2026-12-21T18:08:16.382660+00:00"
   },
   "EMSC:20261221_0000050": {
     "id": "20261221_0000050",
@@ -152430,5 +152430,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261221_0000332",
     "fecha_primera_recepcion": "2026-12-21T17:42:23.281201+00:00",
     "fecha_ultima_observacion": "2026-12-21T18:02:52.954746+00:00"
+  },
+  "EMSC:20261221_0000338": {
+    "id": "20261221_0000338",
+    "fecha_hora_utc": "2026-12-21T17:59:17+00:00",
+    "magnitud": 3.0,
+    "profundidad_km": 29.0,
+    "latitud": -5.7,
+    "longitud": 103.75,
+    "pais": "",
+    "ciudad_referencia": "SOUTHERN SUMATRA, INDONESIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261221_0000338",
+    "fecha_primera_recepcion": "2026-12-21T18:08:16.382660+00:00",
+    "fecha_ultima_observacion": "2026-12-21T18:08:16.382660+00:00"
+  },
+  "USGS:aka2026zffxdc": {
+    "id": "aka2026zffxdc",
+    "fecha_hora_utc": "2026-12-21T18:04:03.687000+00:00",
+    "magnitud": 2.5,
+    "profundidad_km": 11.4,
+    "latitud": 60.569,
+    "longitud": -142.714,
+    "pais": "",
+    "ciudad_referencia": "96 km S of McCarthy, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zffxdc",
+    "fecha_primera_recepcion": "2026-12-21T18:08:16.382660+00:00",
+    "fecha_ultima_observacion": "2026-12-21T18:08:16.382660+00:00"
   }
 }
