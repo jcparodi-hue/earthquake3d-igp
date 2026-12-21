@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-21T06:27:42.494138+00:00",
+  "actualizado_utc": "2026-12-21T06:30:26.238133+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 183,
   "actualizacion_minutos": 5,
   "igp": 183,
-  "emsc": 1993,
+  "emsc": 1994,
   "usgs": 625,
   "duplicados_eliminados": 481,
-  "eventos_publicados": 2320,
-  "evento_mas_reciente_utc": "2026-12-21T06:15:31.825000+00:00",
+  "eventos_publicados": 2321,
+  "evento_mas_reciente_utc": "2026-12-21T06:24:35+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 15,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-21T01:46:13+00:00",
-      "antiguedad_evento_mas_reciente_min": 281.5
+      "antiguedad_evento_mas_reciente_min": 284.2
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 1993,
-      "eventos_recibidos": 1995,
+      "eventos_validos": 1994,
+      "eventos_recibidos": 1996,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-21T05:58:34+00:00",
-      "antiguedad_evento_mas_reciente_min": 29.1
+      "evento_mas_reciente_utc": "2026-12-21T06:24:35+00:00",
+      "antiguedad_evento_mas_reciente_min": 5.9
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 627,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-21T06:15:31.825000+00:00",
-      "antiguedad_evento_mas_reciente_min": 12.2
+      "antiguedad_evento_mas_reciente_min": 14.9
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-873"
     },
     "emsc": {
-      "id": "20261221_0000101",
-      "fecha_hora_utc": "2026-12-21T05:58:34+00:00",
-      "magnitud": 4.2,
-      "profundidad_km": 32.0,
-      "latitud": -4.8,
-      "longitud": 137.0,
+      "id": "20261221_0000103",
+      "fecha_hora_utc": "2026-12-21T06:24:35+00:00",
+      "magnitud": 2.8,
+      "profundidad_km": 12.0,
+      "latitud": -7.05,
+      "longitud": 106.34,
       "pais": "",
-      "ciudad_referencia": "PAPUA, INDONESIA",
+      "ciudad_referencia": "JAVA, INDONESIA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261221_0000101"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261221_0000103"
     },
     "usgs": {
       "id": "aka2026zeigur",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-21T06:27:42.494138+00:00"
+    "hora_consulta_utc": "2026-12-21T06:30:26.238133+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-21T06:27:42.494138+00:00",
-  "combined_after_dedup": 2320
+  "updated_utc": "2026-12-21T06:30:26.238133+00:00",
+  "combined_after_dedup": 2321
 }
