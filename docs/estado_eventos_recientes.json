@@ -151337,7 +151337,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-873",
     "fecha_primera_recepcion": "2026-12-21T03:16:41.343712+00:00",
-    "fecha_ultima_observacion": "2026-12-21T06:22:31.746454+00:00"
+    "fecha_ultima_observacion": "2026-12-21T06:27:42.494138+00:00"
   },
   "EMSC:20261221_0000050": {
     "id": "20261221_0000050",
@@ -151561,6 +151561,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261221_0000101",
     "fecha_primera_recepcion": "2026-12-21T06:17:45.246046+00:00",
-    "fecha_ultima_observacion": "2026-12-21T06:22:31.746454+00:00"
+    "fecha_ultima_observacion": "2026-12-21T06:27:42.494138+00:00"
+  },
+  "USGS:aka2026zeigur": {
+    "id": "aka2026zeigur",
+    "fecha_hora_utc": "2026-12-21T06:15:31.825000+00:00",
+    "magnitud": 2.5,
+    "profundidad_km": 1.0,
+    "latitud": 62.338,
+    "longitud": -147.885,
+    "pais": "",
+    "ciudad_referencia": "58 km NW of Eureka Roadhouse, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zeigur",
+    "fecha_primera_recepcion": "2026-12-21T06:27:42.494138+00:00",
+    "fecha_ultima_observacion": "2026-12-21T06:27:42.494138+00:00"
   }
 }
