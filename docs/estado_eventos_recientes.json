@@ -152681,7 +152681,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-874",
     "fecha_primera_recepcion": "2026-12-21T20:02:23.588268+00:00",
-    "fecha_ultima_observacion": "2026-12-21T23:32:17.862304+00:00"
+    "fecha_ultima_observacion": "2026-12-21T23:42:49.813660+00:00"
   },
   "EMSC:20261221_0000379": {
     "id": "20261221_0000379",
@@ -152948,5 +152948,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261221_0000443",
     "fecha_primera_recepcion": "2026-12-21T23:17:47.204401+00:00",
     "fecha_ultima_observacion": "2026-12-21T23:32:17.862304+00:00"
+  },
+  "EMSC:20261221_0000452": {
+    "id": "20261221_0000452",
+    "fecha_hora_utc": "2026-12-21T23:25:50.820000+00:00",
+    "magnitud": 2.6,
+    "profundidad_km": 66.4,
+    "latitud": 18.1317,
+    "longitud": -67.17,
+    "pais": "",
+    "ciudad_referencia": "PUERTO RICO",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261221_0000452",
+    "fecha_primera_recepcion": "2026-12-21T23:42:49.813660+00:00",
+    "fecha_ultima_observacion": "2026-12-21T23:42:49.813660+00:00"
+  },
+  "USGS:pr71542028": {
+    "id": "pr71542028",
+    "fecha_hora_utc": "2026-12-21T23:25:50.820000+00:00",
+    "magnitud": 2.56,
+    "profundidad_km": 66.36,
+    "latitud": 18.1316666666667,
+    "longitud": -67.17,
+    "pais": "",
+    "ciudad_referencia": "4 km W of Hormigueros, Puerto Rico",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542028",
+    "fecha_primera_recepcion": "2026-12-21T23:42:49.813660+00:00",
+    "fecha_ultima_observacion": "2026-12-21T23:42:49.813660+00:00"
   }
 }
