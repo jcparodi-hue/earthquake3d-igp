@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-21T23:07:45.401533+00:00",
+  "actualizado_utc": "2026-12-21T23:11:49.187380+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 184,
   "actualizacion_minutos": 5,
   "igp": 184,
-  "emsc": 2008,
+  "emsc": 2009,
   "usgs": 654,
   "duplicados_eliminados": 489,
-  "eventos_publicados": 2357,
-  "evento_mas_reciente_utc": "2026-12-21T22:33:50+00:00",
+  "eventos_publicados": 2358,
+  "evento_mas_reciente_utc": "2026-12-21T23:03:30+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 15,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-21T18:13:27+00:00",
-      "antiguedad_evento_mas_reciente_min": 294.3
+      "antiguedad_evento_mas_reciente_min": 298.4
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2008,
-      "eventos_recibidos": 2009,
+      "eventos_validos": 2009,
+      "eventos_recibidos": 2010,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-21T22:33:50+00:00",
-      "antiguedad_evento_mas_reciente_min": 33.9
+      "evento_mas_reciente_utc": "2026-12-21T23:03:30+00:00",
+      "antiguedad_evento_mas_reciente_min": 8.3
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 655,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-21T21:44:06.257000+00:00",
-      "antiguedad_evento_mas_reciente_min": 83.7
+      "antiguedad_evento_mas_reciente_min": 87.7
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-874"
     },
     "emsc": {
-      "id": "20261221_0000428",
-      "fecha_hora_utc": "2026-12-21T22:33:50+00:00",
-      "magnitud": 2.5,
-      "profundidad_km": 135.8,
-      "latitud": -21.2,
-      "longitud": -68.48,
+      "id": "20261221_0000432",
+      "fecha_hora_utc": "2026-12-21T23:03:30+00:00",
+      "magnitud": 3.8,
+      "profundidad_km": 10.0,
+      "latitud": 7.6853,
+      "longitud": -81.4751,
       "pais": "",
-      "ciudad_referencia": "ANTOFAGASTA, CHILE",
+      "ciudad_referencia": "PANAMA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261221_0000428"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261221_0000432"
     },
     "usgs": {
       "id": "aka2026zfnfvl",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-21T23:07:45.401533+00:00"
+    "hora_consulta_utc": "2026-12-21T23:11:49.187380+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-21T23:07:45.401533+00:00",
-  "combined_after_dedup": 2357
+  "updated_utc": "2026-12-21T23:11:49.187380+00:00",
+  "combined_after_dedup": 2358
 }
