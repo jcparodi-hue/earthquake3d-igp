@@ -151337,7 +151337,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-873",
     "fecha_primera_recepcion": "2026-12-21T03:16:41.343712+00:00",
-    "fecha_ultima_observacion": "2026-12-21T19:33:12.432314+00:00"
+    "fecha_ultima_observacion": "2026-12-21T19:37:28.719070+00:00"
   },
   "EMSC:20261221_0000050": {
     "id": "20261221_0000050",
@@ -152629,16 +152629,30 @@
   },
   "USGS:aka2026zfirrz": {
     "id": "aka2026zfirrz",
-    "fecha_hora_utc": "2026-12-21T19:27:29.882000+00:00",
-    "magnitud": 4.1,
-    "profundidad_km": 4.1,
-    "latitud": 58.518,
-    "longitud": -137.779,
+    "fecha_hora_utc": "2026-12-21T19:27:30.133000+00:00",
+    "magnitud": 4.2,
+    "profundidad_km": 5.0,
+    "latitud": 58.535,
+    "longitud": -137.787,
     "pais": "",
-    "ciudad_referencia": "91 km WNW of Elfin Cove, Alaska",
+    "ciudad_referencia": "92 km WNW of Elfin Cove, Alaska",
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfirrz",
     "fecha_primera_recepcion": "2026-12-21T19:33:12.432314+00:00",
-    "fecha_ultima_observacion": "2026-12-21T19:33:12.432314+00:00"
+    "fecha_ultima_observacion": "2026-12-21T19:37:28.719070+00:00"
+  },
+  "EMSC:20261221_0000365": {
+    "id": "20261221_0000365",
+    "fecha_hora_utc": "2026-12-21T19:31:47+00:00",
+    "magnitud": 3.6,
+    "profundidad_km": 5.0,
+    "latitud": 7.649,
+    "longitud": -81.2136,
+    "pais": "",
+    "ciudad_referencia": "PANAMA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261221_0000365",
+    "fecha_primera_recepcion": "2026-12-21T19:37:28.719070+00:00",
+    "fecha_ultima_observacion": "2026-12-21T19:37:28.719070+00:00"
   }
 }
