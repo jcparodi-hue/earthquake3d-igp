@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-21T07:37:37.096222+00:00",
+  "actualizado_utc": "2026-12-21T07:42:15.826442+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 183,
   "actualizacion_minutos": 5,
   "igp": 183,
   "emsc": 1995,
-  "usgs": 623,
-  "duplicados_eliminados": 482,
+  "usgs": 622,
+  "duplicados_eliminados": 481,
   "eventos_publicados": 2319,
-  "evento_mas_reciente_utc": "2026-12-21T07:34:50.252628+00:00",
+  "evento_mas_reciente_utc": "2026-12-21T07:34:50.289764+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 15,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-21T01:46:13+00:00",
-      "antiguedad_evento_mas_reciente_min": 351.4
+      "antiguedad_evento_mas_reciente_min": 356.0
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,17 +26,17 @@
       "eventos_validos": 1995,
       "eventos_recibidos": 1997,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-21T07:34:50.252628+00:00",
-      "antiguedad_evento_mas_reciente_min": 2.8
+      "evento_mas_reciente_utc": "2026-12-21T07:34:50.289764+00:00",
+      "antiguedad_evento_mas_reciente_min": 7.4
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 623,
-      "eventos_recibidos": 625,
+      "eventos_validos": 622,
+      "eventos_recibidos": 624,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-21T07:34:50.252000+00:00",
-      "antiguedad_evento_mas_reciente_min": 2.8
+      "evento_mas_reciente_utc": "2026-12-21T07:34:50.289000+00:00",
+      "antiguedad_evento_mas_reciente_min": 7.4
     }
   },
   "ultimo_evento": {
@@ -54,11 +54,11 @@
     },
     "emsc": {
       "id": "20261221_0000125",
-      "fecha_hora_utc": "2026-12-21T07:34:50.252628+00:00",
-      "magnitud": 3.8,
-      "profundidad_km": 35.9,
-      "latitud": 61.565,
-      "longitud": -149.772,
+      "fecha_hora_utc": "2026-12-21T07:34:50.289764+00:00",
+      "magnitud": 3.7,
+      "profundidad_km": 35.3,
+      "latitud": 61.556,
+      "longitud": -149.769,
       "pais": "",
       "ciudad_referencia": "SOUTHERN ALASKA",
       "fuente": "EMSC",
@@ -66,13 +66,13 @@
     },
     "usgs": {
       "id": "aka2026zekxnz",
-      "fecha_hora_utc": "2026-12-21T07:34:50.252000+00:00",
-      "magnitud": 3.8,
-      "profundidad_km": 35.9,
-      "latitud": 61.565,
-      "longitud": -149.772,
+      "fecha_hora_utc": "2026-12-21T07:34:50.289000+00:00",
+      "magnitud": 3.7,
+      "profundidad_km": 35.3,
+      "latitud": 61.556,
+      "longitud": -149.769,
       "pais": "",
-      "ciudad_referencia": "7 km SSE of Houston, Alaska",
+      "ciudad_referencia": "8 km SSE of Houston, Alaska",
       "fuente": "USGS",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zekxnz"
     }
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-21T07:37:37.096222+00:00"
+    "hora_consulta_utc": "2026-12-21T07:42:15.826442+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-21T07:37:37.096222+00:00",
+  "updated_utc": "2026-12-21T07:42:15.826442+00:00",
   "combined_after_dedup": 2319
 }
