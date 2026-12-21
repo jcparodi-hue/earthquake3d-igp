@@ -1,14 +1,14 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-21T23:17:47.204401+00:00",
+  "actualizado_utc": "2026-12-21T23:22:15.292377+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 184,
   "actualizacion_minutos": 5,
   "igp": 184,
-  "emsc": 2013,
+  "emsc": 2012,
   "usgs": 654,
   "duplicados_eliminados": 489,
-  "eventos_publicados": 2362,
+  "eventos_publicados": 2361,
   "evento_mas_reciente_utc": "2026-12-21T23:10:18.147739+00:00",
   "salud_fuentes": {
     "igp": {
@@ -18,16 +18,16 @@
       "eventos_recibidos": 15,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-21T18:13:27+00:00",
-      "antiguedad_evento_mas_reciente_min": 304.3
+      "antiguedad_evento_mas_reciente_min": 308.8
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2013,
-      "eventos_recibidos": 2014,
+      "eventos_validos": 2012,
+      "eventos_recibidos": 2013,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-21T23:10:18.147739+00:00",
-      "antiguedad_evento_mas_reciente_min": 7.5
+      "antiguedad_evento_mas_reciente_min": 12.0
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 655,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-21T21:44:06.257000+00:00",
-      "antiguedad_evento_mas_reciente_min": 93.7
+      "antiguedad_evento_mas_reciente_min": 98.2
     }
   },
   "ultimo_evento": {
@@ -55,7 +55,7 @@
     "emsc": {
       "id": "20261221_0000443",
       "fecha_hora_utc": "2026-12-21T23:10:18.147739+00:00",
-      "magnitud": 3.2,
+      "magnitud": 3.6,
       "profundidad_km": 10.0,
       "latitud": 1.6675,
       "longitud": 102.7325,
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-21T23:17:47.204401+00:00"
+    "hora_consulta_utc": "2026-12-21T23:22:15.292377+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-21T23:17:47.204401+00:00",
-  "combined_after_dedup": 2362
+  "updated_utc": "2026-12-21T23:22:15.292377+00:00",
+  "combined_after_dedup": 2361
 }
