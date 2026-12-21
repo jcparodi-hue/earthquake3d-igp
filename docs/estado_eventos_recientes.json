@@ -151337,7 +151337,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-873",
     "fecha_primera_recepcion": "2026-12-21T03:16:41.343712+00:00",
-    "fecha_ultima_observacion": "2026-12-21T04:22:13.190174+00:00"
+    "fecha_ultima_observacion": "2026-12-21T04:27:12.604416+00:00"
   },
   "EMSC:20261221_0000050": {
     "id": "20261221_0000050",
@@ -151394,5 +151394,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261221_0000073",
     "fecha_primera_recepcion": "2026-12-21T04:22:13.190174+00:00",
     "fecha_ultima_observacion": "2026-12-21T04:22:13.190174+00:00"
+  },
+  "EMSC:20261221_0000074": {
+    "id": "20261221_0000074",
+    "fecha_hora_utc": "2026-12-21T04:08:12.710000+00:00",
+    "magnitud": 4.2,
+    "profundidad_km": 119.9,
+    "latitud": -15.9571,
+    "longitud": -71.9557,
+    "pais": "",
+    "ciudad_referencia": "SOUTHERN PERU",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261221_0000074",
+    "fecha_primera_recepcion": "2026-12-21T04:27:12.604416+00:00",
+    "fecha_ultima_observacion": "2026-12-21T04:27:12.604416+00:00"
+  },
+  "USGS:us7000u7iy": {
+    "id": "us7000u7iy",
+    "fecha_hora_utc": "2026-12-21T04:08:12.710000+00:00",
+    "magnitud": 4.2,
+    "profundidad_km": 119.902,
+    "latitud": -15.9571,
+    "longitud": -71.9557,
+    "pais": "",
+    "ciudad_referencia": "8 km NE of Lluta, Peru",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7iy",
+    "fecha_primera_recepcion": "2026-12-21T04:27:12.604416+00:00",
+    "fecha_ultima_observacion": "2026-12-21T04:27:12.604416+00:00"
   }
 }
