@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-21T00:07:14.529437+00:00",
+  "actualizado_utc": "2026-12-21T00:12:59.087251+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 182,
   "actualizacion_minutos": 5,
@@ -9,7 +9,7 @@
   "usgs": 630,
   "duplicados_eliminados": 488,
   "eventos_publicados": 2320,
-  "evento_mas_reciente_utc": "2026-12-20T23:58:40+00:00",
+  "evento_mas_reciente_utc": "2026-12-21T00:06:41+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 14,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-20T01:54:27+00:00",
-      "antiguedad_evento_mas_reciente_min": 1332.8
+      "antiguedad_evento_mas_reciente_min": 1338.5
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,8 +26,8 @@
       "eventos_validos": 1996,
       "eventos_recibidos": 1998,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-20T23:58:40+00:00",
-      "antiguedad_evento_mas_reciente_min": 8.6
+      "evento_mas_reciente_utc": "2026-12-21T00:06:41+00:00",
+      "antiguedad_evento_mas_reciente_min": 6.3
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 632,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-20T22:33:45.790000+00:00",
-      "antiguedad_evento_mas_reciente_min": 93.5
+      "antiguedad_evento_mas_reciente_min": 99.2
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-872"
     },
     "emsc": {
-      "id": "20261220_0000480",
-      "fecha_hora_utc": "2026-12-20T23:58:40+00:00",
-      "magnitud": 3.6,
-      "profundidad_km": 5.0,
-      "latitud": 7.6631,
-      "longitud": -81.1966,
+      "id": "20261221_0000001",
+      "fecha_hora_utc": "2026-12-21T00:06:41+00:00",
+      "magnitud": 3.5,
+      "profundidad_km": 10.0,
+      "latitud": 7.6969,
+      "longitud": -81.2275,
       "pais": "",
       "ciudad_referencia": "PANAMA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261220_0000480"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261221_0000001"
     },
     "usgs": {
       "id": "us7000u7hy",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-21T00:07:14.529437+00:00"
+    "hora_consulta_utc": "2026-12-21T00:12:59.087251+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-21T00:07:14.529437+00:00",
+  "updated_utc": "2026-12-21T00:12:59.087251+00:00",
   "combined_after_dedup": 2320
 }
