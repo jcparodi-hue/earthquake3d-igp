@@ -151337,7 +151337,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-873",
     "fecha_primera_recepcion": "2026-12-21T03:16:41.343712+00:00",
-    "fecha_ultima_observacion": "2026-12-21T19:22:51.963304+00:00"
+    "fecha_ultima_observacion": "2026-12-21T19:27:46.424436+00:00"
   },
   "EMSC:20261221_0000050": {
     "id": "20261221_0000050",
@@ -152597,6 +152597,20 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7pn",
     "fecha_primera_recepcion": "2026-12-21T19:22:51.963304+00:00",
-    "fecha_ultima_observacion": "2026-12-21T19:22:51.963304+00:00"
+    "fecha_ultima_observacion": "2026-12-21T19:27:46.424436+00:00"
+  },
+  "EMSC:20261221_0000360": {
+    "id": "20261221_0000360",
+    "fecha_hora_utc": "2026-12-21T19:19:25.300000+00:00",
+    "magnitud": 3.0,
+    "profundidad_km": 5.0,
+    "latitud": 39.7928,
+    "longitud": 41.8703,
+    "pais": "",
+    "ciudad_referencia": "EASTERN TURKEY",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261221_0000360",
+    "fecha_primera_recepcion": "2026-12-21T19:27:46.424436+00:00",
+    "fecha_ultima_observacion": "2026-12-21T19:27:46.424436+00:00"
   }
 }
