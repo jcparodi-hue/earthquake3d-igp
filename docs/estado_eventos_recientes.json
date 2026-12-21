@@ -152639,7 +152639,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfirrz",
     "fecha_primera_recepcion": "2026-12-21T19:33:12.432314+00:00",
-    "fecha_ultima_observacion": "2026-12-21T20:17:12.891932+00:00"
+    "fecha_ultima_observacion": "2026-12-21T20:22:15.589814+00:00"
   },
   "EMSC:20261221_0000365": {
     "id": "20261221_0000365",
@@ -152681,7 +152681,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-874",
     "fecha_primera_recepcion": "2026-12-21T20:02:23.588268+00:00",
-    "fecha_ultima_observacion": "2026-12-21T20:17:12.891932+00:00"
+    "fecha_ultima_observacion": "2026-12-21T20:22:15.589814+00:00"
   },
   "EMSC:20261221_0000379": {
     "id": "20261221_0000379",
@@ -152696,5 +152696,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261221_0000379",
     "fecha_primera_recepcion": "2026-12-21T20:13:12.759863+00:00",
     "fecha_ultima_observacion": "2026-12-21T20:17:12.891932+00:00"
+  },
+  "EMSC:20261221_0000386": {
+    "id": "20261221_0000386",
+    "fecha_hora_utc": "2026-12-21T20:07:02+00:00",
+    "magnitud": 3.8,
+    "profundidad_km": 26.0,
+    "latitud": 13.3,
+    "longitud": 125.73,
+    "pais": "",
+    "ciudad_referencia": "PHILIPPINE ISLANDS REGION",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261221_0000386",
+    "fecha_primera_recepcion": "2026-12-21T20:22:15.589814+00:00",
+    "fecha_ultima_observacion": "2026-12-21T20:22:15.589814+00:00"
   }
 }
