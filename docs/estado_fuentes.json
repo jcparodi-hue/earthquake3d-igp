@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-22T15:07:46.334154+00:00",
+  "actualizado_utc": "2026-12-22T15:12:13.537075+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 186,
   "actualizacion_minutos": 5,
   "igp": 186,
-  "emsc": 2005,
-  "usgs": 627,
-  "duplicados_eliminados": 469,
-  "eventos_publicados": 2349,
-  "evento_mas_reciente_utc": "2026-12-22T14:28:58+00:00",
+  "emsc": 2006,
+  "usgs": 628,
+  "duplicados_eliminados": 470,
+  "eventos_publicados": 2350,
+  "evento_mas_reciente_utc": "2026-12-22T15:08:05.723619+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 16,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-22T01:05:08+00:00",
-      "antiguedad_evento_mas_reciente_min": 842.6
+      "antiguedad_evento_mas_reciente_min": 847.1
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2005,
-      "eventos_recibidos": 2006,
+      "eventos_validos": 2006,
+      "eventos_recibidos": 2007,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-22T14:28:58+00:00",
-      "antiguedad_evento_mas_reciente_min": 38.8
+      "evento_mas_reciente_utc": "2026-12-22T15:08:05.723619+00:00",
+      "antiguedad_evento_mas_reciente_min": 4.1
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 627,
-      "eventos_recibidos": 628,
+      "eventos_validos": 628,
+      "eventos_recibidos": 629,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-22T14:26:53.778000+00:00",
-      "antiguedad_evento_mas_reciente_min": 40.9
+      "evento_mas_reciente_utc": "2026-12-22T15:08:05.723000+00:00",
+      "antiguedad_evento_mas_reciente_min": 4.1
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-876"
     },
     "emsc": {
-      "id": "20261222_0000258",
-      "fecha_hora_utc": "2026-12-22T14:28:58+00:00",
-      "magnitud": 2.6,
-      "profundidad_km": 31.9,
-      "latitud": -32.24,
-      "longitud": -71.76,
+      "id": "20261222_0000264",
+      "fecha_hora_utc": "2026-12-22T15:08:05.723619+00:00",
+      "magnitud": 3.0,
+      "profundidad_km": 5.0,
+      "latitud": 54.807,
+      "longitud": -157.387,
       "pais": "",
-      "ciudad_referencia": "OFFSHORE VALPARAISO, CHILE",
+      "ciudad_referencia": "SOUTH OF ALASKA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261222_0000258"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261222_0000264"
     },
     "usgs": {
-      "id": "aka2026zgurkd",
-      "fecha_hora_utc": "2026-12-22T14:26:53.778000+00:00",
-      "magnitud": 4.1,
-      "profundidad_km": 128.8,
-      "latitud": 60.108,
-      "longitud": -152.927,
+      "id": "aka2026zgwbbz",
+      "fecha_hora_utc": "2026-12-22T15:08:05.723000+00:00",
+      "magnitud": 3.0,
+      "profundidad_km": 5.0,
+      "latitud": 54.807,
+      "longitud": -157.387,
       "pais": "",
-      "ciudad_referencia": "68 km WNW of Happy Valley, Alaska",
+      "ciudad_referencia": "165 km SE of Perryville, Alaska",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zgurkd"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zgwbbz"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-22T15:07:46.334154+00:00"
+    "hora_consulta_utc": "2026-12-22T15:12:13.537075+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-22T15:07:46.334154+00:00",
-  "combined_after_dedup": 2349
+  "updated_utc": "2026-12-22T15:12:13.537075+00:00",
+  "combined_after_dedup": 2350
 }
