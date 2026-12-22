@@ -153115,7 +153115,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7tf",
     "fecha_primera_recepcion": "2026-12-22T01:32:55.609801+00:00",
-    "fecha_ultima_observacion": "2026-12-22T01:58:12.222704+00:00"
+    "fecha_ultima_observacion": "2026-12-22T02:02:24.141949+00:00"
   },
   "EMSC:20261222_0000027": {
     "id": "20261222_0000027",
@@ -153144,5 +153144,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261222_0000030",
     "fecha_primera_recepcion": "2026-12-22T01:52:50.025150+00:00",
     "fecha_ultima_observacion": "2026-12-22T01:58:12.222704+00:00"
+  },
+  "IGP:2026-876": {
+    "id": "2026-876",
+    "fecha_hora_utc": "2026-12-22T01:05:08+00:00",
+    "magnitud": 3.6,
+    "profundidad_km": 12.0,
+    "latitud": -13.0,
+    "longitud": -70.54,
+    "pais": "Perú",
+    "ciudad_referencia": "51 km al N de San Gabán, Carabaya - Puno",
+    "fuente": "IGP",
+    "url": "https://ultimosismo.igp.gob.pe/evento/2026-876",
+    "fecha_primera_recepcion": "2026-12-22T02:02:24.141949+00:00",
+    "fecha_ultima_observacion": "2026-12-22T02:02:24.141949+00:00"
+  },
+  "EMSC:20261222_0000032": {
+    "id": "20261222_0000032",
+    "fecha_hora_utc": "2026-12-22T01:56:30.333194+00:00",
+    "magnitud": 3.5,
+    "profundidad_km": 60.5,
+    "latitud": -36.524,
+    "longitud": 179.7643,
+    "pais": "",
+    "ciudad_referencia": "OFF E. COAST OF N. ISLAND, N.Z.",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261222_0000032",
+    "fecha_primera_recepcion": "2026-12-22T02:02:24.141949+00:00",
+    "fecha_ultima_observacion": "2026-12-22T02:02:24.141949+00:00"
   }
 }

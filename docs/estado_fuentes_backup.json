@@ -1,33 +1,33 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-22T01:58:12.222704+00:00",
+  "actualizado_utc": "2026-12-22T02:02:24.141949+00:00",
   "periodo_mundial_dias": 10,
-  "igp_historico": 184,
+  "igp_historico": 186,
   "actualizacion_minutos": 5,
-  "igp": 184,
-  "emsc": 2007,
+  "igp": 186,
+  "emsc": 2008,
   "usgs": 647,
-  "duplicados_eliminados": 482,
-  "eventos_publicados": 2356,
-  "evento_mas_reciente_utc": "2026-12-22T01:43:32+00:00",
+  "duplicados_eliminados": 484,
+  "eventos_publicados": 2357,
+  "evento_mas_reciente_utc": "2026-12-22T01:56:30.333194+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 184,
-      "eventos_recibidos": 15,
+      "eventos_validos": 186,
+      "eventos_recibidos": 17,
       "invalidos_rechazados": 0,
-      "evento_mas_reciente_utc": "2026-12-21T18:13:27+00:00",
-      "antiguedad_evento_mas_reciente_min": 464.8
+      "evento_mas_reciente_utc": "2026-12-22T01:05:08+00:00",
+      "antiguedad_evento_mas_reciente_min": 57.3
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2007,
-      "eventos_recibidos": 2008,
+      "eventos_validos": 2008,
+      "eventos_recibidos": 2009,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-22T01:43:32+00:00",
-      "antiguedad_evento_mas_reciente_min": 14.7
+      "evento_mas_reciente_utc": "2026-12-22T01:56:30.333194+00:00",
+      "antiguedad_evento_mas_reciente_min": 5.9
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,33 +36,33 @@
       "eventos_recibidos": 648,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-22T01:16:19.029000+00:00",
-      "antiguedad_evento_mas_reciente_min": 41.9
+      "antiguedad_evento_mas_reciente_min": 46.1
     }
   },
   "ultimo_evento": {
     "igp": {
-      "id": "2026-874",
-      "fecha_hora_utc": "2026-12-21T18:13:27+00:00",
-      "magnitud": 4.1,
-      "profundidad_km": 19.0,
-      "latitud": -5.2,
-      "longitud": -78.72,
+      "id": "2026-876",
+      "fecha_hora_utc": "2026-12-22T01:05:08+00:00",
+      "magnitud": 3.6,
+      "profundidad_km": 12.0,
+      "latitud": -13.0,
+      "longitud": -70.54,
       "pais": "Perú",
-      "ciudad_referencia": "31 km al E de San Ignacio, San Ignacio - Cajamarca",
+      "ciudad_referencia": "51 km al N de San Gabán, Carabaya - Puno",
       "fuente": "IGP",
-      "url": "https://ultimosismo.igp.gob.pe/evento/2026-874"
+      "url": "https://ultimosismo.igp.gob.pe/evento/2026-876"
     },
     "emsc": {
-      "id": "20261222_0000030",
-      "fecha_hora_utc": "2026-12-22T01:43:32+00:00",
-      "magnitud": 2.8,
-      "profundidad_km": 148.2,
-      "latitud": -23.4,
-      "longitud": -68.11,
+      "id": "20261222_0000032",
+      "fecha_hora_utc": "2026-12-22T01:56:30.333194+00:00",
+      "magnitud": 3.5,
+      "profundidad_km": 60.5,
+      "latitud": -36.524,
+      "longitud": 179.7643,
       "pais": "",
-      "ciudad_referencia": "ANTOFAGASTA, CHILE",
+      "ciudad_referencia": "OFF E. COAST OF N. ISLAND, N.Z.",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261222_0000030"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261222_0000032"
     },
     "usgs": {
       "id": "us7000u7tf",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-22T01:58:12.222704+00:00"
+    "hora_consulta_utc": "2026-12-22T02:02:24.141949+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-22T01:58:12.222704+00:00",
-  "combined_after_dedup": 2356
+  "updated_utc": "2026-12-22T02:02:24.141949+00:00",
+  "combined_after_dedup": 2357
 }
