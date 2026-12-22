@@ -153157,7 +153157,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-876",
     "fecha_primera_recepcion": "2026-12-22T02:02:24.141949+00:00",
-    "fecha_ultima_observacion": "2026-12-22T03:57:45.587679+00:00"
+    "fecha_ultima_observacion": "2026-12-22T04:07:44.693340+00:00"
   },
   "EMSC:20261222_0000032": {
     "id": "20261222_0000032",
@@ -153354,5 +153354,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261222_0000077",
     "fecha_primera_recepcion": "2026-12-22T03:47:43.903912+00:00",
     "fecha_ultima_observacion": "2026-12-22T03:57:45.587679+00:00"
+  },
+  "EMSC:20261222_0000082": {
+    "id": "20261222_0000082",
+    "fecha_hora_utc": "2026-12-22T03:46:50.062000+00:00",
+    "magnitud": 4.7,
+    "profundidad_km": 10.0,
+    "latitud": -18.7536,
+    "longitud": -173.463,
+    "pais": "",
+    "ciudad_referencia": "TONGA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261222_0000082",
+    "fecha_primera_recepcion": "2026-12-22T04:07:44.693340+00:00",
+    "fecha_ultima_observacion": "2026-12-22T04:07:44.693340+00:00"
+  },
+  "USGS:us7000u7u1": {
+    "id": "us7000u7u1",
+    "fecha_hora_utc": "2026-12-22T03:46:50.062000+00:00",
+    "magnitud": 4.7,
+    "profundidad_km": 10.0,
+    "latitud": -18.7536,
+    "longitud": -173.463,
+    "pais": "",
+    "ciudad_referencia": "56 km ESE of Neiafu, Tonga",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7u1",
+    "fecha_primera_recepcion": "2026-12-22T04:07:44.693340+00:00",
+    "fecha_ultima_observacion": "2026-12-22T04:07:44.693340+00:00"
   }
 }
