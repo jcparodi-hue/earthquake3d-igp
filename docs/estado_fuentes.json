@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-22T19:57:46.237796+00:00",
+  "actualizado_utc": "2026-12-22T20:02:36.018184+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 186,
   "actualizacion_minutos": 5,
   "igp": 186,
-  "emsc": 1992,
-  "usgs": 616,
-  "duplicados_eliminados": 461,
-  "eventos_publicados": 2333,
-  "evento_mas_reciente_utc": "2026-12-22T19:09:52+00:00",
+  "emsc": 1993,
+  "usgs": 617,
+  "duplicados_eliminados": 462,
+  "eventos_publicados": 2334,
+  "evento_mas_reciente_utc": "2026-12-22T19:56:35.810000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 16,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-22T01:05:08+00:00",
-      "antiguedad_evento_mas_reciente_min": 1132.6
+      "antiguedad_evento_mas_reciente_min": 1137.5
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 1992,
-      "eventos_recibidos": 1993,
+      "eventos_validos": 1993,
+      "eventos_recibidos": 1994,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-22T19:09:52+00:00",
-      "antiguedad_evento_mas_reciente_min": 47.9
+      "evento_mas_reciente_utc": "2026-12-22T19:56:35.810000+00:00",
+      "antiguedad_evento_mas_reciente_min": 6.0
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 616,
-      "eventos_recibidos": 617,
+      "eventos_validos": 617,
+      "eventos_recibidos": 618,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-22T17:43:31.332000+00:00",
-      "antiguedad_evento_mas_reciente_min": 134.2
+      "evento_mas_reciente_utc": "2026-12-22T19:56:35.810000+00:00",
+      "antiguedad_evento_mas_reciente_min": 6.0
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-876"
     },
     "emsc": {
-      "id": "20261222_0000315",
-      "fecha_hora_utc": "2026-12-22T19:09:52+00:00",
+      "id": "20261222_0000325",
+      "fecha_hora_utc": "2026-12-22T19:56:35.810000+00:00",
       "magnitud": 2.6,
-      "profundidad_km": 29.0,
-      "latitud": -38.96,
-      "longitud": -73.46,
+      "profundidad_km": 7.7,
+      "latitud": 37.7958,
+      "longitud": -121.9493,
       "pais": "",
-      "ciudad_referencia": "OFFSHORE ARAUCANIA, CHILE",
+      "ciudad_referencia": "SAN FRANCISCO BAY AREA, CALIF.",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261222_0000315"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261222_0000325"
     },
     "usgs": {
-      "id": "us7000u7xj",
-      "fecha_hora_utc": "2026-12-22T17:43:31.332000+00:00",
-      "magnitud": 5.4,
-      "profundidad_km": 10.0,
-      "latitud": 64.6137,
-      "longitud": -17.7905,
+      "id": "nc75482091",
+      "fecha_hora_utc": "2026-12-22T19:56:35.810000+00:00",
+      "magnitud": 2.65,
+      "profundidad_km": 7.73999977111816,
+      "latitud": 37.7958335876465,
+      "longitud": -121.949333190918,
       "pais": "",
-      "ciudad_referencia": "120 km S of Akureyri, Iceland",
+      "ciudad_referencia": "3 km NE of San Ramon, CA",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7xj"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482091"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-22T19:57:46.237796+00:00"
+    "hora_consulta_utc": "2026-12-22T20:02:36.018184+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-22T19:57:46.237796+00:00",
-  "combined_after_dedup": 2333
+  "updated_utc": "2026-12-22T20:02:36.018184+00:00",
+  "combined_after_dedup": 2334
 }
