@@ -153157,7 +153157,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-876",
     "fecha_primera_recepcion": "2026-12-22T02:02:24.141949+00:00",
-    "fecha_ultima_observacion": "2026-12-22T03:27:44.888381+00:00"
+    "fecha_ultima_observacion": "2026-12-22T03:32:20.545772+00:00"
   },
   "EMSC:20261222_0000032": {
     "id": "20261222_0000032",
@@ -153255,7 +153255,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ti",
     "fecha_primera_recepcion": "2026-12-22T02:32:21.757760+00:00",
-    "fecha_ultima_observacion": "2026-12-22T03:27:44.888381+00:00"
+    "fecha_ultima_observacion": "2026-12-22T03:32:20.545772+00:00"
   },
   "EMSC:20261222_0000050": {
     "id": "20261222_0000050",
@@ -153312,5 +153312,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261222_0000068",
     "fecha_primera_recepcion": "2026-12-22T03:22:51.797792+00:00",
     "fecha_ultima_observacion": "2026-12-22T03:27:44.888381+00:00"
+  },
+  "EMSC:20261222_0000071": {
+    "id": "20261222_0000071",
+    "fecha_hora_utc": "2026-12-22T03:22:25+00:00",
+    "magnitud": 3.8,
+    "profundidad_km": 225.0,
+    "latitud": -6.98,
+    "longitud": 108.29,
+    "pais": "",
+    "ciudad_referencia": "JAVA, INDONESIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261222_0000071",
+    "fecha_primera_recepcion": "2026-12-22T03:32:20.545772+00:00",
+    "fecha_ultima_observacion": "2026-12-22T03:32:20.545772+00:00"
   }
 }
