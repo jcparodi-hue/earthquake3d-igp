@@ -153157,7 +153157,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-876",
     "fecha_primera_recepcion": "2026-12-22T02:02:24.141949+00:00",
-    "fecha_ultima_observacion": "2026-12-22T06:12:18.381030+00:00"
+    "fecha_ultima_observacion": "2026-12-22T06:17:46.940352+00:00"
   },
   "EMSC:20261222_0000032": {
     "id": "20261222_0000032",
@@ -153466,5 +153466,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261222_0000114",
     "fecha_primera_recepcion": "2026-12-22T05:57:14.106930+00:00",
     "fecha_ultima_observacion": "2026-12-22T06:12:18.381030+00:00"
+  },
+  "EMSC:20261222_0000117": {
+    "id": "20261222_0000117",
+    "fecha_hora_utc": "2026-12-22T06:07:56+00:00",
+    "magnitud": 3.9,
+    "profundidad_km": 22.0,
+    "latitud": 5.9344,
+    "longitud": -84.15,
+    "pais": "",
+    "ciudad_referencia": "OFF COAST OF CENTRAL AMERICA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261222_0000117",
+    "fecha_primera_recepcion": "2026-12-22T06:17:46.940352+00:00",
+    "fecha_ultima_observacion": "2026-12-22T06:17:46.940352+00:00"
+  },
+  "USGS:us7000u7uc": {
+    "id": "us7000u7uc",
+    "fecha_hora_utc": "2026-12-22T05:42:50.246000+00:00",
+    "magnitud": 4.9,
+    "profundidad_km": 34.867,
+    "latitud": -38.9123,
+    "longitud": -73.5616,
+    "pais": "",
+    "ciudad_referencia": "41 km WSW of Carahue, Chile",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7uc",
+    "fecha_primera_recepcion": "2026-12-22T06:17:46.940352+00:00",
+    "fecha_ultima_observacion": "2026-12-22T06:17:46.940352+00:00"
   }
 }
