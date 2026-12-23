@@ -155243,7 +155243,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-879",
     "fecha_primera_recepcion": "2026-12-23T09:42:43.868930+00:00",
-    "fecha_ultima_observacion": "2026-12-23T11:27:23.411297+00:00"
+    "fecha_ultima_observacion": "2026-12-23T11:32:23.127410+00:00"
   },
   "EMSC:20261223_0000133": {
     "id": "20261223_0000133",
@@ -155355,6 +155355,20 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zikkmn",
     "fecha_primera_recepcion": "2026-12-23T11:22:48.817155+00:00",
-    "fecha_ultima_observacion": "2026-12-23T11:27:23.411297+00:00"
+    "fecha_ultima_observacion": "2026-12-23T11:32:23.127410+00:00"
+  },
+  "EMSC:20261223_0000165": {
+    "id": "20261223_0000165",
+    "fecha_hora_utc": "2026-12-23T11:23:41+00:00",
+    "magnitud": 3.6,
+    "profundidad_km": 10.0,
+    "latitud": 1.65,
+    "longitud": 99.18,
+    "pais": "",
+    "ciudad_referencia": "NORTHERN SUMATRA, INDONESIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261223_0000165",
+    "fecha_primera_recepcion": "2026-12-23T11:32:23.127410+00:00",
+    "fecha_ultima_observacion": "2026-12-23T11:32:23.127410+00:00"
   }
 }
