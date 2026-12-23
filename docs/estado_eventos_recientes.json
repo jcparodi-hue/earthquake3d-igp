@@ -154753,7 +154753,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-877",
     "fecha_primera_recepcion": "2026-12-23T01:42:53.847400+00:00",
-    "fecha_ultima_observacion": "2026-12-23T07:26:44.518492+00:00"
+    "fecha_ultima_observacion": "2026-12-23T07:32:19.331164+00:00"
   },
   "EMSC:20261223_0000025": {
     "id": "20261223_0000025",
@@ -155061,6 +155061,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261223_0000093",
     "fecha_primera_recepcion": "2026-12-23T07:22:47.994104+00:00",
-    "fecha_ultima_observacion": "2026-12-23T07:26:44.518492+00:00"
+    "fecha_ultima_observacion": "2026-12-23T07:32:19.331164+00:00"
+  },
+  "USGS:us7000u81e": {
+    "id": "us7000u81e",
+    "fecha_hora_utc": "2026-12-23T07:10:52.179000+00:00",
+    "magnitud": 4.9,
+    "profundidad_km": 521.751,
+    "latitud": -23.7772,
+    "longitud": 179.9064,
+    "pais": "",
+    "ciudad_referencia": "south of the Fiji Islands",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u81e",
+    "fecha_primera_recepcion": "2026-12-23T07:32:19.331164+00:00",
+    "fecha_ultima_observacion": "2026-12-23T07:32:19.331164+00:00"
   }
 }
