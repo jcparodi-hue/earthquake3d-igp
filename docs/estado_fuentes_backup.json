@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-23T04:37:07.988635+00:00",
+  "actualizado_utc": "2026-12-23T04:42:16.832461+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 187,
   "actualizacion_minutos": 5,
   "igp": 187,
-  "emsc": 1978,
+  "emsc": 1979,
   "usgs": 602,
   "duplicados_eliminados": 455,
-  "eventos_publicados": 2312,
-  "evento_mas_reciente_utc": "2026-12-23T04:33:19.589000+00:00",
+  "eventos_publicados": 2313,
+  "evento_mas_reciente_utc": "2026-12-23T04:37:18.743175+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 16,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-23T00:44:15+00:00",
-      "antiguedad_evento_mas_reciente_min": 232.9
+      "antiguedad_evento_mas_reciente_min": 238.0
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 1978,
-      "eventos_recibidos": 1980,
+      "eventos_validos": 1979,
+      "eventos_recibidos": 1981,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-23T03:58:05+00:00",
-      "antiguedad_evento_mas_reciente_min": 39.0
+      "evento_mas_reciente_utc": "2026-12-23T04:37:18.743175+00:00",
+      "antiguedad_evento_mas_reciente_min": 5.0
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 604,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-23T04:33:19.589000+00:00",
-      "antiguedad_evento_mas_reciente_min": 3.8
+      "antiguedad_evento_mas_reciente_min": 9.0
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-877"
     },
     "emsc": {
-      "id": "20261223_0000054",
-      "fecha_hora_utc": "2026-12-23T03:58:05+00:00",
-      "magnitud": 2.8,
-      "profundidad_km": 92.0,
-      "latitud": -31.23,
-      "longitud": -68.42,
+      "id": "20261223_0000058",
+      "fecha_hora_utc": "2026-12-23T04:37:18.743175+00:00",
+      "magnitud": 3.2,
+      "profundidad_km": 180.4,
+      "latitud": -38.062,
+      "longitud": 176.6164,
       "pais": "",
-      "ciudad_referencia": "SAN JUAN, ARGENTINA",
+      "ciudad_referencia": "NORTH ISLAND OF NEW ZEALAND",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261223_0000054"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261223_0000058"
     },
     "usgs": {
       "id": "aka2026zhwxgg",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-23T04:37:07.988635+00:00"
+    "hora_consulta_utc": "2026-12-23T04:42:16.832461+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-23T04:37:07.988635+00:00",
-  "combined_after_dedup": 2312
+  "updated_utc": "2026-12-23T04:42:16.832461+00:00",
+  "combined_after_dedup": 2313
 }
