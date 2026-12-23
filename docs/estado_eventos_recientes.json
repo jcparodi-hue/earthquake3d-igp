@@ -155565,7 +155565,7 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261223_0000197",
     "fecha_primera_recepcion": "2026-12-23T13:17:45.480081+00:00",
-    "fecha_ultima_observacion": "2026-12-23T13:26:47.475599+00:00"
+    "fecha_ultima_observacion": "2026-12-23T13:33:01.087673+00:00"
   },
   "USGS:us7000u82u": {
     "id": "us7000u82u",
@@ -155579,6 +155579,20 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u82u",
     "fecha_primera_recepcion": "2026-12-23T13:22:47.184104+00:00",
-    "fecha_ultima_observacion": "2026-12-23T13:26:47.475599+00:00"
+    "fecha_ultima_observacion": "2026-12-23T13:33:01.087673+00:00"
+  },
+  "IGP:2026-880": {
+    "id": "2026-880",
+    "fecha_hora_utc": "2026-12-23T10:22:40+00:00",
+    "magnitud": 3.8,
+    "profundidad_km": 109.0,
+    "latitud": -12.59,
+    "longitud": -75.34,
+    "pais": "Perú",
+    "ciudad_referencia": "29 km al S de Huasicancha, Huancayo - Junín",
+    "fuente": "IGP",
+    "url": "https://ultimosismo.igp.gob.pe/evento/2026-880",
+    "fecha_primera_recepcion": "2026-12-23T13:33:01.087673+00:00",
+    "fecha_ultima_observacion": "2026-12-23T13:33:01.087673+00:00"
   }
 }

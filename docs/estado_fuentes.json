@@ -1,56 +1,56 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-23T13:26:47.475599+00:00",
+  "actualizado_utc": "2026-12-23T13:33:01.087673+00:00",
   "periodo_mundial_dias": 10,
-  "igp_historico": 189,
+  "igp_historico": 190,
   "actualizacion_minutos": 5,
-  "igp": 189,
-  "emsc": 1966,
-  "usgs": 575,
+  "igp": 190,
+  "emsc": 1965,
+  "usgs": 573,
   "duplicados_eliminados": 438,
-  "eventos_publicados": 2292,
+  "eventos_publicados": 2290,
   "evento_mas_reciente_utc": "2026-12-23T13:06:54.991000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 189,
-      "eventos_recibidos": 17,
+      "eventos_validos": 190,
+      "eventos_recibidos": 18,
       "invalidos_rechazados": 0,
-      "evento_mas_reciente_utc": "2026-12-23T09:21:17+00:00",
-      "antiguedad_evento_mas_reciente_min": 245.5
+      "evento_mas_reciente_utc": "2026-12-23T10:22:40+00:00",
+      "antiguedad_evento_mas_reciente_min": 190.4
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 1966,
-      "eventos_recibidos": 1968,
+      "eventos_validos": 1965,
+      "eventos_recibidos": 1967,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-23T13:06:54.991000+00:00",
-      "antiguedad_evento_mas_reciente_min": 19.9
+      "antiguedad_evento_mas_reciente_min": 26.1
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 575,
-      "eventos_recibidos": 577,
+      "eventos_validos": 573,
+      "eventos_recibidos": 575,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-23T13:06:54.991000+00:00",
-      "antiguedad_evento_mas_reciente_min": 19.9
+      "antiguedad_evento_mas_reciente_min": 26.1
     }
   },
   "ultimo_evento": {
     "igp": {
-      "id": "2026-879",
-      "fecha_hora_utc": "2026-12-23T09:21:17+00:00",
-      "magnitud": 4.0,
-      "profundidad_km": 11.0,
-      "latitud": -12.45,
-      "longitud": -74.74,
+      "id": "2026-880",
+      "fecha_hora_utc": "2026-12-23T10:22:40+00:00",
+      "magnitud": 3.8,
+      "profundidad_km": 109.0,
+      "latitud": -12.59,
+      "longitud": -75.34,
       "pais": "Perú",
-      "ciudad_referencia": "8 km al SO de Colcabamba, Tayacaja - Huancavelica",
+      "ciudad_referencia": "29 km al S de Huasicancha, Huancayo - Junín",
       "fuente": "IGP",
-      "url": "https://ultimosismo.igp.gob.pe/evento/2026-879"
+      "url": "https://ultimosismo.igp.gob.pe/evento/2026-880"
     },
     "emsc": {
       "id": "20261223_0000197",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-23T13:26:47.475599+00:00"
+    "hora_consulta_utc": "2026-12-23T13:33:01.087673+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-23T13:26:47.475599+00:00",
-  "combined_after_dedup": 2292
+  "updated_utc": "2026-12-23T13:33:01.087673+00:00",
+  "combined_after_dedup": 2290
 }
