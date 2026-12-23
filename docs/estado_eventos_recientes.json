@@ -155593,7 +155593,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-880",
     "fecha_primera_recepcion": "2026-12-23T13:33:01.087673+00:00",
-    "fecha_ultima_observacion": "2026-12-23T23:06:45.320568+00:00"
+    "fecha_ultima_observacion": "2026-12-23T23:12:53.460298+00:00"
   },
   "EMSC:20261223_0000203": {
     "id": "20261223_0000203",
@@ -156504,5 +156504,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261223_0000383",
     "fecha_primera_recepcion": "2026-12-23T23:02:29.861892+00:00",
     "fecha_ultima_observacion": "2026-12-23T23:06:45.320568+00:00"
+  },
+  "EMSC:20261223_0000386": {
+    "id": "20261223_0000386",
+    "fecha_hora_utc": "2026-12-23T22:57:33+00:00",
+    "magnitud": 2.9,
+    "profundidad_km": 156.8,
+    "latitud": -22.39,
+    "longitud": -68.29,
+    "pais": "",
+    "ciudad_referencia": "ANTOFAGASTA, CHILE",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261223_0000386",
+    "fecha_primera_recepcion": "2026-12-23T23:12:53.460298+00:00",
+    "fecha_ultima_observacion": "2026-12-23T23:12:53.460298+00:00"
+  },
+  "USGS:pr71542073": {
+    "id": "pr71542073",
+    "fecha_hora_utc": "2026-12-23T22:48:09.840000+00:00",
+    "magnitud": 3.34,
+    "profundidad_km": 97.33,
+    "latitud": 18.1803333333333,
+    "longitud": -67.939,
+    "pais": "",
+    "ciudad_referencia": "66 km SE of Punta Cana, Dominican Republic",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542073",
+    "fecha_primera_recepcion": "2026-12-23T23:12:53.460298+00:00",
+    "fecha_ultima_observacion": "2026-12-23T23:12:53.460298+00:00"
   }
 }
