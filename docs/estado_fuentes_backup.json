@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-23T10:47:49.163969+00:00",
+  "actualizado_utc": "2026-12-23T10:51:50.092479+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 189,
   "actualizacion_minutos": 5,
   "igp": 189,
-  "emsc": 1961,
-  "usgs": 583,
+  "emsc": 1962,
+  "usgs": 582,
   "duplicados_eliminados": 443,
   "eventos_publicados": 2290,
-  "evento_mas_reciente_utc": "2026-12-23T10:30:00.820000+00:00",
+  "evento_mas_reciente_utc": "2026-12-23T10:45:21+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 18,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-23T09:21:17+00:00",
-      "antiguedad_evento_mas_reciente_min": 86.5
+      "antiguedad_evento_mas_reciente_min": 90.6
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 1961,
-      "eventos_recibidos": 1963,
+      "eventos_validos": 1962,
+      "eventos_recibidos": 1964,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-23T10:30:00.820000+00:00",
-      "antiguedad_evento_mas_reciente_min": 17.8
+      "evento_mas_reciente_utc": "2026-12-23T10:45:21+00:00",
+      "antiguedad_evento_mas_reciente_min": 6.5
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 583,
-      "eventos_recibidos": 585,
+      "eventos_validos": 582,
+      "eventos_recibidos": 584,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-23T10:02:57.590000+00:00",
-      "antiguedad_evento_mas_reciente_min": 44.9
+      "antiguedad_evento_mas_reciente_min": 48.9
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-879"
     },
     "emsc": {
-      "id": "20261223_0000148",
-      "fecha_hora_utc": "2026-12-23T10:30:00.820000+00:00",
-      "magnitud": 3.3,
-      "profundidad_km": 5.0,
-      "latitud": 45.4138,
-      "longitud": 24.3112,
+      "id": "20261223_0000154",
+      "fecha_hora_utc": "2026-12-23T10:45:21+00:00",
+      "magnitud": 3.6,
+      "profundidad_km": 190.4,
+      "latitud": -24.22,
+      "longitud": -67.02,
       "pais": "",
-      "ciudad_referencia": "ROMANIA",
+      "ciudad_referencia": "SALTA, ARGENTINA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261223_0000148"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261223_0000154"
     },
     "usgs": {
       "id": "nc75482781",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-23T10:47:49.163969+00:00"
+    "hora_consulta_utc": "2026-12-23T10:51:50.092479+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-23T10:47:49.163969+00:00",
+  "updated_utc": "2026-12-23T10:51:50.092479+00:00",
   "combined_after_dedup": 2290
 }
