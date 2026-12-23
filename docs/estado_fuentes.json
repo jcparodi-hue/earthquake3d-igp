@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-23T16:32:23.568285+00:00",
+  "actualizado_utc": "2026-12-23T16:42:44.691208+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 190,
   "actualizacion_minutos": 5,
   "igp": 190,
-  "emsc": 1988,
+  "emsc": 1989,
   "usgs": 564,
   "duplicados_eliminados": 440,
-  "eventos_publicados": 2302,
-  "evento_mas_reciente_utc": "2026-12-23T16:20:35+00:00",
+  "eventos_publicados": 2303,
+  "evento_mas_reciente_utc": "2026-12-23T16:28:50+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 18,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-23T10:22:40+00:00",
-      "antiguedad_evento_mas_reciente_min": 369.7
+      "antiguedad_evento_mas_reciente_min": 380.1
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 1988,
-      "eventos_recibidos": 1990,
+      "eventos_validos": 1989,
+      "eventos_recibidos": 1991,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-23T16:20:35+00:00",
-      "antiguedad_evento_mas_reciente_min": 11.8
+      "evento_mas_reciente_utc": "2026-12-23T16:28:50+00:00",
+      "antiguedad_evento_mas_reciente_min": 13.9
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -35,8 +35,8 @@
       "eventos_validos": 564,
       "eventos_recibidos": 566,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-23T15:57:04.809000+00:00",
-      "antiguedad_evento_mas_reciente_min": 35.3
+      "evento_mas_reciente_utc": "2026-12-23T16:21:55.041000+00:00",
+      "antiguedad_evento_mas_reciente_min": 20.8
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-880"
     },
     "emsc": {
-      "id": "20261223_0000260",
-      "fecha_hora_utc": "2026-12-23T16:20:35+00:00",
-      "magnitud": 3.0,
-      "profundidad_km": 10.0,
-      "latitud": -8.17,
-      "longitud": 120.44,
+      "id": "20261223_0000261",
+      "fecha_hora_utc": "2026-12-23T16:28:50+00:00",
+      "magnitud": 2.8,
+      "profundidad_km": 91.7,
+      "latitud": -20.67,
+      "longitud": -68.91,
       "pais": "",
-      "ciudad_referencia": "FLORES REGION, INDONESIA",
+      "ciudad_referencia": "TARAPACA, CHILE",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261223_0000260"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261223_0000261"
     },
     "usgs": {
-      "id": "us7000u83i",
-      "fecha_hora_utc": "2026-12-23T15:57:04.809000+00:00",
-      "magnitud": 4.9,
-      "profundidad_km": 89.38,
-      "latitud": -27.9537,
-      "longitud": -70.026,
+      "id": "us7000u83r",
+      "fecha_hora_utc": "2026-12-23T16:21:55.041000+00:00",
+      "magnitud": 5.3,
+      "profundidad_km": 35.0,
+      "latitud": -57.7781,
+      "longitud": -25.2217,
       "pais": "",
-      "ciudad_referencia": "71 km SSE of Copiapó, Chile",
+      "ciudad_referencia": "South Sandwich Islands region",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83i"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83r"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-23T16:32:23.568285+00:00"
+    "hora_consulta_utc": "2026-12-23T16:42:44.691208+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-23T16:32:23.568285+00:00",
-  "combined_after_dedup": 2302
+  "updated_utc": "2026-12-23T16:42:44.691208+00:00",
+  "combined_after_dedup": 2303
 }
