@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-23T13:07:55.564338+00:00",
+  "actualizado_utc": "2026-12-23T13:12:58.110020+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 189,
   "actualizacion_minutos": 5,
   "igp": 189,
   "emsc": 1965,
-  "usgs": 573,
+  "usgs": 574,
   "duplicados_eliminados": 437,
-  "eventos_publicados": 2290,
-  "evento_mas_reciente_utc": "2026-12-23T12:56:36+00:00",
+  "eventos_publicados": 2291,
+  "evento_mas_reciente_utc": "2026-12-23T13:06:22.388000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 17,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-23T09:21:17+00:00",
-      "antiguedad_evento_mas_reciente_min": 226.6
+      "antiguedad_evento_mas_reciente_min": 231.7
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,17 +26,17 @@
       "eventos_validos": 1965,
       "eventos_recibidos": 1967,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-23T12:56:36+00:00",
-      "antiguedad_evento_mas_reciente_min": 11.3
+      "evento_mas_reciente_utc": "2026-12-23T13:05:26+00:00",
+      "antiguedad_evento_mas_reciente_min": 7.5
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 573,
-      "eventos_recibidos": 575,
+      "eventos_validos": 574,
+      "eventos_recibidos": 576,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-23T12:16:35.875000+00:00",
-      "antiguedad_evento_mas_reciente_min": 51.3
+      "evento_mas_reciente_utc": "2026-12-23T13:06:22.388000+00:00",
+      "antiguedad_evento_mas_reciente_min": 6.6
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-879"
     },
     "emsc": {
-      "id": "20261223_0000192",
-      "fecha_hora_utc": "2026-12-23T12:56:36+00:00",
-      "magnitud": 3.6,
-      "profundidad_km": 20.0,
-      "latitud": 10.238,
-      "longitud": -86.383,
+      "id": "20261223_0000195",
+      "fecha_hora_utc": "2026-12-23T13:05:26+00:00",
+      "magnitud": 3.0,
+      "profundidad_km": 92.1,
+      "latitud": -23.86,
+      "longitud": -68.94,
       "pais": "",
-      "ciudad_referencia": "OFF COAST OF COSTA RICA",
+      "ciudad_referencia": "ANTOFAGASTA, CHILE",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261223_0000192"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261223_0000195"
     },
     "usgs": {
-      "id": "aka2026zimizu",
-      "fecha_hora_utc": "2026-12-23T12:16:35.875000+00:00",
+      "id": "aka2026zinzdg",
+      "fecha_hora_utc": "2026-12-23T13:06:22.388000+00:00",
       "magnitud": 2.5,
-      "profundidad_km": 5.0,
-      "latitud": 56.672,
-      "longitud": -155.203,
+      "profundidad_km": 79.7,
+      "latitud": 62.823,
+      "longitud": -149.629,
       "pais": "",
-      "ciudad_referencia": "69 km WSW of Akhiok, Alaska",
+      "ciudad_referencia": "48 km NNE of Chase, Alaska",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zimizu"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zinzdg"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-23T13:07:55.564338+00:00"
+    "hora_consulta_utc": "2026-12-23T13:12:58.110020+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-23T13:07:55.564338+00:00",
-  "combined_after_dedup": 2290
+  "updated_utc": "2026-12-23T13:12:58.110020+00:00",
+  "combined_after_dedup": 2291
 }
