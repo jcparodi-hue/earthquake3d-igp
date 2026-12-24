@@ -1,56 +1,56 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-24T19:52:17.897789+00:00",
+  "actualizado_utc": "2026-12-24T19:57:55.163115+00:00",
   "periodo_mundial_dias": 10,
-  "igp_historico": 194,
+  "igp_historico": 195,
   "actualizacion_minutos": 5,
-  "igp": 194,
-  "emsc": 2052,
-  "usgs": 564,
-  "duplicados_eliminados": 446,
-  "eventos_publicados": 2364,
+  "igp": 195,
+  "emsc": 2050,
+  "usgs": 563,
+  "duplicados_eliminados": 447,
+  "eventos_publicados": 2361,
   "evento_mas_reciente_utc": "2026-12-24T19:45:53+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 194,
-      "eventos_recibidos": 22,
+      "eventos_validos": 195,
+      "eventos_recibidos": 23,
       "invalidos_rechazados": 0,
-      "evento_mas_reciente_utc": "2026-12-24T17:12:45+00:00",
-      "antiguedad_evento_mas_reciente_min": 159.5
+      "evento_mas_reciente_utc": "2026-12-24T19:39:34+00:00",
+      "antiguedad_evento_mas_reciente_min": 18.4
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2052,
-      "eventos_recibidos": 2054,
+      "eventos_validos": 2050,
+      "eventos_recibidos": 2052,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-24T19:45:53+00:00",
-      "antiguedad_evento_mas_reciente_min": 6.4
+      "antiguedad_evento_mas_reciente_min": 12.0
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 564,
-      "eventos_recibidos": 566,
+      "eventos_validos": 563,
+      "eventos_recibidos": 565,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-24T19:19:40.014000+00:00",
-      "antiguedad_evento_mas_reciente_min": 32.6
+      "antiguedad_evento_mas_reciente_min": 38.3
     }
   },
   "ultimo_evento": {
     "igp": {
-      "id": "2026-884",
-      "fecha_hora_utc": "2026-12-24T17:12:45+00:00",
-      "magnitud": 4.1,
-      "profundidad_km": 58.0,
-      "latitud": -13.17,
-      "longitud": -76.78,
+      "id": "2026-885",
+      "fecha_hora_utc": "2026-12-24T19:39:34+00:00",
+      "magnitud": 3.5,
+      "profundidad_km": 11.0,
+      "latitud": -10.6,
+      "longitud": -74.73,
       "pais": "Perú",
-      "ciudad_referencia": "44 km al O de San Vicente de Cañete, Cañete - Lima",
+      "ciudad_referencia": "39 km al NE de Pichanaqui, Chanchamayo - Junín",
       "fuente": "IGP",
-      "url": "https://ultimosismo.igp.gob.pe/evento/2026-884"
+      "url": "https://ultimosismo.igp.gob.pe/evento/2026-885"
     },
     "emsc": {
       "id": "20261224_0000272",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-24T19:52:17.897789+00:00"
+    "hora_consulta_utc": "2026-12-24T19:57:55.163115+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-24T19:52:17.897789+00:00",
-  "combined_after_dedup": 2364
+  "updated_utc": "2026-12-24T19:57:55.163115+00:00",
+  "combined_after_dedup": 2361
 }
