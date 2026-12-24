@@ -157931,7 +157931,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zkwmot",
     "fecha_primera_recepcion": "2026-12-24T19:21:54.078829+00:00",
-    "fecha_ultima_observacion": "2026-12-24T21:32:28.261445+00:00"
+    "fecha_ultima_observacion": "2026-12-24T21:37:52.201123+00:00"
   },
   "EMSC:20261224_0000266": {
     "id": "20261224_0000266",
@@ -157987,7 +157987,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-885",
     "fecha_primera_recepcion": "2026-12-24T19:57:55.163115+00:00",
-    "fecha_ultima_observacion": "2026-12-24T21:32:28.261445+00:00"
+    "fecha_ultima_observacion": "2026-12-24T21:37:52.201123+00:00"
   },
   "EMSC:20261224_0000274": {
     "id": "20261224_0000274",
@@ -158058,5 +158058,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261224_0000293",
     "fecha_primera_recepcion": "2026-12-24T21:22:48.925312+00:00",
     "fecha_ultima_observacion": "2026-12-24T21:32:28.261445+00:00"
+  },
+  "EMSC:20261224_0000296": {
+    "id": "20261224_0000296",
+    "fecha_hora_utc": "2026-12-24T21:25:30+00:00",
+    "magnitud": 3.5,
+    "profundidad_km": 50.0,
+    "latitud": 36.1,
+    "longitud": 139.9,
+    "pais": "",
+    "ciudad_referencia": "EASTERN HONSHU, JAPAN",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261224_0000296",
+    "fecha_primera_recepcion": "2026-12-24T21:37:52.201123+00:00",
+    "fecha_ultima_observacion": "2026-12-24T21:37:52.201123+00:00"
   }
 }
