@@ -155593,7 +155593,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-880",
     "fecha_primera_recepcion": "2026-12-23T13:33:01.087673+00:00",
-    "fecha_ultima_observacion": "2026-12-24T00:27:20.287505+00:00"
+    "fecha_ultima_observacion": "2026-12-24T00:33:02.458348+00:00"
   },
   "EMSC:20261223_0000203": {
     "id": "20261223_0000203",
@@ -156588,5 +156588,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261223_0000405",
     "fecha_primera_recepcion": "2026-12-24T00:01:59.503243+00:00",
     "fecha_ultima_observacion": "2026-12-24T00:27:20.287505+00:00"
+  },
+  "EMSC:20261224_0000003": {
+    "id": "20261224_0000003",
+    "fecha_hora_utc": "2026-12-24T00:29:31.880000+00:00",
+    "magnitud": 2.7,
+    "profundidad_km": 8.6,
+    "latitud": 37.7962,
+    "longitud": -121.9578,
+    "pais": "",
+    "ciudad_referencia": "SAN FRANCISCO BAY AREA, CALIF.",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261224_0000003",
+    "fecha_primera_recepcion": "2026-12-24T00:33:02.458348+00:00",
+    "fecha_ultima_observacion": "2026-12-24T00:33:02.458348+00:00"
+  },
+  "USGS:nc75483181": {
+    "id": "nc75483181",
+    "fecha_hora_utc": "2026-12-24T00:29:31.880000+00:00",
+    "magnitud": 2.68,
+    "profundidad_km": 8.60999965667725,
+    "latitud": 37.7961654663086,
+    "longitud": -121.957832336426,
+    "pais": "",
+    "ciudad_referencia": "3 km NE of San Ramon, CA",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483181",
+    "fecha_primera_recepcion": "2026-12-24T00:33:02.458348+00:00",
+    "fecha_ultima_observacion": "2026-12-24T00:33:02.458348+00:00"
   }
 }
