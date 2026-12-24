@@ -1,33 +1,33 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-24T01:57:15.156501+00:00",
+  "actualizado_utc": "2026-12-24T02:02:32.120980+00:00",
   "periodo_mundial_dias": 10,
-  "igp_historico": 190,
+  "igp_historico": 191,
   "actualizacion_minutos": 5,
-  "igp": 190,
-  "emsc": 2030,
+  "igp": 191,
+  "emsc": 2032,
   "usgs": 583,
-  "duplicados_eliminados": 449,
-  "eventos_publicados": 2354,
-  "evento_mas_reciente_utc": "2026-12-24T01:45:30+00:00",
+  "duplicados_eliminados": 450,
+  "eventos_publicados": 2356,
+  "evento_mas_reciente_utc": "2026-12-24T01:55:41+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 190,
-      "eventos_recibidos": 18,
+      "eventos_validos": 191,
+      "eventos_recibidos": 19,
       "invalidos_rechazados": 0,
-      "evento_mas_reciente_utc": "2026-12-23T10:22:40+00:00",
-      "antiguedad_evento_mas_reciente_min": 934.6
+      "evento_mas_reciente_utc": "2026-12-24T01:53:06+00:00",
+      "antiguedad_evento_mas_reciente_min": 9.4
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2030,
-      "eventos_recibidos": 2032,
+      "eventos_validos": 2032,
+      "eventos_recibidos": 2034,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-24T01:45:30+00:00",
-      "antiguedad_evento_mas_reciente_min": 11.8
+      "evento_mas_reciente_utc": "2026-12-24T01:55:41+00:00",
+      "antiguedad_evento_mas_reciente_min": 6.9
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,33 +36,33 @@
       "eventos_recibidos": 585,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-24T01:21:55.322000+00:00",
-      "antiguedad_evento_mas_reciente_min": 35.3
+      "antiguedad_evento_mas_reciente_min": 40.6
     }
   },
   "ultimo_evento": {
     "igp": {
-      "id": "2026-880",
-      "fecha_hora_utc": "2026-12-23T10:22:40+00:00",
-      "magnitud": 3.8,
-      "profundidad_km": 109.0,
-      "latitud": -12.59,
-      "longitud": -75.34,
+      "id": "2026-881",
+      "fecha_hora_utc": "2026-12-24T01:53:06+00:00",
+      "magnitud": 4.0,
+      "profundidad_km": 100.0,
+      "latitud": -14.24,
+      "longitud": -73.62,
       "pais": "Perú",
-      "ciudad_referencia": "29 km al S de Huasicancha, Huancayo - Junín",
+      "ciudad_referencia": "14 km al S de Soras, Sucre - Ayacucho",
       "fuente": "IGP",
-      "url": "https://ultimosismo.igp.gob.pe/evento/2026-880"
+      "url": "https://ultimosismo.igp.gob.pe/evento/2026-881"
     },
     "emsc": {
-      "id": "20261224_0000025",
-      "fecha_hora_utc": "2026-12-24T01:45:30+00:00",
-      "magnitud": 3.8,
-      "profundidad_km": 50.0,
-      "latitud": 38.3,
-      "longitud": 141.9,
+      "id": "20261224_0000028",
+      "fecha_hora_utc": "2026-12-24T01:55:41+00:00",
+      "magnitud": 3.1,
+      "profundidad_km": 7.0,
+      "latitud": 38.9688,
+      "longitud": 43.7213,
       "pais": "",
-      "ciudad_referencia": "NEAR EAST COAST OF HONSHU, JAPAN",
+      "ciudad_referencia": "EASTERN TURKEY",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261224_0000025"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261224_0000028"
     },
     "usgs": {
       "id": "aka2026zjmnyb",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-24T01:57:15.156501+00:00"
+    "hora_consulta_utc": "2026-12-24T02:02:32.120980+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-24T01:57:15.156501+00:00",
-  "combined_after_dedup": 2354
+  "updated_utc": "2026-12-24T02:02:32.120980+00:00",
+  "combined_after_dedup": 2356
 }
