@@ -155593,7 +155593,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-880",
     "fecha_primera_recepcion": "2026-12-23T13:33:01.087673+00:00",
-    "fecha_ultima_observacion": "2026-12-24T00:57:47.358011+00:00"
+    "fecha_ultima_observacion": "2026-12-24T01:02:26.150521+00:00"
   },
   "EMSC:20261223_0000203": {
     "id": "20261223_0000203",
@@ -156658,5 +156658,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261224_0000016",
     "fecha_primera_recepcion": "2026-12-24T00:57:47.358011+00:00",
     "fecha_ultima_observacion": "2026-12-24T00:57:47.358011+00:00"
+  },
+  "EMSC:20261224_0000019": {
+    "id": "20261224_0000019",
+    "fecha_hora_utc": "2026-12-24T00:59:07.670000+00:00",
+    "magnitud": 2.6,
+    "profundidad_km": 4.8,
+    "latitud": 37.7985,
+    "longitud": -122.6355,
+    "pais": "",
+    "ciudad_referencia": "OFFSHORE NORTHERN CALIFORNIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261224_0000019",
+    "fecha_primera_recepcion": "2026-12-24T01:02:26.150521+00:00",
+    "fecha_ultima_observacion": "2026-12-24T01:02:26.150521+00:00"
+  },
+  "USGS:nc75483196": {
+    "id": "nc75483196",
+    "fecha_hora_utc": "2026-12-24T00:59:07.670000+00:00",
+    "magnitud": 2.57,
+    "profundidad_km": 4.84000015258789,
+    "latitud": 37.7985000610352,
+    "longitud": -122.635498046875,
+    "pais": "",
+    "ciudad_referencia": "9 km SSW of Muir Beach, CA",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483196",
+    "fecha_primera_recepcion": "2026-12-24T01:02:26.150521+00:00",
+    "fecha_ultima_observacion": "2026-12-24T01:02:26.150521+00:00"
   }
 }
