@@ -1,24 +1,24 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-24T07:47:22.650056+00:00",
+  "actualizado_utc": "2026-12-24T07:52:19.822843+00:00",
   "periodo_mundial_dias": 10,
-  "igp_historico": 191,
+  "igp_historico": 192,
   "actualizacion_minutos": 5,
-  "igp": 191,
+  "igp": 192,
   "emsc": 2044,
   "usgs": 577,
   "duplicados_eliminados": 448,
-  "eventos_publicados": 2364,
-  "evento_mas_reciente_utc": "2026-12-24T07:18:07.948000+00:00",
+  "eventos_publicados": 2365,
+  "evento_mas_reciente_utc": "2026-12-24T07:40:46+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 191,
-      "eventos_recibidos": 19,
+      "eventos_validos": 192,
+      "eventos_recibidos": 20,
       "invalidos_rechazados": 0,
-      "evento_mas_reciente_utc": "2026-12-24T01:53:06+00:00",
-      "antiguedad_evento_mas_reciente_min": 354.3
+      "evento_mas_reciente_utc": "2026-12-24T07:40:46+00:00",
+      "antiguedad_evento_mas_reciente_min": 11.6
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -27,7 +27,7 @@
       "eventos_recibidos": 2046,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-24T07:13:46.210000+00:00",
-      "antiguedad_evento_mas_reciente_min": 33.6
+      "antiguedad_evento_mas_reciente_min": 38.6
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,21 +36,21 @@
       "eventos_recibidos": 579,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-24T07:18:07.948000+00:00",
-      "antiguedad_evento_mas_reciente_min": 29.2
+      "antiguedad_evento_mas_reciente_min": 34.2
     }
   },
   "ultimo_evento": {
     "igp": {
-      "id": "2026-881",
-      "fecha_hora_utc": "2026-12-24T01:53:06+00:00",
-      "magnitud": 4.0,
-      "profundidad_km": 100.0,
-      "latitud": -14.24,
-      "longitud": -73.62,
+      "id": "2026-882",
+      "fecha_hora_utc": "2026-12-24T07:40:46+00:00",
+      "magnitud": 4.7,
+      "profundidad_km": 129.0,
+      "latitud": -10.71,
+      "longitud": -73.67,
       "pais": "Perú",
-      "ciudad_referencia": "14 km al S de Soras, Sucre - Ayacucho",
+      "ciudad_referencia": "10 km al E de Atalaya, Atalaya - Ucayali",
       "fuente": "IGP",
-      "url": "https://ultimosismo.igp.gob.pe/evento/2026-881"
+      "url": "https://ultimosismo.igp.gob.pe/evento/2026-882"
     },
     "emsc": {
       "id": "20261224_0000096",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-24T07:47:22.650056+00:00"
+    "hora_consulta_utc": "2026-12-24T07:52:19.822843+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-24T07:47:22.650056+00:00",
-  "combined_after_dedup": 2364
+  "updated_utc": "2026-12-24T07:52:19.822843+00:00",
+  "combined_after_dedup": 2365
 }

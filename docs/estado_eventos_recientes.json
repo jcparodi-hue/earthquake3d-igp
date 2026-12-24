@@ -157147,7 +157147,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjykue",
     "fecha_primera_recepcion": "2026-12-24T07:22:24.583630+00:00",
-    "fecha_ultima_observacion": "2026-12-24T07:47:22.650056+00:00"
+    "fecha_ultima_observacion": "2026-12-24T07:52:19.822843+00:00"
   },
   "EMSC:20261224_0000096": {
     "id": "20261224_0000096",
@@ -157161,6 +157161,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261224_0000096",
     "fecha_primera_recepcion": "2026-12-24T07:26:40.629409+00:00",
-    "fecha_ultima_observacion": "2026-12-24T07:47:22.650056+00:00"
+    "fecha_ultima_observacion": "2026-12-24T07:52:19.822843+00:00"
+  },
+  "IGP:2026-882": {
+    "id": "2026-882",
+    "fecha_hora_utc": "2026-12-24T07:40:46+00:00",
+    "magnitud": 4.7,
+    "profundidad_km": 129.0,
+    "latitud": -10.71,
+    "longitud": -73.67,
+    "pais": "Perú",
+    "ciudad_referencia": "10 km al E de Atalaya, Atalaya - Ucayali",
+    "fuente": "IGP",
+    "url": "https://ultimosismo.igp.gob.pe/evento/2026-882",
+    "fecha_primera_recepcion": "2026-12-24T07:52:19.822843+00:00",
+    "fecha_ultima_observacion": "2026-12-24T07:52:19.822843+00:00"
   }
 }
