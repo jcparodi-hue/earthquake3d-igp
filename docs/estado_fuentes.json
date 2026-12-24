@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-24T09:37:48.914590+00:00",
+  "actualizado_utc": "2026-12-24T09:42:54.381904+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 192,
   "actualizacion_minutos": 5,
   "igp": 192,
-  "emsc": 2037,
+  "emsc": 2038,
   "usgs": 577,
   "duplicados_eliminados": 447,
-  "eventos_publicados": 2359,
-  "evento_mas_reciente_utc": "2026-12-24T09:27:47+00:00",
+  "eventos_publicados": 2360,
+  "evento_mas_reciente_utc": "2026-12-24T09:32:19.300000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 20,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-24T07:40:46+00:00",
-      "antiguedad_evento_mas_reciente_min": 117.0
+      "antiguedad_evento_mas_reciente_min": 122.1
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2037,
-      "eventos_recibidos": 2039,
+      "eventos_validos": 2038,
+      "eventos_recibidos": 2040,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-24T09:27:47+00:00",
-      "antiguedad_evento_mas_reciente_min": 10.0
+      "evento_mas_reciente_utc": "2026-12-24T09:32:19.300000+00:00",
+      "antiguedad_evento_mas_reciente_min": 10.6
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 579,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-24T08:51:35.971000+00:00",
-      "antiguedad_evento_mas_reciente_min": 46.2
+      "antiguedad_evento_mas_reciente_min": 51.3
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-882"
     },
     "emsc": {
-      "id": "20261224_0000121",
-      "fecha_hora_utc": "2026-12-24T09:27:47+00:00",
-      "magnitud": 2.8,
-      "profundidad_km": 98.0,
-      "latitud": -31.21,
-      "longitud": -69.06,
+      "id": "20261224_0000122",
+      "fecha_hora_utc": "2026-12-24T09:32:19.300000+00:00",
+      "magnitud": 3.1,
+      "profundidad_km": 5.0,
+      "latitud": 38.9333,
+      "longitud": 43.715,
       "pais": "",
-      "ciudad_referencia": "SAN JUAN, ARGENTINA",
+      "ciudad_referencia": "EASTERN TURKEY",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261224_0000121"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261224_0000122"
     },
     "usgs": {
       "id": "aka2026zkbnmy",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-24T09:37:48.914590+00:00"
+    "hora_consulta_utc": "2026-12-24T09:42:54.381904+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-24T09:37:48.914590+00:00",
-  "combined_after_dedup": 2359
+  "updated_utc": "2026-12-24T09:42:54.381904+00:00",
+  "combined_after_dedup": 2360
 }
