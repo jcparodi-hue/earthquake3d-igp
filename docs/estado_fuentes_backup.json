@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-24T14:46:52.767560+00:00",
+  "actualizado_utc": "2026-12-24T14:51:52.962783+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 193,
   "actualizacion_minutos": 5,
   "igp": 193,
   "emsc": 2053,
-  "usgs": 570,
+  "usgs": 569,
   "duplicados_eliminados": 447,
-  "eventos_publicados": 2369,
-  "evento_mas_reciente_utc": "2026-12-24T14:41:51+00:00",
+  "eventos_publicados": 2368,
+  "evento_mas_reciente_utc": "2026-12-24T14:41:50+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 21,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-24T11:10:22+00:00",
-      "antiguedad_evento_mas_reciente_min": 216.5
+      "antiguedad_evento_mas_reciente_min": 221.5
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,17 +26,17 @@
       "eventos_validos": 2053,
       "eventos_recibidos": 2055,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-24T14:41:51+00:00",
-      "antiguedad_evento_mas_reciente_min": 5.0
+      "evento_mas_reciente_utc": "2026-12-24T14:41:50+00:00",
+      "antiguedad_evento_mas_reciente_min": 10.0
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 570,
-      "eventos_recibidos": 572,
+      "eventos_validos": 569,
+      "eventos_recibidos": 571,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-24T14:35:14.716000+00:00",
-      "antiguedad_evento_mas_reciente_min": 11.6
+      "antiguedad_evento_mas_reciente_min": 16.6
     }
   },
   "ultimo_evento": {
@@ -54,11 +54,11 @@
     },
     "emsc": {
       "id": "20261224_0000208",
-      "fecha_hora_utc": "2026-12-24T14:41:51+00:00",
-      "magnitud": 3.7,
-      "profundidad_km": 63.2,
-      "latitud": -35.48,
-      "longitud": -71.36,
+      "fecha_hora_utc": "2026-12-24T14:41:50+00:00",
+      "magnitud": 3.6,
+      "profundidad_km": 92.3,
+      "latitud": -35.52,
+      "longitud": -71.28,
       "pais": "",
       "ciudad_referencia": "MAULE, CHILE",
       "fuente": "EMSC",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-24T14:46:52.767560+00:00"
+    "hora_consulta_utc": "2026-12-24T14:51:52.962783+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-24T14:46:52.767560+00:00",
-  "combined_after_dedup": 2369
+  "updated_utc": "2026-12-24T14:51:52.962783+00:00",
+  "combined_after_dedup": 2368
 }
