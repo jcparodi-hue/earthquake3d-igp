@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-24T00:37:47.613584+00:00",
+  "actualizado_utc": "2026-12-24T00:42:20.999061+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 190,
   "actualizacion_minutos": 5,
@@ -18,7 +18,7 @@
       "eventos_recibidos": 18,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-23T10:22:40+00:00",
-      "antiguedad_evento_mas_reciente_min": 855.1
+      "antiguedad_evento_mas_reciente_min": 859.7
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -27,7 +27,7 @@
       "eventos_recibidos": 2036,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-24T00:35:54.960000+00:00",
-      "antiguedad_evento_mas_reciente_min": 1.9
+      "antiguedad_evento_mas_reciente_min": 6.4
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 588,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-24T00:35:54.960000+00:00",
-      "antiguedad_evento_mas_reciente_min": 1.9
+      "antiguedad_evento_mas_reciente_min": 6.4
     }
   },
   "ultimo_evento": {
@@ -55,7 +55,7 @@
     "emsc": {
       "id": "20261224_0000005",
       "fecha_hora_utc": "2026-12-24T00:35:54.960000+00:00",
-      "magnitud": 2.9,
+      "magnitud": 2.6,
       "profundidad_km": 7.4,
       "latitud": 38.8297,
       "longitud": -120.0042,
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-24T00:37:47.613584+00:00"
+    "hora_consulta_utc": "2026-12-24T00:42:20.999061+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-24T00:37:47.613584+00:00",
+  "updated_utc": "2026-12-24T00:42:20.999061+00:00",
   "combined_after_dedup": 2359
 }
