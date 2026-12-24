@@ -156755,7 +156755,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-881",
     "fecha_primera_recepcion": "2026-12-24T02:02:32.120980+00:00",
-    "fecha_ultima_observacion": "2026-12-24T04:21:43.080631+00:00"
+    "fecha_ultima_observacion": "2026-12-24T04:27:21.779371+00:00"
   },
   "EMSC:20261224_0000028": {
     "id": "20261224_0000028",
@@ -156913,16 +156913,30 @@
   },
   "EMSC:20261224_0000056": {
     "id": "20261224_0000056",
-    "fecha_hora_utc": "2026-12-24T04:06:30.280000+00:00",
-    "magnitud": 4.9,
-    "profundidad_km": 42.0,
-    "latitud": 34.7969,
-    "longitud": 141.0577,
+    "fecha_hora_utc": "2026-12-24T04:06:29.632000+00:00",
+    "magnitud": 5.1,
+    "profundidad_km": 42.4,
+    "latitud": 34.6553,
+    "longitud": 141.0788,
     "pais": "",
     "ciudad_referencia": "OFF EAST COAST OF HONSHU, JAPAN",
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261224_0000056",
     "fecha_primera_recepcion": "2026-12-24T04:17:51.163677+00:00",
-    "fecha_ultima_observacion": "2026-12-24T04:21:43.080631+00:00"
+    "fecha_ultima_observacion": "2026-12-24T04:27:21.779371+00:00"
+  },
+  "USGS:us7000u89g": {
+    "id": "us7000u89g",
+    "fecha_hora_utc": "2026-12-24T04:06:29.632000+00:00",
+    "magnitud": 5.1,
+    "profundidad_km": 42.351,
+    "latitud": 34.6553,
+    "longitud": 141.0788,
+    "pais": "",
+    "ciudad_referencia": "88 km SE of Shinmachi, Japan",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89g",
+    "fecha_primera_recepcion": "2026-12-24T04:27:21.779371+00:00",
+    "fecha_ultima_observacion": "2026-12-24T04:27:21.779371+00:00"
   }
 }
