@@ -157931,7 +157931,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zkwmot",
     "fecha_primera_recepcion": "2026-12-24T19:21:54.078829+00:00",
-    "fecha_ultima_observacion": "2026-12-24T22:32:26.726858+00:00"
+    "fecha_ultima_observacion": "2026-12-24T22:36:50.271398+00:00"
   },
   "EMSC:20261224_0000266": {
     "id": "20261224_0000266",
@@ -157987,7 +157987,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-885",
     "fecha_primera_recepcion": "2026-12-24T19:57:55.163115+00:00",
-    "fecha_ultima_observacion": "2026-12-24T22:32:26.726858+00:00"
+    "fecha_ultima_observacion": "2026-12-24T22:36:50.271398+00:00"
   },
   "EMSC:20261224_0000274": {
     "id": "20261224_0000274",
@@ -158114,5 +158114,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261224_0000305",
     "fecha_primera_recepcion": "2026-12-24T22:27:50.704843+00:00",
     "fecha_ultima_observacion": "2026-12-24T22:32:26.726858+00:00"
+  },
+  "EMSC:20261224_0000308": {
+    "id": "20261224_0000308",
+    "fecha_hora_utc": "2026-12-24T22:28:14.512310+00:00",
+    "magnitud": 3.6,
+    "profundidad_km": 182.2,
+    "latitud": -35.8822,
+    "longitud": 178.0589,
+    "pais": "",
+    "ciudad_referencia": "OFF E. COAST OF N. ISLAND, N.Z.",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261224_0000308",
+    "fecha_primera_recepcion": "2026-12-24T22:36:50.271398+00:00",
+    "fecha_ultima_observacion": "2026-12-24T22:36:50.271398+00:00"
   }
 }
