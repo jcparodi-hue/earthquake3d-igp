@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-25T14:17:28.312025+00:00",
+  "actualizado_utc": "2026-12-25T14:22:59.562345+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 198,
   "actualizacion_minutos": 5,
@@ -9,7 +9,7 @@
   "usgs": 536,
   "duplicados_eliminados": 436,
   "eventos_publicados": 2353,
-  "evento_mas_reciente_utc": "2026-12-25T14:01:00+00:00",
+  "evento_mas_reciente_utc": "2026-12-25T14:11:20+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 25,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-25T11:58:52+00:00",
-      "antiguedad_evento_mas_reciente_min": 138.6
+      "antiguedad_evento_mas_reciente_min": 144.1
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,8 +26,8 @@
       "eventos_validos": 2055,
       "eventos_recibidos": 2057,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-25T14:01:00+00:00",
-      "antiguedad_evento_mas_reciente_min": 16.5
+      "evento_mas_reciente_utc": "2026-12-25T14:11:20+00:00",
+      "antiguedad_evento_mas_reciente_min": 11.7
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 538,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-25T11:45:56.417000+00:00",
-      "antiguedad_evento_mas_reciente_min": 151.5
+      "antiguedad_evento_mas_reciente_min": 157.1
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-888"
     },
     "emsc": {
-      "id": "20261225_0000179",
-      "fecha_hora_utc": "2026-12-25T14:01:00+00:00",
-      "magnitud": 3.3,
-      "profundidad_km": 34.0,
-      "latitud": 6.0598,
-      "longitud": -83.7951,
+      "id": "20261225_0000194",
+      "fecha_hora_utc": "2026-12-25T14:11:20+00:00",
+      "magnitud": 3.8,
+      "profundidad_km": 3.0,
+      "latitud": 5.706,
+      "longitud": -83.8534,
       "pais": "",
       "ciudad_referencia": "OFF COAST OF CENTRAL AMERICA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261225_0000179"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261225_0000194"
     },
     "usgs": {
       "id": "us7000u8gw",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-25T14:17:28.312025+00:00"
+    "hora_consulta_utc": "2026-12-25T14:22:59.562345+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-25T14:17:28.312025+00:00",
+  "updated_utc": "2026-12-25T14:22:59.562345+00:00",
   "combined_after_dedup": 2353
 }
