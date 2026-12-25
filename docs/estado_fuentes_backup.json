@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-25T16:26:47.404898+00:00",
+  "actualizado_utc": "2026-12-25T16:33:02.668009+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 199,
   "actualizacion_minutos": 5,
   "igp": 199,
   "emsc": 2065,
-  "usgs": 541,
-  "duplicados_eliminados": 441,
-  "eventos_publicados": 2364,
-  "evento_mas_reciente_utc": "2026-12-25T16:02:41+00:00",
+  "usgs": 543,
+  "duplicados_eliminados": 442,
+  "eventos_publicados": 2365,
+  "evento_mas_reciente_utc": "2026-12-25T16:26:57.567000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 26,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-25T15:55:59+00:00",
-      "antiguedad_evento_mas_reciente_min": 30.8
+      "antiguedad_evento_mas_reciente_min": 37.1
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,17 +26,17 @@
       "eventos_validos": 2065,
       "eventos_recibidos": 2067,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-25T16:02:41+00:00",
-      "antiguedad_evento_mas_reciente_min": 24.1
+      "evento_mas_reciente_utc": "2026-12-25T16:25:41.870000+00:00",
+      "antiguedad_evento_mas_reciente_min": 7.3
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 541,
-      "eventos_recibidos": 543,
+      "eventos_validos": 543,
+      "eventos_recibidos": 545,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-25T15:57:04.909000+00:00",
-      "antiguedad_evento_mas_reciente_min": 29.7
+      "evento_mas_reciente_utc": "2026-12-25T16:26:57.567000+00:00",
+      "antiguedad_evento_mas_reciente_min": 6.1
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-889"
     },
     "emsc": {
-      "id": "20261225_0000229",
-      "fecha_hora_utc": "2026-12-25T16:02:41+00:00",
-      "magnitud": 2.7,
-      "profundidad_km": 118.1,
-      "latitud": -21.08,
-      "longitud": -69.02,
+      "id": "20261225_0000230",
+      "fecha_hora_utc": "2026-12-25T16:25:41.870000+00:00",
+      "magnitud": 3.0,
+      "profundidad_km": 3.0,
+      "latitud": 19.3443,
+      "longitud": -155.1227,
       "pais": "",
-      "ciudad_referencia": "TARAPACA, CHILE",
+      "ciudad_referencia": "ISLAND OF HAWAII, HAWAII",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261225_0000229"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261225_0000230"
     },
     "usgs": {
-      "id": "aka2026zmltiz",
-      "fecha_hora_utc": "2026-12-25T15:57:04.909000+00:00",
-      "magnitud": 3.7,
-      "profundidad_km": 13.5,
-      "latitud": 59.576,
-      "longitud": -139.01,
+      "id": "aka2026zmmtgr",
+      "fecha_hora_utc": "2026-12-25T16:26:57.567000+00:00",
+      "magnitud": 2.7,
+      "profundidad_km": 0.1,
+      "latitud": 59.56,
+      "longitud": -138.97,
       "pais": "",
-      "ciudad_referencia": "40 km E of Yakutat, Alaska",
+      "ciudad_referencia": "42 km E of Yakutat, Alaska",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmltiz"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmmtgr"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-25T16:26:47.404898+00:00"
+    "hora_consulta_utc": "2026-12-25T16:33:02.668009+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-25T16:26:47.404898+00:00",
-  "combined_after_dedup": 2364
+  "updated_utc": "2026-12-25T16:33:02.668009+00:00",
+  "combined_after_dedup": 2365
 }

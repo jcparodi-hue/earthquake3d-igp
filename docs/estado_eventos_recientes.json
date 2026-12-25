@@ -159401,7 +159401,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-889",
     "fecha_primera_recepcion": "2026-12-25T16:06:55.526921+00:00",
-    "fecha_ultima_observacion": "2026-12-25T16:26:47.404898+00:00"
+    "fecha_ultima_observacion": "2026-12-25T16:33:02.668009+00:00"
   },
   "EMSC:20261225_0000229": {
     "id": "20261225_0000229",
@@ -159416,5 +159416,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261225_0000229",
     "fecha_primera_recepcion": "2026-12-25T16:16:49.598503+00:00",
     "fecha_ultima_observacion": "2026-12-25T16:26:47.404898+00:00"
+  },
+  "EMSC:20261225_0000230": {
+    "id": "20261225_0000230",
+    "fecha_hora_utc": "2026-12-25T16:25:41.870000+00:00",
+    "magnitud": 3.0,
+    "profundidad_km": 3.0,
+    "latitud": 19.3443,
+    "longitud": -155.1227,
+    "pais": "",
+    "ciudad_referencia": "ISLAND OF HAWAII, HAWAII",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261225_0000230",
+    "fecha_primera_recepcion": "2026-12-25T16:33:02.668009+00:00",
+    "fecha_ultima_observacion": "2026-12-25T16:33:02.668009+00:00"
+  },
+  "USGS:aka2026zmmtgr": {
+    "id": "aka2026zmmtgr",
+    "fecha_hora_utc": "2026-12-25T16:26:57.567000+00:00",
+    "magnitud": 2.7,
+    "profundidad_km": 0.1,
+    "latitud": 59.56,
+    "longitud": -138.97,
+    "pais": "",
+    "ciudad_referencia": "42 km E of Yakutat, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmmtgr",
+    "fecha_primera_recepcion": "2026-12-25T16:33:02.668009+00:00",
+    "fecha_ultima_observacion": "2026-12-25T16:33:02.668009+00:00"
   }
 }
