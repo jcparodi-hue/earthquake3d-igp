@@ -158253,7 +158253,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-886",
     "fecha_primera_recepcion": "2026-12-25T00:57:51.063566+00:00",
-    "fecha_ultima_observacion": "2026-12-25T02:26:39.882884+00:00"
+    "fecha_ultima_observacion": "2026-12-25T02:32:23.846950+00:00"
   },
   "EMSC:20261225_0000009": {
     "id": "20261225_0000009",
@@ -158366,5 +158366,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261225_0000025",
     "fecha_primera_recepcion": "2026-12-25T02:22:49.705426+00:00",
     "fecha_ultima_observacion": "2026-12-25T02:26:39.882884+00:00"
+  },
+  "EMSC:20261225_0000032": {
+    "id": "20261225_0000032",
+    "fecha_hora_utc": "2026-12-25T02:26:26+00:00",
+    "magnitud": 3.5,
+    "profundidad_km": 25.8,
+    "latitud": -28.71,
+    "longitud": -71.46,
+    "pais": "",
+    "ciudad_referencia": "OFFSHORE ATACAMA, CHILE",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261225_0000032",
+    "fecha_primera_recepcion": "2026-12-25T02:32:23.846950+00:00",
+    "fecha_ultima_observacion": "2026-12-25T02:32:23.846950+00:00"
+  },
+  "USGS:pr71542103": {
+    "id": "pr71542103",
+    "fecha_hora_utc": "2026-12-25T01:45:45.570000+00:00",
+    "magnitud": 3.0,
+    "profundidad_km": 21.25,
+    "latitud": 18.9416666666667,
+    "longitud": -66.9886666666667,
+    "pais": "",
+    "ciudad_referencia": "48 km N of Isabela, Puerto Rico",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542103",
+    "fecha_primera_recepcion": "2026-12-25T02:32:23.846950+00:00",
+    "fecha_ultima_observacion": "2026-12-25T02:32:23.846950+00:00"
   }
 }
