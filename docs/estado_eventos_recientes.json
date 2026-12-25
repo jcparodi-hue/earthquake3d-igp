@@ -158505,7 +158505,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-887",
     "fecha_primera_recepcion": "2026-12-25T03:32:12.566327+00:00",
-    "fecha_ultima_observacion": "2026-12-25T09:07:54.781731+00:00"
+    "fecha_ultima_observacion": "2026-12-25T09:13:03.912148+00:00"
   },
   "EMSC:20261225_0000048": {
     "id": "20261225_0000048",
@@ -158869,6 +158869,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261225_0000108",
     "fecha_primera_recepcion": "2026-12-25T08:46:47.106076+00:00",
-    "fecha_ultima_observacion": "2026-12-25T09:07:54.781731+00:00"
+    "fecha_ultima_observacion": "2026-12-25T09:13:03.912148+00:00"
+  },
+  "USGS:us7000u8fm": {
+    "id": "us7000u8fm",
+    "fecha_hora_utc": "2026-12-25T08:26:37.205000+00:00",
+    "magnitud": 4.4,
+    "profundidad_km": 10.0,
+    "latitud": 25.7479,
+    "longitud": 124.7601,
+    "pais": "",
+    "ciudad_referencia": "117 km NNW of Hirara, Japan",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8fm",
+    "fecha_primera_recepcion": "2026-12-25T09:13:03.912148+00:00",
+    "fecha_ultima_observacion": "2026-12-25T09:13:03.912148+00:00"
   }
 }
