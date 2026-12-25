@@ -159821,7 +159821,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-890",
     "fecha_primera_recepcion": "2026-12-25T21:07:53.045110+00:00",
-    "fecha_ultima_observacion": "2026-12-25T23:07:24.650950+00:00"
+    "fecha_ultima_observacion": "2026-12-25T23:11:45.992939+00:00"
   },
   "EMSC:20261225_0000301": {
     "id": "20261225_0000301",
@@ -159976,5 +159976,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261225_0000333",
     "fecha_primera_recepcion": "2026-12-25T23:07:24.650950+00:00",
     "fecha_ultima_observacion": "2026-12-25T23:07:24.650950+00:00"
+  },
+  "EMSC:20261225_0000337": {
+    "id": "20261225_0000337",
+    "fecha_hora_utc": "2026-12-25T22:55:45+00:00",
+    "magnitud": 3.9,
+    "profundidad_km": 7.0,
+    "latitud": 29.09,
+    "longitud": 105.44,
+    "pais": "",
+    "ciudad_referencia": "SICHUAN-CHONGQING BDR REG, CHINA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261225_0000337",
+    "fecha_primera_recepcion": "2026-12-25T23:11:45.992939+00:00",
+    "fecha_ultima_observacion": "2026-12-25T23:11:45.992939+00:00"
+  },
+  "USGS:aka2026zmzzje": {
+    "id": "aka2026zmzzje",
+    "fecha_hora_utc": "2026-12-25T23:03:51.856000+00:00",
+    "magnitud": 2.6,
+    "profundidad_km": 98.5,
+    "latitud": 62.858,
+    "longitud": -150.791,
+    "pais": "",
+    "ciudad_referencia": "40 km N of Petersville, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmzzje",
+    "fecha_primera_recepcion": "2026-12-25T23:11:45.992939+00:00",
+    "fecha_ultima_observacion": "2026-12-25T23:11:45.992939+00:00"
   }
 }
