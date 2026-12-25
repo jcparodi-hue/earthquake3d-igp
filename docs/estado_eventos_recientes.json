@@ -159401,7 +159401,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-889",
     "fecha_primera_recepcion": "2026-12-25T16:06:55.526921+00:00",
-    "fecha_ultima_observacion": "2026-12-25T19:28:22.095599+00:00"
+    "fecha_ultima_observacion": "2026-12-25T19:31:52.510900+00:00"
   },
   "EMSC:20261225_0000229": {
     "id": "20261225_0000229",
@@ -159654,5 +159654,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261225_0000263",
     "fecha_primera_recepcion": "2026-12-25T19:23:00.081236+00:00",
     "fecha_ultima_observacion": "2026-12-25T19:28:22.095599+00:00"
+  },
+  "EMSC:20261225_0000265": {
+    "id": "20261225_0000265",
+    "fecha_hora_utc": "2026-12-25T19:23:45+00:00",
+    "magnitud": 3.8,
+    "profundidad_km": 220.5,
+    "latitud": -23.15,
+    "longitud": -66.86,
+    "pais": "",
+    "ciudad_referencia": "JUJUY, ARGENTINA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261225_0000265",
+    "fecha_primera_recepcion": "2026-12-25T19:31:52.510900+00:00",
+    "fecha_ultima_observacion": "2026-12-25T19:31:52.510900+00:00"
+  },
+  "USGS:aka2026zmsvtl": {
+    "id": "aka2026zmsvtl",
+    "fecha_hora_utc": "2026-12-25T19:29:48.560000+00:00",
+    "magnitud": 2.6,
+    "profundidad_km": 5.0,
+    "latitud": 63.461,
+    "longitud": -147.757,
+    "pais": "",
+    "ciudad_referencia": "60 km E of Cantwell, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmsvtl",
+    "fecha_primera_recepcion": "2026-12-25T19:31:52.510900+00:00",
+    "fecha_ultima_observacion": "2026-12-25T19:31:52.510900+00:00"
   }
 }
