@@ -1,24 +1,24 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-25T12:06:57.932668+00:00",
+  "actualizado_utc": "2026-12-25T12:12:17.689245+00:00",
   "periodo_mundial_dias": 10,
-  "igp_historico": 197,
+  "igp_historico": 198,
   "actualizacion_minutos": 5,
-  "igp": 197,
+  "igp": 198,
   "emsc": 2052,
   "usgs": 540,
   "duplicados_eliminados": 440,
-  "eventos_publicados": 2349,
-  "evento_mas_reciente_utc": "2026-12-25T11:58:26+00:00",
+  "eventos_publicados": 2350,
+  "evento_mas_reciente_utc": "2026-12-25T12:01:02+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 197,
-      "eventos_recibidos": 24,
+      "eventos_validos": 198,
+      "eventos_recibidos": 25,
       "invalidos_rechazados": 0,
-      "evento_mas_reciente_utc": "2026-12-25T03:26:58+00:00",
-      "antiguedad_evento_mas_reciente_min": 520.0
+      "evento_mas_reciente_utc": "2026-12-25T11:58:52+00:00",
+      "antiguedad_evento_mas_reciente_min": 13.4
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,8 +26,8 @@
       "eventos_validos": 2052,
       "eventos_recibidos": 2054,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-25T11:58:26+00:00",
-      "antiguedad_evento_mas_reciente_min": 8.5
+      "evento_mas_reciente_utc": "2026-12-25T12:01:02+00:00",
+      "antiguedad_evento_mas_reciente_min": 11.3
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,33 +36,33 @@
       "eventos_recibidos": 542,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-25T11:45:56.417000+00:00",
-      "antiguedad_evento_mas_reciente_min": 21.0
+      "antiguedad_evento_mas_reciente_min": 26.4
     }
   },
   "ultimo_evento": {
     "igp": {
-      "id": "2026-887",
-      "fecha_hora_utc": "2026-12-25T03:26:58+00:00",
-      "magnitud": 3.7,
-      "profundidad_km": 58.0,
-      "latitud": -11.48,
-      "longitud": -77.76,
+      "id": "2026-888",
+      "fecha_hora_utc": "2026-12-25T11:58:52+00:00",
+      "magnitud": 3.5,
+      "profundidad_km": 49.0,
+      "latitud": -11.09,
+      "longitud": -78.3,
       "pais": "Perú",
-      "ciudad_referencia": "45 km al SO de Huacho, Huaura - Lima",
+      "ciudad_referencia": "69 km al SO de Supe Puerto, Barranca - Lima",
       "fuente": "IGP",
-      "url": "https://ultimosismo.igp.gob.pe/evento/2026-887"
+      "url": "https://ultimosismo.igp.gob.pe/evento/2026-888"
     },
     "emsc": {
-      "id": "20261225_0000155",
-      "fecha_hora_utc": "2026-12-25T11:58:26+00:00",
-      "magnitud": 2.7,
-      "profundidad_km": 205.2,
-      "latitud": -24.11,
-      "longitud": -67.41,
+      "id": "20261225_0000156",
+      "fecha_hora_utc": "2026-12-25T12:01:02+00:00",
+      "magnitud": 2.9,
+      "profundidad_km": 12.0,
+      "latitud": 8.7541,
+      "longitud": -84.1481,
       "pais": "",
-      "ciudad_referencia": "SALTA, ARGENTINA",
+      "ciudad_referencia": "OFF COAST OF COSTA RICA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261225_0000155"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261225_0000156"
     },
     "usgs": {
       "id": "us7000u8gw",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-25T12:06:57.932668+00:00"
+    "hora_consulta_utc": "2026-12-25T12:12:17.689245+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-25T12:06:57.932668+00:00",
-  "combined_after_dedup": 2349
+  "updated_utc": "2026-12-25T12:12:17.689245+00:00",
+  "combined_after_dedup": 2350
 }
