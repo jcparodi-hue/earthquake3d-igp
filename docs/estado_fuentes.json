@@ -1,11 +1,11 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-25T16:02:05.670163+00:00",
+  "actualizado_utc": "2026-12-25T16:06:55.526921+00:00",
   "periodo_mundial_dias": 10,
-  "igp_historico": 198,
+  "igp_historico": 199,
   "actualizacion_minutos": 5,
-  "igp": 198,
-  "emsc": 2065,
+  "igp": 199,
+  "emsc": 2064,
   "usgs": 541,
   "duplicados_eliminados": 440,
   "eventos_publicados": 2364,
@@ -14,20 +14,20 @@
     "igp": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 198,
-      "eventos_recibidos": 25,
+      "eventos_validos": 199,
+      "eventos_recibidos": 26,
       "invalidos_rechazados": 0,
-      "evento_mas_reciente_utc": "2026-12-25T11:58:52+00:00",
-      "antiguedad_evento_mas_reciente_min": 243.2
+      "evento_mas_reciente_utc": "2026-12-25T15:55:59+00:00",
+      "antiguedad_evento_mas_reciente_min": 10.9
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2065,
-      "eventos_recibidos": 2067,
+      "eventos_validos": 2064,
+      "eventos_recibidos": 2066,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-25T15:57:04.909386+00:00",
-      "antiguedad_evento_mas_reciente_min": 5.0
+      "antiguedad_evento_mas_reciente_min": 9.8
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,21 +36,21 @@
       "eventos_recibidos": 543,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-25T15:57:04.909000+00:00",
-      "antiguedad_evento_mas_reciente_min": 5.0
+      "antiguedad_evento_mas_reciente_min": 9.8
     }
   },
   "ultimo_evento": {
     "igp": {
-      "id": "2026-888",
-      "fecha_hora_utc": "2026-12-25T11:58:52+00:00",
+      "id": "2026-889",
+      "fecha_hora_utc": "2026-12-25T15:55:59+00:00",
       "magnitud": 3.5,
-      "profundidad_km": 49.0,
-      "latitud": -11.09,
-      "longitud": -78.3,
+      "profundidad_km": 18.0,
+      "latitud": -17.5,
+      "longitud": -70.71,
       "pais": "Perú",
-      "ciudad_referencia": "69 km al SO de Supe Puerto, Barranca - Lima",
+      "ciudad_referencia": "14 km al NE de Locumba, Jorge Basadre - Tacna",
       "fuente": "IGP",
-      "url": "https://ultimosismo.igp.gob.pe/evento/2026-888"
+      "url": "https://ultimosismo.igp.gob.pe/evento/2026-889"
     },
     "emsc": {
       "id": "20261225_0000224",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-25T16:02:05.670163+00:00"
+    "hora_consulta_utc": "2026-12-25T16:06:55.526921+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-25T16:02:05.670163+00:00",
+  "updated_utc": "2026-12-25T16:06:55.526921+00:00",
   "combined_after_dedup": 2364
 }
