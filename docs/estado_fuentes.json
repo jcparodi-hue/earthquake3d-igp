@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-25T15:22:08.278031+00:00",
+  "actualizado_utc": "2026-12-25T15:27:25.591923+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 198,
   "actualizacion_minutos": 5,
   "igp": 198,
-  "emsc": 2060,
+  "emsc": 2058,
   "usgs": 536,
-  "duplicados_eliminados": 436,
-  "eventos_publicados": 2358,
-  "evento_mas_reciente_utc": "2026-12-25T15:11:23+00:00",
+  "duplicados_eliminados": 435,
+  "eventos_publicados": 2357,
+  "evento_mas_reciente_utc": "2026-12-25T15:22:38.472000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 25,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-25T11:58:52+00:00",
-      "antiguedad_evento_mas_reciente_min": 203.3
+      "antiguedad_evento_mas_reciente_min": 208.6
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2060,
-      "eventos_recibidos": 2062,
+      "eventos_validos": 2058,
+      "eventos_recibidos": 2060,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-25T15:11:23+00:00",
-      "antiguedad_evento_mas_reciente_min": 10.8
+      "antiguedad_evento_mas_reciente_min": 16.0
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -35,8 +35,8 @@
       "eventos_validos": 536,
       "eventos_recibidos": 538,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-25T14:21:04.987000+00:00",
-      "antiguedad_evento_mas_reciente_min": 61.1
+      "evento_mas_reciente_utc": "2026-12-25T15:22:38.472000+00:00",
+      "antiguedad_evento_mas_reciente_min": 4.8
     }
   },
   "ultimo_evento": {
@@ -65,24 +65,24 @@
       "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261225_0000208"
     },
     "usgs": {
-      "id": "aka2026zmioau",
-      "fecha_hora_utc": "2026-12-25T14:21:04.987000+00:00",
-      "magnitud": 2.7,
-      "profundidad_km": 12.3,
-      "latitud": 57.634,
-      "longitud": -150.989,
+      "id": "aka2026zmkple",
+      "fecha_hora_utc": "2026-12-25T15:22:38.472000+00:00",
+      "magnitud": 2.6,
+      "profundidad_km": 16.3,
+      "latitud": 56.292,
+      "longitud": -156.582,
       "pais": "",
-      "ciudad_referencia": "77 km E of Chiniak, Alaska",
+      "ciudad_referencia": "112 km E of Chignik, Alaska",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmioau"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmkple"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-25T15:22:08.278031+00:00"
+    "hora_consulta_utc": "2026-12-25T15:27:25.591923+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-25T15:22:08.278031+00:00",
-  "combined_after_dedup": 2358
+  "updated_utc": "2026-12-25T15:27:25.591923+00:00",
+  "combined_after_dedup": 2357
 }
