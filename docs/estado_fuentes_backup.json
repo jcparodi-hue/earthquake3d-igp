@@ -1,14 +1,14 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-26T00:52:53.935790+00:00",
+  "actualizado_utc": "2026-12-26T00:56:54.872649+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 200,
   "actualizacion_minutos": 5,
   "igp": 200,
-  "emsc": 2056,
-  "usgs": 538,
+  "emsc": 2055,
+  "usgs": 537,
   "duplicados_eliminados": 441,
-  "eventos_publicados": 2353,
+  "eventos_publicados": 2351,
   "evento_mas_reciente_utc": "2026-12-26T00:32:30+00:00",
   "salud_fuentes": {
     "igp": {
@@ -18,25 +18,25 @@
       "eventos_recibidos": 26,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-25T21:00:41+00:00",
-      "antiguedad_evento_mas_reciente_min": 232.2
+      "antiguedad_evento_mas_reciente_min": 236.2
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2056,
-      "eventos_recibidos": 2059,
+      "eventos_validos": 2055,
+      "eventos_recibidos": 2058,
       "invalidos_rechazados": 3,
       "evento_mas_reciente_utc": "2026-12-26T00:32:30+00:00",
-      "antiguedad_evento_mas_reciente_min": 20.4
+      "antiguedad_evento_mas_reciente_min": 24.4
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 538,
-      "eventos_recibidos": 541,
+      "eventos_validos": 537,
+      "eventos_recibidos": 540,
       "invalidos_rechazados": 3,
       "evento_mas_reciente_utc": "2026-12-25T23:03:51.856000+00:00",
-      "antiguedad_evento_mas_reciente_min": 109.0
+      "antiguedad_evento_mas_reciente_min": 113.1
     }
   },
   "ultimo_evento": {
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-26T00:52:53.935790+00:00"
+    "hora_consulta_utc": "2026-12-26T00:56:54.872649+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-26T00:52:53.935790+00:00",
-  "combined_after_dedup": 2353
+  "updated_utc": "2026-12-26T00:56:54.872649+00:00",
+  "combined_after_dedup": 2351
 }
