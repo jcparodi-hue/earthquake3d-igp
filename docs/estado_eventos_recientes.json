@@ -159821,7 +159821,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-890",
     "fecha_primera_recepcion": "2026-12-25T21:07:53.045110+00:00",
-    "fecha_ultima_observacion": "2026-12-26T11:12:55.862677+00:00"
+    "fecha_ultima_observacion": "2026-12-26T11:16:49.574745+00:00"
   },
   "EMSC:20261225_0000301": {
     "id": "20261225_0000301",
@@ -160788,5 +160788,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261226_0000126",
     "fecha_primera_recepcion": "2026-12-26T11:12:55.862677+00:00",
     "fecha_ultima_observacion": "2026-12-26T11:12:55.862677+00:00"
+  },
+  "EMSC:20261226_0000127": {
+    "id": "20261226_0000127",
+    "fecha_hora_utc": "2026-12-26T11:10:57.620000+00:00",
+    "magnitud": 2.8,
+    "profundidad_km": 7.3,
+    "latitud": 31.488,
+    "longitud": -115.5017,
+    "pais": "",
+    "ciudad_referencia": "BAJA CALIFORNIA, MEXICO",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261226_0000127",
+    "fecha_primera_recepcion": "2026-12-26T11:16:49.574745+00:00",
+    "fecha_ultima_observacion": "2026-12-26T11:16:49.574745+00:00"
+  },
+  "USGS:ci41380703": {
+    "id": "ci41380703",
+    "fecha_hora_utc": "2026-12-26T11:10:57.620000+00:00",
+    "magnitud": 2.79,
+    "profundidad_km": 7.27,
+    "latitud": 31.488,
+    "longitud": -115.50167,
+    "pais": "",
+    "ciudad_referencia": "88 km SSW of Alberto Oviedo Mota, B.C., MX",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41380703",
+    "fecha_primera_recepcion": "2026-12-26T11:16:49.574745+00:00",
+    "fecha_ultima_observacion": "2026-12-26T11:16:49.574745+00:00"
   }
 }
