@@ -161473,7 +161473,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-891",
     "fecha_primera_recepcion": "2026-12-26T21:52:18.129097+00:00",
-    "fecha_ultima_observacion": "2026-12-26T22:22:49.355339+00:00"
+    "fecha_ultima_observacion": "2026-12-26T22:24:36.729752+00:00"
   },
   "EMSC:20261226_0000250": {
     "id": "20261226_0000250",
@@ -161501,6 +161501,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261226_0000256",
     "fecha_primera_recepcion": "2026-12-26T22:18:24.283140+00:00",
-    "fecha_ultima_observacion": "2026-12-26T22:22:49.355339+00:00"
+    "fecha_ultima_observacion": "2026-12-26T22:24:36.729752+00:00"
+  },
+  "USGS:pr71542263": {
+    "id": "pr71542263",
+    "fecha_hora_utc": "2026-12-26T22:05:15.180000+00:00",
+    "magnitud": 2.8,
+    "profundidad_km": 17.19,
+    "latitud": 17.9811666666667,
+    "longitud": -67.5926666666667,
+    "pais": "",
+    "ciudad_referencia": "43 km W of Pole Ojea, Puerto Rico",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542263",
+    "fecha_primera_recepcion": "2026-12-26T22:24:36.729752+00:00",
+    "fecha_ultima_observacion": "2026-12-26T22:24:36.729752+00:00"
   }
 }
