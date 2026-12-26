@@ -1,14 +1,14 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-26T03:27:51.287792+00:00",
+  "actualizado_utc": "2026-12-26T03:32:58.019817+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 200,
   "actualizacion_minutos": 5,
   "igp": 200,
-  "emsc": 2062,
+  "emsc": 2061,
   "usgs": 533,
   "duplicados_eliminados": 435,
-  "eventos_publicados": 2360,
+  "eventos_publicados": 2359,
   "evento_mas_reciente_utc": "2026-12-26T03:15:26+00:00",
   "salud_fuentes": {
     "igp": {
@@ -18,16 +18,16 @@
       "eventos_recibidos": 25,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-25T21:00:41+00:00",
-      "antiguedad_evento_mas_reciente_min": 387.2
+      "antiguedad_evento_mas_reciente_min": 392.3
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2062,
-      "eventos_recibidos": 2065,
+      "eventos_validos": 2061,
+      "eventos_recibidos": 2064,
       "invalidos_rechazados": 3,
       "evento_mas_reciente_utc": "2026-12-26T03:15:26+00:00",
-      "antiguedad_evento_mas_reciente_min": 12.4
+      "antiguedad_evento_mas_reciente_min": 17.5
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -35,8 +35,8 @@
       "eventos_validos": 533,
       "eventos_recibidos": 536,
       "invalidos_rechazados": 3,
-      "evento_mas_reciente_utc": "2026-12-26T02:43:10.692000+00:00",
-      "antiguedad_evento_mas_reciente_min": 44.7
+      "evento_mas_reciente_utc": "2026-12-26T02:47:11.850000+00:00",
+      "antiguedad_evento_mas_reciente_min": 45.8
     }
   },
   "ultimo_evento": {
@@ -65,24 +65,24 @@
       "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261226_0000040"
     },
     "usgs": {
-      "id": "us7000u8l6",
-      "fecha_hora_utc": "2026-12-26T02:43:10.692000+00:00",
-      "magnitud": 2.7,
-      "profundidad_km": 5.0,
-      "latitud": 32.1243,
-      "longitud": -101.9061,
+      "id": "us7000u8l8",
+      "fecha_hora_utc": "2026-12-26T02:47:11.850000+00:00",
+      "magnitud": 4.1,
+      "profundidad_km": 408.564,
+      "latitud": -7.5411,
+      "longitud": 127.6024,
       "pais": "",
-      "ciudad_referencia": "11 km W of Stanton, Texas",
+      "ciudad_referencia": "127 km NNE of Lospalos, Timor Leste",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8l6"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8l8"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-26T03:27:51.287792+00:00"
+    "hora_consulta_utc": "2026-12-26T03:32:58.019817+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-26T03:27:51.287792+00:00",
-  "combined_after_dedup": 2360
+  "updated_utc": "2026-12-26T03:32:58.019817+00:00",
+  "combined_after_dedup": 2359
 }
