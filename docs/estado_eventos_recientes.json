@@ -159821,7 +159821,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-890",
     "fecha_primera_recepcion": "2026-12-25T21:07:53.045110+00:00",
-    "fecha_ultima_observacion": "2026-12-26T10:27:24.518421+00:00"
+    "fecha_ultima_observacion": "2026-12-26T10:33:01.263249+00:00"
   },
   "EMSC:20261225_0000301": {
     "id": "20261225_0000301",
@@ -160749,16 +160749,30 @@
   },
   "USGS:nm60629736": {
     "id": "nm60629736",
-    "fecha_hora_utc": "2026-12-26T10:10:51.140000+00:00",
-    "magnitud": 3.73000002,
-    "profundidad_km": 10.2399997711182,
-    "latitud": 36.2459983825684,
-    "longitud": -89.4778366088867,
+    "fecha_hora_utc": "2026-12-26T10:10:51.160000+00:00",
+    "magnitud": 3.7,
+    "profundidad_km": 9.91,
+    "latitud": 36.2438333333333,
+    "longitud": -89.4778333333333,
     "pais": "",
     "ciudad_referencia": "2 km SSE of Ridgely, Tennessee",
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nm60629736",
     "fecha_primera_recepcion": "2026-12-26T10:17:24.576451+00:00",
-    "fecha_ultima_observacion": "2026-12-26T10:27:24.518421+00:00"
+    "fecha_ultima_observacion": "2026-12-26T10:33:01.263249+00:00"
+  },
+  "EMSC:20261226_0000120": {
+    "id": "20261226_0000120",
+    "fecha_hora_utc": "2026-12-26T10:20:29.700000+00:00",
+    "magnitud": 2.7,
+    "profundidad_km": 12.0,
+    "latitud": 36.15,
+    "longitud": 27.47,
+    "pais": "",
+    "ciudad_referencia": "DODECANESE IS.-TURKEY BORDER REG",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261226_0000120",
+    "fecha_primera_recepcion": "2026-12-26T10:33:01.263249+00:00",
+    "fecha_ultima_observacion": "2026-12-26T10:33:01.263249+00:00"
   }
 }
