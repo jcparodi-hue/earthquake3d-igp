@@ -1,14 +1,14 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-26T16:37:59.861840+00:00",
+  "actualizado_utc": "2026-12-26T16:40:10.417830+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 200,
   "actualizacion_minutos": 5,
   "igp": 200,
-  "emsc": 2048,
-  "usgs": 527,
-  "duplicados_eliminados": 433,
-  "eventos_publicados": 2342,
+  "emsc": 2046,
+  "usgs": 525,
+  "duplicados_eliminados": 432,
+  "eventos_publicados": 2339,
   "evento_mas_reciente_utc": "2026-12-26T16:26:08.098000+00:00",
   "salud_fuentes": {
     "igp": {
@@ -18,25 +18,25 @@
       "eventos_recibidos": 24,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-25T21:00:41+00:00",
-      "antiguedad_evento_mas_reciente_min": 1177.3
+      "antiguedad_evento_mas_reciente_min": 1179.5
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2048,
-      "eventos_recibidos": 2051,
+      "eventos_validos": 2046,
+      "eventos_recibidos": 2049,
       "invalidos_rechazados": 3,
       "evento_mas_reciente_utc": "2026-12-26T16:11:33+00:00",
-      "antiguedad_evento_mas_reciente_min": 26.4
+      "antiguedad_evento_mas_reciente_min": 28.6
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 527,
-      "eventos_recibidos": 530,
+      "eventos_validos": 525,
+      "eventos_recibidos": 528,
       "invalidos_rechazados": 3,
       "evento_mas_reciente_utc": "2026-12-26T16:26:08.098000+00:00",
-      "antiguedad_evento_mas_reciente_min": 11.9
+      "antiguedad_evento_mas_reciente_min": 14.0
     }
   },
   "ultimo_evento": {
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-26T16:37:59.861840+00:00"
+    "hora_consulta_utc": "2026-12-26T16:40:10.417830+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-26T16:37:59.861840+00:00",
-  "combined_after_dedup": 2342
+  "updated_utc": "2026-12-26T16:40:10.417830+00:00",
+  "combined_after_dedup": 2339
 }
