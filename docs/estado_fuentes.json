@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-26T10:17:24.576451+00:00",
+  "actualizado_utc": "2026-12-26T10:22:55.713117+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 200,
   "actualizacion_minutos": 5,
@@ -9,7 +9,7 @@
   "usgs": 535,
   "duplicados_eliminados": 434,
   "eventos_publicados": 2361,
-  "evento_mas_reciente_utc": "2026-12-26T10:10:51.140000+00:00",
+  "evento_mas_reciente_utc": "2026-12-26T10:10:51.715000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 25,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-25T21:00:41+00:00",
-      "antiguedad_evento_mas_reciente_min": 796.7
+      "antiguedad_evento_mas_reciente_min": 802.2
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,8 +26,8 @@
       "eventos_validos": 2060,
       "eventos_recibidos": 2063,
       "invalidos_rechazados": 3,
-      "evento_mas_reciente_utc": "2026-12-26T10:10:51.140000+00:00",
-      "antiguedad_evento_mas_reciente_min": 6.6
+      "evento_mas_reciente_utc": "2026-12-26T10:10:51.715000+00:00",
+      "antiguedad_evento_mas_reciente_min": 12.1
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 538,
       "invalidos_rechazados": 3,
       "evento_mas_reciente_utc": "2026-12-26T10:10:51.140000+00:00",
-      "antiguedad_evento_mas_reciente_min": 6.6
+      "antiguedad_evento_mas_reciente_min": 12.1
     }
   },
   "ultimo_evento": {
@@ -54,11 +54,11 @@
     },
     "emsc": {
       "id": "20261226_0000118",
-      "fecha_hora_utc": "2026-12-26T10:10:51.140000+00:00",
-      "magnitud": 3.7,
-      "profundidad_km": 10.2,
-      "latitud": 36.246,
-      "longitud": -89.4778,
+      "fecha_hora_utc": "2026-12-26T10:10:51.715000+00:00",
+      "magnitud": 3.8,
+      "profundidad_km": 9.0,
+      "latitud": 36.238,
+      "longitud": -89.474,
       "pais": "",
       "ciudad_referencia": "TENNESSEE",
       "fuente": "EMSC",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-26T10:17:24.576451+00:00"
+    "hora_consulta_utc": "2026-12-26T10:22:55.713117+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-26T10:17:24.576451+00:00",
+  "updated_utc": "2026-12-26T10:22:55.713117+00:00",
   "combined_after_dedup": 2361
 }
