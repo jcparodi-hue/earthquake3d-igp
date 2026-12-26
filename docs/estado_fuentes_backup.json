@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-26T16:27:57.137582+00:00",
+  "actualizado_utc": "2026-12-26T16:31:52.543591+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 200,
   "actualizacion_minutos": 5,
@@ -9,7 +9,7 @@
   "usgs": 527,
   "duplicados_eliminados": 433,
   "eventos_publicados": 2343,
-  "evento_mas_reciente_utc": "2026-12-26T16:26:08.166000+00:00",
+  "evento_mas_reciente_utc": "2026-12-26T16:26:08.098000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 24,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-25T21:00:41+00:00",
-      "antiguedad_evento_mas_reciente_min": 1167.3
+      "antiguedad_evento_mas_reciente_min": 1171.2
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -27,7 +27,7 @@
       "eventos_recibidos": 2052,
       "invalidos_rechazados": 3,
       "evento_mas_reciente_utc": "2026-12-26T16:11:33+00:00",
-      "antiguedad_evento_mas_reciente_min": 16.4
+      "antiguedad_evento_mas_reciente_min": 20.3
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -35,8 +35,8 @@
       "eventos_validos": 527,
       "eventos_recibidos": 530,
       "invalidos_rechazados": 3,
-      "evento_mas_reciente_utc": "2026-12-26T16:26:08.166000+00:00",
-      "antiguedad_evento_mas_reciente_min": 1.8
+      "evento_mas_reciente_utc": "2026-12-26T16:26:08.098000+00:00",
+      "antiguedad_evento_mas_reciente_min": 5.7
     }
   },
   "ultimo_evento": {
@@ -66,13 +66,13 @@
     },
     "usgs": {
       "id": "aka2026zoisun",
-      "fecha_hora_utc": "2026-12-26T16:26:08.166000+00:00",
-      "magnitud": 2.5,
-      "profundidad_km": 81.2,
-      "latitud": 58.717,
-      "longitud": -153.662,
+      "fecha_hora_utc": "2026-12-26T16:26:08.098000+00:00",
+      "magnitud": 2.6,
+      "profundidad_km": 79.9,
+      "latitud": 58.704,
+      "longitud": -153.6,
       "pais": "",
-      "ciudad_referencia": "85 km NNW of Aleneva, Alaska",
+      "ciudad_referencia": "82 km NNW of Aleneva, Alaska",
       "fuente": "USGS",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zoisun"
     }
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-26T16:27:57.137582+00:00"
+    "hora_consulta_utc": "2026-12-26T16:31:52.543591+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-26T16:27:57.137582+00:00",
+  "updated_utc": "2026-12-26T16:31:52.543591+00:00",
   "combined_after_dedup": 2343
 }
