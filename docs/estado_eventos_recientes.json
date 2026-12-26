@@ -159821,7 +159821,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-890",
     "fecha_primera_recepcion": "2026-12-25T21:07:53.045110+00:00",
-    "fecha_ultima_observacion": "2026-12-26T05:47:04.672540+00:00"
+    "fecha_ultima_observacion": "2026-12-26T05:58:01.535065+00:00"
   },
   "EMSC:20261225_0000301": {
     "id": "20261225_0000301",
@@ -160465,7 +160465,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026znmilr",
     "fecha_primera_recepcion": "2026-12-26T05:22:32.007454+00:00",
-    "fecha_ultima_observacion": "2026-12-26T05:47:04.672540+00:00"
+    "fecha_ultima_observacion": "2026-12-26T05:58:01.535065+00:00"
   },
   "EMSC:20261226_0000068": {
     "id": "20261226_0000068",
@@ -160480,5 +160480,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261226_0000068",
     "fecha_primera_recepcion": "2026-12-26T05:32:26.659846+00:00",
     "fecha_ultima_observacion": "2026-12-26T05:47:04.672540+00:00"
+  },
+  "EMSC:20261226_0000070": {
+    "id": "20261226_0000070",
+    "fecha_hora_utc": "2026-12-26T05:41:28+00:00",
+    "magnitud": 3.3,
+    "profundidad_km": 258.7,
+    "latitud": -22.99,
+    "longitud": -66.85,
+    "pais": "",
+    "ciudad_referencia": "JUJUY, ARGENTINA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261226_0000070",
+    "fecha_primera_recepcion": "2026-12-26T05:58:01.535065+00:00",
+    "fecha_ultima_observacion": "2026-12-26T05:58:01.535065+00:00"
   }
 }
