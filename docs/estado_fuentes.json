@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-26T01:03:05.575001+00:00",
+  "actualizado_utc": "2026-12-26T01:07:20.383321+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 200,
   "actualizacion_minutos": 5,
   "igp": 200,
-  "emsc": 2051,
-  "usgs": 536,
+  "emsc": 2052,
+  "usgs": 535,
   "duplicados_eliminados": 440,
   "eventos_publicados": 2347,
-  "evento_mas_reciente_utc": "2026-12-26T00:32:30+00:00",
+  "evento_mas_reciente_utc": "2026-12-26T00:45:51+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 26,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-25T21:00:41+00:00",
-      "antiguedad_evento_mas_reciente_min": 242.4
+      "antiguedad_evento_mas_reciente_min": 246.7
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2051,
-      "eventos_recibidos": 2054,
+      "eventos_validos": 2052,
+      "eventos_recibidos": 2055,
       "invalidos_rechazados": 3,
-      "evento_mas_reciente_utc": "2026-12-26T00:32:30+00:00",
-      "antiguedad_evento_mas_reciente_min": 30.6
+      "evento_mas_reciente_utc": "2026-12-26T00:45:51+00:00",
+      "antiguedad_evento_mas_reciente_min": 21.5
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 536,
-      "eventos_recibidos": 539,
+      "eventos_validos": 535,
+      "eventos_recibidos": 538,
       "invalidos_rechazados": 3,
       "evento_mas_reciente_utc": "2026-12-25T23:03:51.856000+00:00",
-      "antiguedad_evento_mas_reciente_min": 119.2
+      "antiguedad_evento_mas_reciente_min": 123.5
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-890"
     },
     "emsc": {
-      "id": "20261226_0000004",
-      "fecha_hora_utc": "2026-12-26T00:32:30+00:00",
-      "magnitud": 3.1,
-      "profundidad_km": 10.0,
-      "latitud": 34.2,
-      "longitud": 131.5,
+      "id": "20261226_0000006",
+      "fecha_hora_utc": "2026-12-26T00:45:51+00:00",
+      "magnitud": 2.6,
+      "profundidad_km": 97.5,
+      "latitud": -28.21,
+      "longitud": -69.94,
       "pais": "",
-      "ciudad_referencia": "WESTERN HONSHU, JAPAN",
+      "ciudad_referencia": "ATACAMA, CHILE",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261226_0000004"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261226_0000006"
     },
     "usgs": {
       "id": "aka2026zmzzje",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-26T01:03:05.575001+00:00"
+    "hora_consulta_utc": "2026-12-26T01:07:20.383321+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-26T01:03:05.575001+00:00",
+  "updated_utc": "2026-12-26T01:07:20.383321+00:00",
   "combined_after_dedup": 2347
 }
