@@ -161473,7 +161473,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-891",
     "fecha_primera_recepcion": "2026-12-26T21:52:18.129097+00:00",
-    "fecha_ultima_observacion": "2026-12-26T22:46:54.510503+00:00"
+    "fecha_ultima_observacion": "2026-12-26T22:52:18.750307+00:00"
   },
   "EMSC:20261226_0000250": {
     "id": "20261226_0000250",
@@ -161529,6 +161529,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261226_0000259",
     "fecha_primera_recepcion": "2026-12-26T22:32:56.110919+00:00",
-    "fecha_ultima_observacion": "2026-12-26T22:46:54.510503+00:00"
+    "fecha_ultima_observacion": "2026-12-26T22:52:18.750307+00:00"
+  },
+  "USGS:aka2026zovldg": {
+    "id": "aka2026zovldg",
+    "fecha_hora_utc": "2026-12-26T22:46:48.217000+00:00",
+    "magnitud": 2.6,
+    "profundidad_km": 116.6,
+    "latitud": 60.547,
+    "longitud": -152.666,
+    "pais": "",
+    "ciudad_referencia": "74 km W of Salamatof, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zovldg",
+    "fecha_primera_recepcion": "2026-12-26T22:52:18.750307+00:00",
+    "fecha_ultima_observacion": "2026-12-26T22:52:18.750307+00:00"
   }
 }
