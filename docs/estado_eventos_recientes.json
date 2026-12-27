@@ -161627,7 +161627,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-893",
     "fecha_primera_recepcion": "2026-12-26T23:21:54.519638+00:00",
-    "fecha_ultima_observacion": "2026-12-27T02:42:52.542145+00:00"
+    "fecha_ultima_observacion": "2026-12-27T02:47:17.356712+00:00"
   },
   "EMSC:20261226_0000277": {
     "id": "20261226_0000277",
@@ -161865,6 +161865,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261227_0000027",
     "fecha_primera_recepcion": "2026-12-27T02:42:52.542145+00:00",
-    "fecha_ultima_observacion": "2026-12-27T02:42:52.542145+00:00"
+    "fecha_ultima_observacion": "2026-12-27T02:47:17.356712+00:00"
+  },
+  "USGS:us7000u8ra": {
+    "id": "us7000u8ra",
+    "fecha_hora_utc": "2026-12-27T02:30:34.799000+00:00",
+    "magnitud": 5.1,
+    "profundidad_km": 96.612,
+    "latitud": 5.326,
+    "longitud": 126.5033,
+    "pais": "",
+    "ciudad_referencia": "115 km E of Sarangani, Philippines",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ra",
+    "fecha_primera_recepcion": "2026-12-27T02:47:17.356712+00:00",
+    "fecha_ultima_observacion": "2026-12-27T02:47:17.356712+00:00"
   }
 }
