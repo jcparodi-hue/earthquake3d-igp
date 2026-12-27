@@ -161627,7 +161627,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-893",
     "fecha_primera_recepcion": "2026-12-26T23:21:54.519638+00:00",
-    "fecha_ultima_observacion": "2026-12-27T01:18:02.573497+00:00"
+    "fecha_ultima_observacion": "2026-12-27T01:28:24.943885+00:00"
   },
   "EMSC:20261226_0000277": {
     "id": "20261226_0000277",
@@ -161711,7 +161711,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542278",
     "fecha_primera_recepcion": "2026-12-27T00:38:06.598889+00:00",
-    "fecha_ultima_observacion": "2026-12-27T01:18:02.573497+00:00"
+    "fecha_ultima_observacion": "2026-12-27T01:28:24.943885+00:00"
   },
   "EMSC:20261227_0000007": {
     "id": "20261227_0000007",
@@ -161768,5 +161768,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261227_0000011",
     "fecha_primera_recepcion": "2026-12-27T01:11:56.514106+00:00",
     "fecha_ultima_observacion": "2026-12-27T01:18:02.573497+00:00"
+  },
+  "EMSC:20261227_0000012": {
+    "id": "20261227_0000012",
+    "fecha_hora_utc": "2026-12-27T01:15:18.546117+00:00",
+    "magnitud": 3.9,
+    "profundidad_km": 243.7,
+    "latitud": -35.5066,
+    "longitud": 178.1136,
+    "pais": "",
+    "ciudad_referencia": "OFF E. COAST OF N. ISLAND, N.Z.",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261227_0000012",
+    "fecha_primera_recepcion": "2026-12-27T01:28:24.943885+00:00",
+    "fecha_ultima_observacion": "2026-12-27T01:28:24.943885+00:00"
   }
 }
