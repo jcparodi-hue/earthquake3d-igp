@@ -161627,7 +161627,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-893",
     "fecha_primera_recepcion": "2026-12-26T23:21:54.519638+00:00",
-    "fecha_ultima_observacion": "2026-12-27T03:22:25.302889+00:00"
+    "fecha_ultima_observacion": "2026-12-27T03:27:21.834236+00:00"
   },
   "EMSC:20261226_0000277": {
     "id": "20261226_0000277",
@@ -161936,5 +161936,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261227_0000038",
     "fecha_primera_recepcion": "2026-12-27T03:22:25.302889+00:00",
     "fecha_ultima_observacion": "2026-12-27T03:22:25.302889+00:00"
+  },
+  "EMSC:20261227_0000040": {
+    "id": "20261227_0000040",
+    "fecha_hora_utc": "2026-12-27T03:22:04.690000+00:00",
+    "magnitud": 2.8,
+    "profundidad_km": 31.1,
+    "latitud": 47.6578,
+    "longitud": -124.9935,
+    "pais": "",
+    "ciudad_referencia": "OFFSHORE WASHINGTON",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261227_0000040",
+    "fecha_primera_recepcion": "2026-12-27T03:27:21.834236+00:00",
+    "fecha_ultima_observacion": "2026-12-27T03:27:21.834236+00:00"
+  },
+  "USGS:uw714153511": {
+    "id": "uw714153511",
+    "fecha_hora_utc": "2026-12-27T03:22:04.690000+00:00",
+    "magnitud": 2.75999999,
+    "profundidad_km": 31.0699996948242,
+    "latitud": 47.6578330993652,
+    "longitud": -124.993499755859,
+    "pais": "",
+    "ciudad_referencia": "51 km WNW of Queets, Washington",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714153511",
+    "fecha_primera_recepcion": "2026-12-27T03:27:21.834236+00:00",
+    "fecha_ultima_observacion": "2026-12-27T03:27:21.834236+00:00"
   }
 }
