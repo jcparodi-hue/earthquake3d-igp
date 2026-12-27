@@ -162425,7 +162425,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75089987",
     "fecha_primera_recepcion": "2026-12-27T09:28:01.130632+00:00",
-    "fecha_ultima_observacion": "2026-12-27T10:57:23.500244+00:00"
+    "fecha_ultima_observacion": "2026-12-27T11:02:42.769094+00:00"
   },
   "EMSC:20261227_0000136": {
     "id": "20261227_0000136",
@@ -162496,5 +162496,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261227_0000150",
     "fecha_primera_recepcion": "2026-12-27T10:57:23.500244+00:00",
     "fecha_ultima_observacion": "2026-12-27T10:57:23.500244+00:00"
+  },
+  "IGP:2026-894": {
+    "id": "2026-894",
+    "fecha_hora_utc": "2026-12-27T10:52:55+00:00",
+    "magnitud": 3.6,
+    "profundidad_km": 54.0,
+    "latitud": -11.96,
+    "longitud": -77.47,
+    "pais": "Perú",
+    "ciudad_referencia": "39 km al SO de Ancón, Lima - Lima",
+    "fuente": "IGP",
+    "url": "https://ultimosismo.igp.gob.pe/evento/2026-894",
+    "fecha_primera_recepcion": "2026-12-27T11:02:42.769094+00:00",
+    "fecha_ultima_observacion": "2026-12-27T11:02:42.769094+00:00"
+  },
+  "EMSC:20261227_0000152": {
+    "id": "20261227_0000152",
+    "fecha_hora_utc": "2026-12-27T10:58:16+00:00",
+    "magnitud": 3.7,
+    "profundidad_km": 10.0,
+    "latitud": 7.4947,
+    "longitud": -80.6287,
+    "pais": "",
+    "ciudad_referencia": "PANAMA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261227_0000152",
+    "fecha_primera_recepcion": "2026-12-27T11:02:42.769094+00:00",
+    "fecha_ultima_observacion": "2026-12-27T11:02:42.769094+00:00"
   }
 }
