@@ -161627,7 +161627,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-893",
     "fecha_primera_recepcion": "2026-12-26T23:21:54.519638+00:00",
-    "fecha_ultima_observacion": "2026-12-27T08:37:58.676553+00:00"
+    "fecha_ultima_observacion": "2026-12-27T08:52:18.095742+00:00"
   },
   "EMSC:20261226_0000277": {
     "id": "20261226_0000277",
@@ -162313,6 +162313,20 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8s7",
     "fecha_primera_recepcion": "2026-12-27T08:28:00.507966+00:00",
-    "fecha_ultima_observacion": "2026-12-27T08:37:58.676553+00:00"
+    "fecha_ultima_observacion": "2026-12-27T08:52:18.095742+00:00"
+  },
+  "EMSC:20261227_0000125": {
+    "id": "20261227_0000125",
+    "fecha_hora_utc": "2026-12-27T08:40:37+00:00",
+    "magnitud": 3.1,
+    "profundidad_km": 2.0,
+    "latitud": 9.0156,
+    "longitud": -82.1084,
+    "pais": "",
+    "ciudad_referencia": "PANAMA-COSTA RICA BORDER REGION",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261227_0000125",
+    "fecha_primera_recepcion": "2026-12-27T08:52:18.095742+00:00",
+    "fecha_ultima_observacion": "2026-12-27T08:52:18.095742+00:00"
   }
 }
