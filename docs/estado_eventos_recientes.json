@@ -163083,7 +163083,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-895",
     "fecha_primera_recepcion": "2026-12-27T18:38:04.878481+00:00",
-    "fecha_ultima_observacion": "2026-12-27T18:48:03.135013+00:00"
+    "fecha_ultima_observacion": "2026-12-27T19:05:55.832142+00:00"
   },
   "EMSC:20261227_0000269": {
     "id": "20261227_0000269",
@@ -163097,6 +163097,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261227_0000269",
     "fecha_primera_recepcion": "2026-12-27T18:38:04.878481+00:00",
-    "fecha_ultima_observacion": "2026-12-27T18:48:03.135013+00:00"
+    "fecha_ultima_observacion": "2026-12-27T19:05:55.832142+00:00"
+  },
+  "USGS:pr2026361000": {
+    "id": "pr2026361000",
+    "fecha_hora_utc": "2026-12-27T18:14:28.550000+00:00",
+    "magnitud": 3.76,
+    "profundidad_km": 48.0,
+    "latitud": 18.255,
+    "longitud": -66.1336,
+    "pais": "",
+    "ciudad_referencia": "3 km W of Aguas Buenas, Puerto Rico",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026361000",
+    "fecha_primera_recepcion": "2026-12-27T19:05:55.832142+00:00",
+    "fecha_ultima_observacion": "2026-12-27T19:05:55.832142+00:00"
   }
 }
