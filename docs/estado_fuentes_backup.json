@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-27T12:17:24.897472+00:00",
+  "actualizado_utc": "2026-12-27T12:22:18.764254+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 204,
   "actualizacion_minutos": 5,
@@ -9,7 +9,7 @@
   "usgs": 509,
   "duplicados_eliminados": 426,
   "eventos_publicados": 2319,
-  "evento_mas_reciente_utc": "2026-12-27T12:10:56+00:00",
+  "evento_mas_reciente_utc": "2026-12-27T12:12:24+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 26,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-27T10:52:55+00:00",
-      "antiguedad_evento_mas_reciente_min": 84.5
+      "antiguedad_evento_mas_reciente_min": 89.4
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,8 +26,8 @@
       "eventos_validos": 2032,
       "eventos_recibidos": 2034,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-27T12:10:56+00:00",
-      "antiguedad_evento_mas_reciente_min": 6.5
+      "evento_mas_reciente_utc": "2026-12-27T12:12:24+00:00",
+      "antiguedad_evento_mas_reciente_min": 9.9
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 511,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-27T11:47:22.498000+00:00",
-      "antiguedad_evento_mas_reciente_min": 30.0
+      "antiguedad_evento_mas_reciente_min": 34.9
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-894"
     },
     "emsc": {
-      "id": "20261227_0000171",
-      "fecha_hora_utc": "2026-12-27T12:10:56+00:00",
-      "magnitud": 2.8,
-      "profundidad_km": 10.0,
-      "latitud": -38.07,
-      "longitud": -68.62,
+      "id": "20261227_0000172",
+      "fecha_hora_utc": "2026-12-27T12:12:24+00:00",
+      "magnitud": 3.0,
+      "profundidad_km": 112.0,
+      "latitud": -31.32,
+      "longitud": -69.25,
       "pais": "",
-      "ciudad_referencia": "NEUQUEN, ARGENTINA",
+      "ciudad_referencia": "SAN JUAN, ARGENTINA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261227_0000171"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261227_0000172"
     },
     "usgs": {
       "id": "us7000u8tj",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-27T12:17:24.897472+00:00"
+    "hora_consulta_utc": "2026-12-27T12:22:18.764254+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-27T12:17:24.897472+00:00",
+  "updated_utc": "2026-12-27T12:22:18.764254+00:00",
   "combined_after_dedup": 2319
 }
