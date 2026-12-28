@@ -163769,7 +163769,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-896",
     "fecha_primera_recepcion": "2026-12-28T02:17:28.207725+00:00",
-    "fecha_ultima_observacion": "2026-12-28T07:22:35.475478+00:00"
+    "fecha_ultima_observacion": "2026-12-28T07:28:07.425895+00:00"
   },
   "EMSC:20261228_0000031": {
     "id": "20261228_0000031",
@@ -164064,5 +164064,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261228_0000087",
     "fecha_primera_recepcion": "2026-12-28T07:17:38.447712+00:00",
     "fecha_ultima_observacion": "2026-12-28T07:22:35.475478+00:00"
+  },
+  "EMSC:20261228_0000089": {
+    "id": "20261228_0000089",
+    "fecha_hora_utc": "2026-12-28T07:22:56.200000+00:00",
+    "magnitud": 3.5,
+    "profundidad_km": 10.0,
+    "latitud": 35.39,
+    "longitud": 26.68,
+    "pais": "",
+    "ciudad_referencia": "CRETE, GREECE",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261228_0000089",
+    "fecha_primera_recepcion": "2026-12-28T07:28:07.425895+00:00",
+    "fecha_ultima_observacion": "2026-12-28T07:28:07.425895+00:00"
+  },
+  "USGS:aka2026zriqla": {
+    "id": "aka2026zriqla",
+    "fecha_hora_utc": "2026-12-28T07:22:11.914000+00:00",
+    "magnitud": 2.8,
+    "profundidad_km": 53.2,
+    "latitud": 59.149,
+    "longitud": -151.962,
+    "pais": "",
+    "ciudad_referencia": "23 km S of Nanwalek, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zriqla",
+    "fecha_primera_recepcion": "2026-12-28T07:28:07.425895+00:00",
+    "fecha_ultima_observacion": "2026-12-28T07:28:07.425895+00:00"
   }
 }
