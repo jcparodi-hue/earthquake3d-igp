@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-28T17:56:55.125392+00:00",
+  "actualizado_utc": "2026-12-28T18:03:13.961326+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 207,
   "actualizacion_minutos": 5,
   "igp": 207,
-  "emsc": 2134,
-  "usgs": 529,
-  "duplicados_eliminados": 438,
-  "eventos_publicados": 2432,
-  "evento_mas_reciente_utc": "2026-12-28T17:43:03+00:00",
+  "emsc": 2135,
+  "usgs": 531,
+  "duplicados_eliminados": 439,
+  "eventos_publicados": 2434,
+  "evento_mas_reciente_utc": "2026-12-28T17:47:07.498000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 27,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-28T12:02:17+00:00",
-      "antiguedad_evento_mas_reciente_min": 354.6
+      "antiguedad_evento_mas_reciente_min": 360.9
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2134,
-      "eventos_recibidos": 2136,
+      "eventos_validos": 2135,
+      "eventos_recibidos": 2137,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-28T17:43:03+00:00",
-      "antiguedad_evento_mas_reciente_min": 13.9
+      "evento_mas_reciente_utc": "2026-12-28T17:47:07.498000+00:00",
+      "antiguedad_evento_mas_reciente_min": 16.1
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 529,
-      "eventos_recibidos": 531,
+      "eventos_validos": 531,
+      "eventos_recibidos": 533,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-28T15:39:49.100000+00:00",
-      "antiguedad_evento_mas_reciente_min": 137.1
+      "evento_mas_reciente_utc": "2026-12-28T17:47:07.498000+00:00",
+      "antiguedad_evento_mas_reciente_min": 16.1
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-897"
     },
     "emsc": {
-      "id": "20261228_0000256",
-      "fecha_hora_utc": "2026-12-28T17:43:03+00:00",
-      "magnitud": 3.6,
-      "profundidad_km": 120.9,
-      "latitud": -21.94,
-      "longitud": -68.52,
+      "id": "20261228_0000257",
+      "fecha_hora_utc": "2026-12-28T17:47:07.498000+00:00",
+      "magnitud": 4.5,
+      "profundidad_km": 92.2,
+      "latitud": 36.8105,
+      "longitud": 71.0275,
       "pais": "",
-      "ciudad_referencia": "ANTOFAGASTA, CHILE",
+      "ciudad_referencia": "HINDU KUSH REGION, AFGHANISTAN",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261228_0000256"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261228_0000257"
     },
     "usgs": {
-      "id": "uu80168866",
-      "fecha_hora_utc": "2026-12-28T15:39:49.100000+00:00",
-      "magnitud": 2.97,
-      "profundidad_km": 2.48,
-      "latitud": 38.5215,
-      "longitud": -112.881,
+      "id": "us7000u91j",
+      "fecha_hora_utc": "2026-12-28T17:47:07.498000+00:00",
+      "magnitud": 4.5,
+      "profundidad_km": 92.231,
+      "latitud": 36.8105,
+      "longitud": 71.0275,
       "pais": "",
-      "ciudad_referencia": "17 km NE of Milford, Utah",
+      "ciudad_referencia": "18 km ESE of Jurm, Afghanistan",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80168866"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91j"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-28T17:56:55.125392+00:00"
+    "hora_consulta_utc": "2026-12-28T18:03:13.961326+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-28T17:56:55.125392+00:00",
-  "combined_after_dedup": 2432
+  "updated_utc": "2026-12-28T18:03:13.961326+00:00",
+  "combined_after_dedup": 2434
 }
