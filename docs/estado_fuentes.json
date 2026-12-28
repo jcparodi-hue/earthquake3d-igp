@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-28T00:32:37.066737+00:00",
+  "actualizado_utc": "2026-12-28T00:37:30.662873+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 205,
   "actualizacion_minutos": 5,
   "igp": 205,
-  "emsc": 2060,
-  "usgs": 529,
+  "emsc": 2061,
+  "usgs": 530,
   "duplicados_eliminados": 445,
-  "eventos_publicados": 2349,
-  "evento_mas_reciente_utc": "2026-12-28T00:29:09+00:00",
+  "eventos_publicados": 2351,
+  "evento_mas_reciente_utc": "2026-12-28T00:32:55.430000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 27,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-27T18:25:47+00:00",
-      "antiguedad_evento_mas_reciente_min": 366.8
+      "antiguedad_evento_mas_reciente_min": 371.7
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2060,
-      "eventos_recibidos": 2062,
+      "eventos_validos": 2061,
+      "eventos_recibidos": 2063,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-28T00:29:09+00:00",
-      "antiguedad_evento_mas_reciente_min": 3.5
+      "antiguedad_evento_mas_reciente_min": 8.4
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 529,
-      "eventos_recibidos": 531,
+      "eventos_validos": 530,
+      "eventos_recibidos": 532,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-28T00:25:09.140000+00:00",
-      "antiguedad_evento_mas_reciente_min": 7.5
+      "evento_mas_reciente_utc": "2026-12-28T00:32:55.430000+00:00",
+      "antiguedad_evento_mas_reciente_min": 4.6
     }
   },
   "ultimo_evento": {
@@ -65,24 +65,24 @@
       "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261228_0000009"
     },
     "usgs": {
-      "id": "nc75484906",
-      "fecha_hora_utc": "2026-12-28T00:25:09.140000+00:00",
-      "magnitud": 2.54,
-      "profundidad_km": 8.67000007629395,
-      "latitud": 37.7923316955566,
-      "longitud": -121.956169128418,
+      "id": "aka2026zquzse",
+      "fecha_hora_utc": "2026-12-28T00:32:55.430000+00:00",
+      "magnitud": 2.6,
+      "profundidad_km": 93.4,
+      "latitud": 61.817,
+      "longitud": -151.522,
       "pais": "",
-      "ciudad_referencia": "2 km NE of San Ramon, CA",
+      "ciudad_referencia": "20 km SSW of Skwentna, Alaska",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484906"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zquzse"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-28T00:32:37.066737+00:00"
+    "hora_consulta_utc": "2026-12-28T00:37:30.662873+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-28T00:32:37.066737+00:00",
-  "combined_after_dedup": 2349
+  "updated_utc": "2026-12-28T00:37:30.662873+00:00",
+  "combined_after_dedup": 2351
 }
