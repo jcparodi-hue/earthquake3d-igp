@@ -1,14 +1,14 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-28T02:03:04.664751+00:00",
+  "actualizado_utc": "2026-12-28T02:06:47.239534+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 205,
   "actualizacion_minutos": 5,
   "igp": 205,
-  "emsc": 2076,
-  "usgs": 539,
-  "duplicados_eliminados": 451,
-  "eventos_publicados": 2369,
+  "emsc": 2078,
+  "usgs": 540,
+  "duplicados_eliminados": 452,
+  "eventos_publicados": 2371,
   "evento_mas_reciente_utc": "2026-12-28T01:47:09+00:00",
   "salud_fuentes": {
     "igp": {
@@ -18,25 +18,25 @@
       "eventos_recibidos": 27,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-27T18:25:47+00:00",
-      "antiguedad_evento_mas_reciente_min": 457.3
+      "antiguedad_evento_mas_reciente_min": 461.0
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2076,
-      "eventos_recibidos": 2078,
+      "eventos_validos": 2078,
+      "eventos_recibidos": 2080,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-28T01:47:09+00:00",
-      "antiguedad_evento_mas_reciente_min": 15.9
+      "antiguedad_evento_mas_reciente_min": 19.6
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 539,
-      "eventos_recibidos": 541,
+      "eventos_validos": 540,
+      "eventos_recibidos": 542,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-28T01:10:47.441000+00:00",
-      "antiguedad_evento_mas_reciente_min": 52.3
+      "evento_mas_reciente_utc": "2026-12-28T01:37:14.901000+00:00",
+      "antiguedad_evento_mas_reciente_min": 29.5
     }
   },
   "ultimo_evento": {
@@ -65,24 +65,24 @@
       "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261228_0000026"
     },
     "usgs": {
-      "id": "aka2026zqwgod",
-      "fecha_hora_utc": "2026-12-28T01:10:47.441000+00:00",
-      "magnitud": 2.6,
-      "profundidad_km": 18.8,
-      "latitud": 60.287,
-      "longitud": -147.501,
+      "id": "us7000u8y2",
+      "fecha_hora_utc": "2026-12-28T01:37:14.901000+00:00",
+      "magnitud": 4.6,
+      "profundidad_km": 10.0,
+      "latitud": -5.3502,
+      "longitud": 68.7262,
       "pais": "",
-      "ciudad_referencia": "37 km NE of Chenega, Alaska",
+      "ciudad_referencia": "Chagos Archipelago region",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zqwgod"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8y2"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-28T02:03:04.664751+00:00"
+    "hora_consulta_utc": "2026-12-28T02:06:47.239534+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-28T02:03:04.664751+00:00",
-  "combined_after_dedup": 2369
+  "updated_utc": "2026-12-28T02:06:47.239534+00:00",
+  "combined_after_dedup": 2371
 }
