@@ -163769,7 +163769,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-896",
     "fecha_primera_recepcion": "2026-12-28T02:17:28.207725+00:00",
-    "fecha_ultima_observacion": "2026-12-28T12:02:32.483582+00:00"
+    "fecha_ultima_observacion": "2026-12-28T12:08:04.119976+00:00"
   },
   "EMSC:20261228_0000031": {
     "id": "20261228_0000031",
@@ -164400,5 +164400,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261228_0000161",
     "fecha_primera_recepcion": "2026-12-28T11:52:43.542061+00:00",
     "fecha_ultima_observacion": "2026-12-28T12:02:32.483582+00:00"
+  },
+  "EMSC:20261228_0000164": {
+    "id": "20261228_0000164",
+    "fecha_hora_utc": "2026-12-28T12:02:17+00:00",
+    "magnitud": 3.9,
+    "profundidad_km": 53.0,
+    "latitud": -5.26,
+    "longitud": -80.23,
+    "pais": "",
+    "ciudad_referencia": "NEAR COAST OF NORTHERN PERU",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261228_0000164",
+    "fecha_primera_recepcion": "2026-12-28T12:08:04.119976+00:00",
+    "fecha_ultima_observacion": "2026-12-28T12:08:04.119976+00:00"
+  },
+  "USGS:aka2026zrrzsq": {
+    "id": "aka2026zrrzsq",
+    "fecha_hora_utc": "2026-12-28T12:02:47.874000+00:00",
+    "magnitud": 2.7,
+    "profundidad_km": 96.9,
+    "latitud": 59.732,
+    "longitud": -152.926,
+    "pais": "",
+    "ciudad_referencia": "61 km W of Anchor Point, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zrrzsq",
+    "fecha_primera_recepcion": "2026-12-28T12:08:04.119976+00:00",
+    "fecha_ultima_observacion": "2026-12-28T12:08:04.119976+00:00"
   }
 }
