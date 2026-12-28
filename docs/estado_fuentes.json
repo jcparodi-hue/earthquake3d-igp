@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-28T15:48:05.503822+00:00",
+  "actualizado_utc": "2026-12-28T15:51:57.715307+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 207,
   "actualizacion_minutos": 5,
   "igp": 207,
-  "emsc": 2126,
-  "usgs": 526,
-  "duplicados_eliminados": 438,
-  "eventos_publicados": 2421,
-  "evento_mas_reciente_utc": "2026-12-28T15:33:17+00:00",
+  "emsc": 2129,
+  "usgs": 528,
+  "duplicados_eliminados": 440,
+  "eventos_publicados": 2424,
+  "evento_mas_reciente_utc": "2026-12-28T15:46:32+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 28,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-28T12:02:17+00:00",
-      "antiguedad_evento_mas_reciente_min": 225.8
+      "antiguedad_evento_mas_reciente_min": 229.7
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2126,
-      "eventos_recibidos": 2129,
-      "invalidos_rechazados": 3,
-      "evento_mas_reciente_utc": "2026-12-28T15:33:17+00:00",
-      "antiguedad_evento_mas_reciente_min": 14.8
+      "eventos_validos": 2129,
+      "eventos_recibidos": 2131,
+      "invalidos_rechazados": 2,
+      "evento_mas_reciente_utc": "2026-12-28T15:46:32+00:00",
+      "antiguedad_evento_mas_reciente_min": 5.4
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 526,
-      "eventos_recibidos": 529,
-      "invalidos_rechazados": 3,
-      "evento_mas_reciente_utc": "2026-12-28T14:25:23.613000+00:00",
-      "antiguedad_evento_mas_reciente_min": 82.7
+      "eventos_validos": 528,
+      "eventos_recibidos": 530,
+      "invalidos_rechazados": 2,
+      "evento_mas_reciente_utc": "2026-12-28T15:39:49.100000+00:00",
+      "antiguedad_evento_mas_reciente_min": 12.1
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-897"
     },
     "emsc": {
-      "id": "20261228_0000229",
-      "fecha_hora_utc": "2026-12-28T15:33:17+00:00",
-      "magnitud": 3.4,
-      "profundidad_km": 81.9,
-      "latitud": -24.09,
-      "longitud": -69.68,
+      "id": "20261228_0000233",
+      "fecha_hora_utc": "2026-12-28T15:46:32+00:00",
+      "magnitud": 3.3,
+      "profundidad_km": 101.7,
+      "latitud": -21.93,
+      "longitud": -68.68,
       "pais": "",
       "ciudad_referencia": "ANTOFAGASTA, CHILE",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261228_0000229"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261228_0000233"
     },
     "usgs": {
-      "id": "us7000u90m",
-      "fecha_hora_utc": "2026-12-28T14:25:23.613000+00:00",
-      "magnitud": 4.9,
-      "profundidad_km": 535.469,
-      "latitud": -21.0791,
-      "longitud": -178.5066,
+      "id": "uu80168866",
+      "fecha_hora_utc": "2026-12-28T15:39:49.100000+00:00",
+      "magnitud": 2.97,
+      "profundidad_km": 2.48,
+      "latitud": 38.5215,
+      "longitud": -112.881,
       "pais": "",
-      "ciudad_referencia": "Fiji region",
+      "ciudad_referencia": "17 km NE of Milford, Utah",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u90m"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80168866"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-28T15:48:05.503822+00:00"
+    "hora_consulta_utc": "2026-12-28T15:51:57.715307+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-28T15:48:05.503822+00:00",
-  "combined_after_dedup": 2421
+  "updated_utc": "2026-12-28T15:51:57.715307+00:00",
+  "combined_after_dedup": 2424
 }
