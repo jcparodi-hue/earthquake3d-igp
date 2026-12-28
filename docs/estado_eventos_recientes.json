@@ -163769,7 +163769,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-896",
     "fecha_primera_recepcion": "2026-12-28T02:17:28.207725+00:00",
-    "fecha_ultima_observacion": "2026-12-28T07:31:17.831286+00:00"
+    "fecha_ultima_observacion": "2026-12-28T07:33:54.751292+00:00"
   },
   "EMSC:20261228_0000031": {
     "id": "20261228_0000031",
@@ -164067,17 +164067,17 @@
   },
   "EMSC:20261228_0000089": {
     "id": "20261228_0000089",
-    "fecha_hora_utc": "2026-12-28T07:22:56.200000+00:00",
-    "magnitud": 3.5,
-    "profundidad_km": 10.0,
-    "latitud": 35.39,
-    "longitud": 26.68,
+    "fecha_hora_utc": "2026-12-28T07:22:55.042357+00:00",
+    "magnitud": 3.6,
+    "profundidad_km": 4.5,
+    "latitud": 35.4758,
+    "longitud": 26.6135,
     "pais": "",
     "ciudad_referencia": "CRETE, GREECE",
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261228_0000089",
     "fecha_primera_recepcion": "2026-12-28T07:28:07.425895+00:00",
-    "fecha_ultima_observacion": "2026-12-28T07:31:17.831286+00:00"
+    "fecha_ultima_observacion": "2026-12-28T07:33:54.751292+00:00"
   },
   "USGS:aka2026zriqla": {
     "id": "aka2026zriqla",
@@ -164092,5 +164092,19 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zriqla",
     "fecha_primera_recepcion": "2026-12-28T07:28:07.425895+00:00",
     "fecha_ultima_observacion": "2026-12-28T07:31:17.831286+00:00"
+  },
+  "USGS:aka2026zrizcp": {
+    "id": "aka2026zrizcp",
+    "fecha_hora_utc": "2026-12-28T07:32:02.425000+00:00",
+    "magnitud": 2.5,
+    "profundidad_km": 0.5,
+    "latitud": 56.879,
+    "longitud": -156.08,
+    "pais": "",
+    "ciudad_referencia": "106 km SE of Ugashik, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zrizcp",
+    "fecha_primera_recepcion": "2026-12-28T07:33:54.751292+00:00",
+    "fecha_ultima_observacion": "2026-12-28T07:33:54.751292+00:00"
   }
 }
