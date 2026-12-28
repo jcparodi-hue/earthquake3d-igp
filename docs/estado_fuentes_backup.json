@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-28T20:07:34.400703+00:00",
+  "actualizado_utc": "2026-12-28T20:13:10.957261+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 207,
   "actualizacion_minutos": 5,
@@ -18,7 +18,7 @@
       "eventos_recibidos": 27,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-28T12:02:17+00:00",
-      "antiguedad_evento_mas_reciente_min": 485.3
+      "antiguedad_evento_mas_reciente_min": 490.9
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -27,7 +27,7 @@
       "eventos_recibidos": 2134,
       "invalidos_rechazados": 2,
       "evento_mas_reciente_utc": "2026-12-28T19:48:44+00:00",
-      "antiguedad_evento_mas_reciente_min": 18.8
+      "antiguedad_evento_mas_reciente_min": 24.4
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -35,8 +35,8 @@
       "eventos_validos": 530,
       "eventos_recibidos": 532,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-28T19:48:16.547000+00:00",
-      "antiguedad_evento_mas_reciente_min": 19.3
+      "evento_mas_reciente_utc": "2026-12-28T19:48:14.766000+00:00",
+      "antiguedad_evento_mas_reciente_min": 24.9
     }
   },
   "ultimo_evento": {
@@ -66,13 +66,13 @@
     },
     "usgs": {
       "id": "us7000u928",
-      "fecha_hora_utc": "2026-12-28T19:48:16.547000+00:00",
-      "magnitud": 5.4,
-      "profundidad_km": 36.864,
-      "latitud": 12.9215,
-      "longitud": -90.149,
+      "fecha_hora_utc": "2026-12-28T19:48:14.766000+00:00",
+      "magnitud": 5.3,
+      "profundidad_km": 26.168,
+      "latitud": 12.8949,
+      "longitud": -90.1782,
       "pais": "",
-      "ciudad_referencia": "82 km SSW of Acajutla, El Salvador",
+      "ciudad_referencia": "86 km SSW of Acajutla, El Salvador",
       "fuente": "USGS",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u928"
     }
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-28T20:07:34.400703+00:00"
+    "hora_consulta_utc": "2026-12-28T20:13:10.957261+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-28T20:07:34.400703+00:00",
+  "updated_utc": "2026-12-28T20:13:10.957261+00:00",
   "combined_after_dedup": 2433
 }
