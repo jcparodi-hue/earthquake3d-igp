@@ -164441,7 +164441,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-897",
     "fecha_primera_recepcion": "2026-12-28T12:12:34.810354+00:00",
-    "fecha_ultima_observacion": "2026-12-28T19:37:29.576092+00:00"
+    "fecha_ultima_observacion": "2026-12-28T19:43:07.147344+00:00"
   },
   "EMSC:20261228_0000168": {
     "id": "20261228_0000168",
@@ -164917,7 +164917,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91t",
     "fecha_primera_recepcion": "2026-12-28T19:08:04.490946+00:00",
-    "fecha_ultima_observacion": "2026-12-28T19:37:29.576092+00:00"
+    "fecha_ultima_observacion": "2026-12-28T19:43:07.147344+00:00"
   },
   "EMSC:20261228_0000279": {
     "id": "20261228_0000279",
@@ -164932,5 +164932,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261228_0000279",
     "fecha_primera_recepcion": "2026-12-28T19:37:29.576092+00:00",
     "fecha_ultima_observacion": "2026-12-28T19:37:29.576092+00:00"
+  },
+  "EMSC:20261228_0000280": {
+    "id": "20261228_0000280",
+    "fecha_hora_utc": "2026-12-28T19:35:07+00:00",
+    "magnitud": 3.0,
+    "profundidad_km": 95.8,
+    "latitud": -27.48,
+    "longitud": -70.18,
+    "pais": "",
+    "ciudad_referencia": "ATACAMA, CHILE",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261228_0000280",
+    "fecha_primera_recepcion": "2026-12-28T19:43:07.147344+00:00",
+    "fecha_ultima_observacion": "2026-12-28T19:43:07.147344+00:00"
   }
 }
