@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-28T00:49:09.141334+00:00",
+  "actualizado_utc": "2026-12-28T00:57:25.132356+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 205,
   "actualizacion_minutos": 5,
   "igp": 205,
-  "emsc": 2064,
-  "usgs": 531,
-  "duplicados_eliminados": 446,
-  "eventos_publicados": 2354,
-  "evento_mas_reciente_utc": "2026-12-28T00:39:05.606764+00:00",
+  "emsc": 2066,
+  "usgs": 532,
+  "duplicados_eliminados": 447,
+  "eventos_publicados": 2356,
+  "evento_mas_reciente_utc": "2026-12-28T00:39:02.575331+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 27,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-27T18:25:47+00:00",
-      "antiguedad_evento_mas_reciente_min": 383.4
+      "antiguedad_evento_mas_reciente_min": 391.6
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2064,
-      "eventos_recibidos": 2066,
+      "eventos_validos": 2066,
+      "eventos_recibidos": 2068,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-28T00:39:05.606764+00:00",
-      "antiguedad_evento_mas_reciente_min": 10.1
+      "evento_mas_reciente_utc": "2026-12-28T00:39:02.575331+00:00",
+      "antiguedad_evento_mas_reciente_min": 18.4
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 531,
-      "eventos_recibidos": 533,
+      "eventos_validos": 532,
+      "eventos_recibidos": 534,
       "invalidos_rechazados": 2,
-      "evento_mas_reciente_utc": "2026-12-28T00:39:05.606000+00:00",
-      "antiguedad_evento_mas_reciente_min": 10.1
+      "evento_mas_reciente_utc": "2026-12-28T00:39:02.575000+00:00",
+      "antiguedad_evento_mas_reciente_min": 18.4
     }
   },
   "ultimo_evento": {
@@ -54,11 +54,11 @@
     },
     "emsc": {
       "id": "20261228_0000011",
-      "fecha_hora_utc": "2026-12-28T00:39:05.606764+00:00",
-      "magnitud": 3.2,
-      "profundidad_km": 32.7,
-      "latitud": 55.022,
-      "longitud": -157.593,
+      "fecha_hora_utc": "2026-12-28T00:39:02.575331+00:00",
+      "magnitud": 3.4,
+      "profundidad_km": 5.0,
+      "latitud": 55.076,
+      "longitud": -157.623,
       "pais": "",
       "ciudad_referencia": "ALASKA PENINSULA",
       "fuente": "EMSC",
@@ -66,13 +66,13 @@
     },
     "usgs": {
       "id": "aka2026zqvfaj",
-      "fecha_hora_utc": "2026-12-28T00:39:05.606000+00:00",
-      "magnitud": 3.2,
-      "profundidad_km": 32.7,
-      "latitud": 55.022,
-      "longitud": -157.593,
+      "fecha_hora_utc": "2026-12-28T00:39:02.575000+00:00",
+      "magnitud": 3.4,
+      "profundidad_km": 5.0,
+      "latitud": 55.076,
+      "longitud": -157.623,
       "pais": "",
-      "ciudad_referencia": "139 km SE of Perryville, Alaska",
+      "ciudad_referencia": "133 km SE of Perryville, Alaska",
       "fuente": "USGS",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zqvfaj"
     }
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-28T00:49:09.141334+00:00"
+    "hora_consulta_utc": "2026-12-28T00:57:25.132356+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-28T00:49:09.141334+00:00",
-  "combined_after_dedup": 2354
+  "updated_utc": "2026-12-28T00:57:25.132356+00:00",
+  "combined_after_dedup": 2356
 }
