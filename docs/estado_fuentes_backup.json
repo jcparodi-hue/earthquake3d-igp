@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-29T09:17:31.941286+00:00",
+  "actualizado_utc": "2026-12-29T09:21:57.459708+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 207,
   "actualizacion_minutos": 5,
   "igp": 207,
-  "emsc": 2183,
-  "usgs": 549,
-  "duplicados_eliminados": 446,
-  "eventos_publicados": 2493,
-  "evento_mas_reciente_utc": "2026-12-29T09:10:56+00:00",
+  "emsc": 2181,
+  "usgs": 550,
+  "duplicados_eliminados": 447,
+  "eventos_publicados": 2491,
+  "evento_mas_reciente_utc": "2026-12-29T09:17:57.360720+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 26,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-28T12:02:17+00:00",
-      "antiguedad_evento_mas_reciente_min": 1275.2
+      "antiguedad_evento_mas_reciente_min": 1279.7
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2183,
-      "eventos_recibidos": 2184,
+      "eventos_validos": 2181,
+      "eventos_recibidos": 2182,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-29T09:10:56+00:00",
-      "antiguedad_evento_mas_reciente_min": 6.6
+      "evento_mas_reciente_utc": "2026-12-29T09:17:57.360720+00:00",
+      "antiguedad_evento_mas_reciente_min": 4.0
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 549,
-      "eventos_recibidos": 549,
+      "eventos_validos": 550,
+      "eventos_recibidos": 550,
       "invalidos_rechazados": 0,
-      "evento_mas_reciente_utc": "2026-12-29T08:50:21.234000+00:00",
-      "antiguedad_evento_mas_reciente_min": 27.2
+      "evento_mas_reciente_utc": "2026-12-29T09:17:57.360000+00:00",
+      "antiguedad_evento_mas_reciente_min": 4.0
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-897"
     },
     "emsc": {
-      "id": "20261229_0000157",
-      "fecha_hora_utc": "2026-12-29T09:10:56+00:00",
-      "magnitud": 2.8,
-      "profundidad_km": 2.0,
-      "latitud": 14.421,
-      "longitud": -90.301,
+      "id": "20261229_0000158",
+      "fecha_hora_utc": "2026-12-29T09:17:57.360720+00:00",
+      "magnitud": 3.0,
+      "profundidad_km": 5.0,
+      "latitud": 65.497,
+      "longitud": -141.22,
       "pais": "",
-      "ciudad_referencia": "GUATEMALA",
+      "ciudad_referencia": "NORTHERN ALASKA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261229_0000157"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261229_0000158"
     },
     "usgs": {
-      "id": "us7000u96g",
-      "fecha_hora_utc": "2026-12-29T08:50:21.234000+00:00",
-      "magnitud": 4.6,
-      "profundidad_km": 142.952,
-      "latitud": 6.8046,
-      "longitud": -72.9947,
+      "id": "aka2026ztinxp",
+      "fecha_hora_utc": "2026-12-29T09:17:57.360000+00:00",
+      "magnitud": 3.0,
+      "profundidad_km": 5.0,
+      "latitud": 65.497,
+      "longitud": -141.22,
       "pais": "",
-      "ciudad_referencia": "6 km NNW of Cepitá, Colombia",
+      "ciudad_referencia": "79 km N of Eagle, Alaska",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u96g"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ztinxp"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-29T09:17:31.941286+00:00"
+    "hora_consulta_utc": "2026-12-29T09:21:57.459708+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-29T09:17:31.941286+00:00",
-  "combined_after_dedup": 2493
+  "updated_utc": "2026-12-29T09:21:57.459708+00:00",
+  "combined_after_dedup": 2491
 }
