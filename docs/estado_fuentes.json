@@ -1,14 +1,14 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-29T16:27:34.085995+00:00",
+  "actualizado_utc": "2026-12-29T16:32:36.121374+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 207,
   "actualizacion_minutos": 5,
   "igp": 207,
-  "emsc": 2218,
+  "emsc": 2219,
   "usgs": 551,
   "duplicados_eliminados": 451,
-  "eventos_publicados": 2525,
+  "eventos_publicados": 2526,
   "evento_mas_reciente_utc": "2026-12-29T16:24:55.899536+00:00",
   "salud_fuentes": {
     "igp": {
@@ -18,16 +18,16 @@
       "eventos_recibidos": 26,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-28T12:02:17+00:00",
-      "antiguedad_evento_mas_reciente_min": 1705.3
+      "antiguedad_evento_mas_reciente_min": 1710.3
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2218,
-      "eventos_recibidos": 2219,
+      "eventos_validos": 2219,
+      "eventos_recibidos": 2220,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-29T16:24:55.899536+00:00",
-      "antiguedad_evento_mas_reciente_min": 2.6
+      "antiguedad_evento_mas_reciente_min": 7.7
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 551,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-29T16:24:55.899000+00:00",
-      "antiguedad_evento_mas_reciente_min": 2.6
+      "antiguedad_evento_mas_reciente_min": 7.7
     }
   },
   "ultimo_evento": {
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-29T16:27:34.085995+00:00"
+    "hora_consulta_utc": "2026-12-29T16:32:36.121374+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-29T16:27:34.085995+00:00",
-  "combined_after_dedup": 2525
+  "updated_utc": "2026-12-29T16:32:36.121374+00:00",
+  "combined_after_dedup": 2526
 }
