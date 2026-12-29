@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-29T03:18:21.926552+00:00",
+  "actualizado_utc": "2026-12-29T03:23:14.213777+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 207,
   "actualizacion_minutos": 5,
   "igp": 207,
   "emsc": 2149,
-  "usgs": 535,
-  "duplicados_eliminados": 437,
+  "usgs": 534,
+  "duplicados_eliminados": 436,
   "eventos_publicados": 2454,
-  "evento_mas_reciente_utc": "2026-12-29T02:57:07+00:00",
+  "evento_mas_reciente_utc": "2026-12-29T03:12:55+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 27,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-28T12:02:17+00:00",
-      "antiguedad_evento_mas_reciente_min": 916.1
+      "antiguedad_evento_mas_reciente_min": 921.0
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,17 +26,17 @@
       "eventos_validos": 2149,
       "eventos_recibidos": 2150,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-29T02:57:07+00:00",
-      "antiguedad_evento_mas_reciente_min": 21.2
+      "evento_mas_reciente_utc": "2026-12-29T03:12:55+00:00",
+      "antiguedad_evento_mas_reciente_min": 10.3
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 535,
-      "eventos_recibidos": 536,
+      "eventos_validos": 534,
+      "eventos_recibidos": 535,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-29T02:41:27.140000+00:00",
-      "antiguedad_evento_mas_reciente_min": 36.9
+      "antiguedad_evento_mas_reciente_min": 41.8
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-897"
     },
     "emsc": {
-      "id": "20261229_0000045",
-      "fecha_hora_utc": "2026-12-29T02:57:07+00:00",
-      "magnitud": 3.4,
-      "profundidad_km": 8.0,
-      "latitud": 10.92,
-      "longitud": 121.83,
+      "id": "20261229_0000046",
+      "fecha_hora_utc": "2026-12-29T03:12:55+00:00",
+      "magnitud": 3.1,
+      "profundidad_km": 53.0,
+      "latitud": -9.61,
+      "longitud": 120.74,
       "pais": "",
-      "ciudad_referencia": "PANAY, PHILIPPINES",
+      "ciudad_referencia": "SUMBA REGION, INDONESIA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261229_0000045"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261229_0000046"
     },
     "usgs": {
       "id": "hv75091072",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-29T03:18:21.926552+00:00"
+    "hora_consulta_utc": "2026-12-29T03:23:14.213777+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-29T03:18:21.926552+00:00",
+  "updated_utc": "2026-12-29T03:23:14.213777+00:00",
   "combined_after_dedup": 2454
 }
