@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-29T20:22:02.938990+00:00",
+  "actualizado_utc": "2026-12-29T20:28:11.119191+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 208,
   "actualizacion_minutos": 5,
   "igp": 208,
   "emsc": 2210,
-  "usgs": 555,
+  "usgs": 556,
   "duplicados_eliminados": 449,
-  "eventos_publicados": 2524,
-  "evento_mas_reciente_utc": "2026-12-29T20:08:42.610000+00:00",
+  "eventos_publicados": 2525,
+  "evento_mas_reciente_utc": "2026-12-29T20:08:41.560000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 27,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-29T19:42:41+00:00",
-      "antiguedad_evento_mas_reciente_min": 39.4
+      "antiguedad_evento_mas_reciente_min": 45.5
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,17 +26,17 @@
       "eventos_validos": 2210,
       "eventos_recibidos": 2211,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-29T20:08:42.610000+00:00",
-      "antiguedad_evento_mas_reciente_min": 13.3
+      "evento_mas_reciente_utc": "2026-12-29T20:08:41.560000+00:00",
+      "antiguedad_evento_mas_reciente_min": 19.5
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 555,
-      "eventos_recibidos": 555,
+      "eventos_validos": 556,
+      "eventos_recibidos": 556,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-29T19:21:33.938000+00:00",
-      "antiguedad_evento_mas_reciente_min": 60.5
+      "antiguedad_evento_mas_reciente_min": 66.6
     }
   },
   "ultimo_evento": {
@@ -54,11 +54,11 @@
     },
     "emsc": {
       "id": "20261229_0000344",
-      "fecha_hora_utc": "2026-12-29T20:08:42.610000+00:00",
+      "fecha_hora_utc": "2026-12-29T20:08:41.560000+00:00",
       "magnitud": 3.3,
       "profundidad_km": 8.0,
-      "latitud": 43.1948,
-      "longitud": 18.0507,
+      "latitud": 43.1218,
+      "longitud": 18.0478,
       "pais": "",
       "ciudad_referencia": "BOSNIA AND HERZEGOVINA",
       "fuente": "EMSC",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-29T20:22:02.938990+00:00"
+    "hora_consulta_utc": "2026-12-29T20:28:11.119191+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-29T20:22:02.938990+00:00",
-  "combined_after_dedup": 2524
+  "updated_utc": "2026-12-29T20:28:11.119191+00:00",
+  "combined_after_dedup": 2525
 }
