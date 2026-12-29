@@ -166695,7 +166695,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u983",
     "fecha_primera_recepcion": "2026-12-29T17:22:34.335296+00:00",
-    "fecha_ultima_observacion": "2026-12-29T19:48:13.423591+00:00"
+    "fecha_ultima_observacion": "2026-12-29T19:53:12.657932+00:00"
   },
   "EMSC:20261229_0000295": {
     "id": "20261229_0000295",
@@ -166864,5 +166864,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261229_0000337",
     "fecha_primera_recepcion": "2026-12-29T19:48:13.423591+00:00",
     "fecha_ultima_observacion": "2026-12-29T19:48:13.423591+00:00"
+  },
+  "IGP:2026-898": {
+    "id": "2026-898",
+    "fecha_hora_utc": "2026-12-29T19:42:41+00:00",
+    "magnitud": 4.0,
+    "profundidad_km": 32.0,
+    "latitud": -4.02,
+    "longitud": -81.06,
+    "pais": "Perú",
+    "ciudad_referencia": "10 km al N de Máncora, Talara - Piura",
+    "fuente": "IGP",
+    "url": "https://ultimosismo.igp.gob.pe/evento/2026-898",
+    "fecha_primera_recepcion": "2026-12-29T19:53:12.657932+00:00",
+    "fecha_ultima_observacion": "2026-12-29T19:53:12.657932+00:00"
+  },
+  "EMSC:20261229_0000338": {
+    "id": "20261229_0000338",
+    "fecha_hora_utc": "2026-12-29T19:47:27.160000+00:00",
+    "magnitud": 2.5,
+    "profundidad_km": 3.2,
+    "latitud": 36.9447,
+    "longitud": -121.437,
+    "pais": "",
+    "ciudad_referencia": "CENTRAL CALIFORNIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261229_0000338",
+    "fecha_primera_recepcion": "2026-12-29T19:53:12.657932+00:00",
+    "fecha_ultima_observacion": "2026-12-29T19:53:12.657932+00:00"
   }
 }
