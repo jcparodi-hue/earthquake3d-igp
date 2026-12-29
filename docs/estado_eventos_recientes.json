@@ -164441,7 +164441,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-897",
     "fecha_primera_recepcion": "2026-12-28T12:12:34.810354+00:00",
-    "fecha_ultima_observacion": "2026-12-29T16:23:08.146798+00:00"
+    "fecha_ultima_observacion": "2026-12-29T16:27:34.085995+00:00"
   },
   "EMSC:20261228_0000168": {
     "id": "20261228_0000168",
@@ -166626,5 +166626,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261229_0000272",
     "fecha_primera_recepcion": "2026-12-29T15:58:08.512770+00:00",
     "fecha_ultima_observacion": "2026-12-29T16:23:08.146798+00:00"
+  },
+  "EMSC:20261229_0000278": {
+    "id": "20261229_0000278",
+    "fecha_hora_utc": "2026-12-29T16:24:55.899536+00:00",
+    "magnitud": 3.1,
+    "profundidad_km": 1.0,
+    "latitud": 59.182,
+    "longitud": -138.769,
+    "pais": "",
+    "ciudad_referencia": "SOUTHEASTERN ALASKA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261229_0000278",
+    "fecha_primera_recepcion": "2026-12-29T16:27:34.085995+00:00",
+    "fecha_ultima_observacion": "2026-12-29T16:27:34.085995+00:00"
+  },
+  "USGS:aka2026ztwtsy": {
+    "id": "aka2026ztwtsy",
+    "fecha_hora_utc": "2026-12-29T16:24:55.899000+00:00",
+    "magnitud": 3.1,
+    "profundidad_km": 1.0,
+    "latitud": 59.182,
+    "longitud": -138.769,
+    "pais": "",
+    "ciudad_referencia": "67 km SE of Yakutat, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ztwtsy",
+    "fecha_primera_recepcion": "2026-12-29T16:27:34.085995+00:00",
+    "fecha_ultima_observacion": "2026-12-29T16:27:34.085995+00:00"
   }
 }
