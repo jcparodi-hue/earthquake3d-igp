@@ -164441,7 +164441,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-897",
     "fecha_primera_recepcion": "2026-12-28T12:12:34.810354+00:00",
-    "fecha_ultima_observacion": "2026-12-29T13:32:41.942856+00:00"
+    "fecha_ultima_observacion": "2026-12-29T13:38:07.068393+00:00"
   },
   "EMSC:20261228_0000168": {
     "id": "20261228_0000168",
@@ -166377,16 +166377,30 @@
   },
   "USGS:aka2026ztqxhc": {
     "id": "aka2026ztqxhc",
-    "fecha_hora_utc": "2026-12-29T13:29:06.361000+00:00",
-    "magnitud": 2.8,
-    "profundidad_km": 81.6,
+    "fecha_hora_utc": "2026-12-29T13:29:06.346000+00:00",
+    "magnitud": 2.9,
+    "profundidad_km": 81.7,
     "latitud": 60.446,
-    "longitud": -151.964,
+    "longitud": -151.959,
     "pais": "",
-    "ciudad_referencia": "37 km W of Kalifornsky, Alaska",
+    "ciudad_referencia": "36 km W of Kalifornsky, Alaska",
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ztqxhc",
     "fecha_primera_recepcion": "2026-12-29T13:32:41.942856+00:00",
-    "fecha_ultima_observacion": "2026-12-29T13:32:41.942856+00:00"
+    "fecha_ultima_observacion": "2026-12-29T13:38:07.068393+00:00"
+  },
+  "EMSC:20261229_0000235": {
+    "id": "20261229_0000235",
+    "fecha_hora_utc": "2026-12-29T13:21:59.700000+00:00",
+    "magnitud": 2.5,
+    "profundidad_km": 15.3,
+    "latitud": 40.1355,
+    "longitud": 42.925,
+    "pais": "",
+    "ciudad_referencia": "EASTERN TURKEY",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261229_0000235",
+    "fecha_primera_recepcion": "2026-12-29T13:38:07.068393+00:00",
+    "fecha_ultima_observacion": "2026-12-29T13:38:07.068393+00:00"
   }
 }
