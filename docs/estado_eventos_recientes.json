@@ -164441,7 +164441,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-897",
     "fecha_primera_recepcion": "2026-12-28T12:12:34.810354+00:00",
-    "fecha_ultima_observacion": "2026-12-29T02:41:48.453983+00:00"
+    "fecha_ultima_observacion": "2026-12-29T02:44:56.160241+00:00"
   },
   "EMSC:20261228_0000168": {
     "id": "20261228_0000168",
@@ -165506,5 +165506,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261229_0000035",
     "fecha_primera_recepcion": "2026-12-29T02:39:12.151058+00:00",
     "fecha_ultima_observacion": "2026-12-29T02:41:48.453983+00:00"
+  },
+  "EMSC:20261229_0000040": {
+    "id": "20261229_0000040",
+    "fecha_hora_utc": "2026-12-29T02:41:27.140000+00:00",
+    "magnitud": 2.5,
+    "profundidad_km": 0.6,
+    "latitud": 19.4,
+    "longitud": -155.2945,
+    "pais": "",
+    "ciudad_referencia": "ISLAND OF HAWAII, HAWAII",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261229_0000040",
+    "fecha_primera_recepcion": "2026-12-29T02:44:56.160241+00:00",
+    "fecha_ultima_observacion": "2026-12-29T02:44:56.160241+00:00"
+  },
+  "USGS:hv75091072": {
+    "id": "hv75091072",
+    "fecha_hora_utc": "2026-12-29T02:41:27.140000+00:00",
+    "magnitud": 2.54,
+    "profundidad_km": 0.550000011920929,
+    "latitud": 19.3999996185303,
+    "longitud": -155.294494628906,
+    "pais": "",
+    "ciudad_referencia": "7 km SW of Volcano, Hawaii",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75091072",
+    "fecha_primera_recepcion": "2026-12-29T02:44:56.160241+00:00",
+    "fecha_ultima_observacion": "2026-12-29T02:44:56.160241+00:00"
   }
 }
