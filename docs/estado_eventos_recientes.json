@@ -167633,7 +167633,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-899",
     "fecha_primera_recepcion": "2026-12-30T07:32:45.225325+00:00",
-    "fecha_ultima_observacion": "2026-12-30T18:38:20.538368+00:00"
+    "fecha_ultima_observacion": "2026-12-30T18:42:42.033607+00:00"
   },
   "EMSC:20261230_0000099": {
     "id": "20261230_0000099",
@@ -168544,5 +168544,33 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542573",
     "fecha_primera_recepcion": "2026-12-30T18:38:20.538368+00:00",
     "fecha_ultima_observacion": "2026-12-30T18:38:20.538368+00:00"
+  },
+  "EMSC:20261230_0000273": {
+    "id": "20261230_0000273",
+    "fecha_hora_utc": "2026-12-30T18:40:20.740000+00:00",
+    "magnitud": 2.6,
+    "profundidad_km": 14.6,
+    "latitud": 37.3325,
+    "longitud": -118.7432,
+    "pais": "",
+    "ciudad_referencia": "CENTRAL CALIFORNIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261230_0000273",
+    "fecha_primera_recepcion": "2026-12-30T18:42:42.033607+00:00",
+    "fecha_ultima_observacion": "2026-12-30T18:42:42.033607+00:00"
+  },
+  "USGS:nc75485896": {
+    "id": "nc75485896",
+    "fecha_hora_utc": "2026-12-30T18:40:20.740000+00:00",
+    "magnitud": 2.57,
+    "profundidad_km": 14.6199998855591,
+    "latitud": 37.3325004577637,
+    "longitud": -118.7431640625,
+    "pais": "",
+    "ciudad_referencia": "16 km SW of Round Valley, CA",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75485896",
+    "fecha_primera_recepcion": "2026-12-30T18:42:42.033607+00:00",
+    "fecha_ultima_observacion": "2026-12-30T18:42:42.033607+00:00"
   }
 }
