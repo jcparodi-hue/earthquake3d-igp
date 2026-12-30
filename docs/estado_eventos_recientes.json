@@ -167633,7 +167633,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-899",
     "fecha_primera_recepcion": "2026-12-30T07:32:45.225325+00:00",
-    "fecha_ultima_observacion": "2026-12-30T20:22:46.944221+00:00"
+    "fecha_ultima_observacion": "2026-12-30T20:28:09.303941+00:00"
   },
   "EMSC:20261230_0000099": {
     "id": "20261230_0000099",
@@ -168684,5 +168684,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261230_0000295",
     "fecha_primera_recepcion": "2026-12-30T20:22:46.944221+00:00",
     "fecha_ultima_observacion": "2026-12-30T20:22:46.944221+00:00"
+  },
+  "EMSC:20261230_0000296": {
+    "id": "20261230_0000296",
+    "fecha_hora_utc": "2026-12-30T20:16:04+00:00",
+    "magnitud": 2.6,
+    "profundidad_km": 42.8,
+    "latitud": -22.47,
+    "longitud": -70.34,
+    "pais": "",
+    "ciudad_referencia": "OFFSHORE ANTOFAGASTA, CHILE",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261230_0000296",
+    "fecha_primera_recepcion": "2026-12-30T20:28:09.303941+00:00",
+    "fecha_ultima_observacion": "2026-12-30T20:28:09.303941+00:00"
+  },
+  "USGS:aka2026zwardo": {
+    "id": "aka2026zwardo",
+    "fecha_hora_utc": "2026-12-30T20:21:05.641000+00:00",
+    "magnitud": 2.7,
+    "profundidad_km": 76.4,
+    "latitud": 59.767,
+    "longitud": -152.49,
+    "pais": "",
+    "ciudad_referencia": "37 km W of Anchor Point, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwardo",
+    "fecha_primera_recepcion": "2026-12-30T20:28:09.303941+00:00",
+    "fecha_ultima_observacion": "2026-12-30T20:28:09.303941+00:00"
   }
 }
