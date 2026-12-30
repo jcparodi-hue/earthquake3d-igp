@@ -167479,7 +167479,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zuvyut",
     "fecha_primera_recepcion": "2026-12-30T05:02:16.882687+00:00",
-    "fecha_ultima_observacion": "2026-12-30T07:48:13.904337+00:00"
+    "fecha_ultima_observacion": "2026-12-30T07:52:34.709427+00:00"
   },
   "EMSC:20261230_0000068": {
     "id": "20261230_0000068",
@@ -167633,7 +167633,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-899",
     "fecha_primera_recepcion": "2026-12-30T07:32:45.225325+00:00",
-    "fecha_ultima_observacion": "2026-12-30T07:48:13.904337+00:00"
+    "fecha_ultima_observacion": "2026-12-30T07:52:34.709427+00:00"
   },
   "EMSC:20261230_0000099": {
     "id": "20261230_0000099",
@@ -167676,5 +167676,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261230_0000102",
     "fecha_primera_recepcion": "2026-12-30T07:42:41.835692+00:00",
     "fecha_ultima_observacion": "2026-12-30T07:48:13.904337+00:00"
+  },
+  "EMSC:20261230_0000104": {
+    "id": "20261230_0000104",
+    "fecha_hora_utc": "2026-12-30T07:39:32+00:00",
+    "magnitud": 3.0,
+    "profundidad_km": 61.0,
+    "latitud": 0.14,
+    "longitud": 120.55,
+    "pais": "",
+    "ciudad_referencia": "MINAHASA, SULAWESI, INDONESIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261230_0000104",
+    "fecha_primera_recepcion": "2026-12-30T07:52:34.709427+00:00",
+    "fecha_ultima_observacion": "2026-12-30T07:52:34.709427+00:00"
   }
 }
