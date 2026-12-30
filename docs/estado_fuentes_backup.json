@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-30T01:23:44.427773+00:00",
+  "actualizado_utc": "2026-12-30T01:28:34.787998+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 208,
   "actualizacion_minutos": 5,
   "igp": 208,
   "emsc": 2196,
-  "usgs": 549,
+  "usgs": 550,
   "duplicados_eliminados": 444,
-  "eventos_publicados": 2509,
-  "evento_mas_reciente_utc": "2026-12-30T01:02:12+00:00",
+  "eventos_publicados": 2510,
+  "evento_mas_reciente_utc": "2026-12-30T01:23:59.991000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 27,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-29T19:42:41+00:00",
-      "antiguedad_evento_mas_reciente_min": 341.1
+      "antiguedad_evento_mas_reciente_min": 345.9
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -27,16 +27,16 @@
       "eventos_recibidos": 2197,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-30T01:02:12+00:00",
-      "antiguedad_evento_mas_reciente_min": 21.5
+      "antiguedad_evento_mas_reciente_min": 26.4
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 549,
-      "eventos_recibidos": 549,
+      "eventos_validos": 550,
+      "eventos_recibidos": 550,
       "invalidos_rechazados": 0,
-      "evento_mas_reciente_utc": "2026-12-29T23:55:54.670000+00:00",
-      "antiguedad_evento_mas_reciente_min": 87.8
+      "evento_mas_reciente_utc": "2026-12-30T01:23:59.991000+00:00",
+      "antiguedad_evento_mas_reciente_min": 4.6
     }
   },
   "ultimo_evento": {
@@ -65,24 +65,24 @@
       "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261230_0000014"
     },
     "usgs": {
-      "id": "pr71542488",
-      "fecha_hora_utc": "2026-12-29T23:55:54.670000+00:00",
+      "id": "aka2026zuotbs",
+      "fecha_hora_utc": "2026-12-30T01:23:59.991000+00:00",
       "magnitud": 2.5,
-      "profundidad_km": 8.81,
-      "latitud": 17.9563333333333,
-      "longitud": -66.797,
+      "profundidad_km": 117.2,
+      "latitud": 60.339,
+      "longitud": -152.628,
       "pais": "",
-      "ciudad_referencia": "4 km SSE of Indios, Puerto Rico",
+      "ciudad_referencia": "62 km WNW of Ninilchik, Alaska",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542488"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zuotbs"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-30T01:23:44.427773+00:00"
+    "hora_consulta_utc": "2026-12-30T01:28:34.787998+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-30T01:23:44.427773+00:00",
-  "combined_after_dedup": 2509
+  "updated_utc": "2026-12-30T01:28:34.787998+00:00",
+  "combined_after_dedup": 2510
 }
