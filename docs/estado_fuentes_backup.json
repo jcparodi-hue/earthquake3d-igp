@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-30T21:36:58.260993+00:00",
+  "actualizado_utc": "2026-12-30T21:43:48.547741+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 209,
   "actualizacion_minutos": 5,
   "igp": 209,
-  "emsc": 2251,
-  "usgs": 552,
+  "emsc": 2253,
+  "usgs": 553,
   "duplicados_eliminados": 453,
-  "eventos_publicados": 2559,
-  "evento_mas_reciente_utc": "2026-12-30T21:26:58.501901+00:00",
+  "eventos_publicados": 2562,
+  "evento_mas_reciente_utc": "2026-12-30T21:39:23+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 27,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-30T07:24:36+00:00",
-      "antiguedad_evento_mas_reciente_min": 852.4
+      "antiguedad_evento_mas_reciente_min": 859.2
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2251,
-      "eventos_recibidos": 2252,
+      "eventos_validos": 2253,
+      "eventos_recibidos": 2254,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-30T21:26:58.501901+00:00",
-      "antiguedad_evento_mas_reciente_min": 10.0
+      "evento_mas_reciente_utc": "2026-12-30T21:39:23+00:00",
+      "antiguedad_evento_mas_reciente_min": 4.4
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 552,
-      "eventos_recibidos": 552,
+      "eventos_validos": 553,
+      "eventos_recibidos": 553,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-30T20:25:18.091000+00:00",
-      "antiguedad_evento_mas_reciente_min": 71.7
+      "antiguedad_evento_mas_reciente_min": 78.5
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-899"
     },
     "emsc": {
-      "id": "20261230_0000323",
-      "fecha_hora_utc": "2026-12-30T21:26:58.501901+00:00",
-      "magnitud": 2.7,
-      "profundidad_km": 11.8,
-      "latitud": 35.4849,
-      "longitud": 26.6391,
+      "id": "20261230_0000325",
+      "fecha_hora_utc": "2026-12-30T21:39:23+00:00",
+      "magnitud": 2.6,
+      "profundidad_km": 210.0,
+      "latitud": -24.04,
+      "longitud": -66.87,
       "pais": "",
-      "ciudad_referencia": "CRETE, GREECE",
+      "ciudad_referencia": "JUJUY, ARGENTINA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261230_0000323"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261230_0000325"
     },
     "usgs": {
       "id": "us7000u9f6",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-30T21:36:58.260993+00:00"
+    "hora_consulta_utc": "2026-12-30T21:43:48.547741+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-30T21:36:58.260993+00:00",
-  "combined_after_dedup": 2559
+  "updated_utc": "2026-12-30T21:43:48.547741+00:00",
+  "combined_after_dedup": 2562
 }
