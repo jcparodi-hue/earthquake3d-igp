@@ -167633,7 +167633,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-899",
     "fecha_primera_recepcion": "2026-12-30T07:32:45.225325+00:00",
-    "fecha_ultima_observacion": "2026-12-30T09:12:35.293805+00:00"
+    "fecha_ultima_observacion": "2026-12-30T09:17:36.811683+00:00"
   },
   "EMSC:20261230_0000099": {
     "id": "20261230_0000099",
@@ -167802,5 +167802,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261230_0000120",
     "fecha_primera_recepcion": "2026-12-30T09:12:35.293805+00:00",
     "fecha_ultima_observacion": "2026-12-30T09:12:35.293805+00:00"
+  },
+  "EMSC:20261230_0000125": {
+    "id": "20261230_0000125",
+    "fecha_hora_utc": "2026-12-30T09:13:03.848092+00:00",
+    "magnitud": 2.7,
+    "profundidad_km": 21.3,
+    "latitud": 6.0034,
+    "longitud": 116.5641,
+    "pais": "",
+    "ciudad_referencia": "SABAH, MALAYSIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261230_0000125",
+    "fecha_primera_recepcion": "2026-12-30T09:17:36.811683+00:00",
+    "fecha_ultima_observacion": "2026-12-30T09:17:36.811683+00:00"
+  },
+  "USGS:pr71542528": {
+    "id": "pr71542528",
+    "fecha_hora_utc": "2026-12-30T08:43:08.420000+00:00",
+    "magnitud": 3.19,
+    "profundidad_km": 12.15,
+    "latitud": 17.9775,
+    "longitud": -66.9055,
+    "pais": "",
+    "ciudad_referencia": "0 km NNE of Guánica, Puerto Rico",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542528",
+    "fecha_primera_recepcion": "2026-12-30T09:17:36.811683+00:00",
+    "fecha_ultima_observacion": "2026-12-30T09:17:36.811683+00:00"
   }
 }
