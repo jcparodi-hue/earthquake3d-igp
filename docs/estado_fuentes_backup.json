@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-30T13:37:01.330401+00:00",
+  "actualizado_utc": "2026-12-30T13:41:53.072087+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 209,
   "actualizacion_minutos": 5,
   "igp": 209,
-  "emsc": 2216,
-  "usgs": 537,
+  "emsc": 2215,
+  "usgs": 535,
   "duplicados_eliminados": 440,
-  "eventos_publicados": 2522,
-  "evento_mas_reciente_utc": "2026-12-30T13:24:14.800000+00:00",
+  "eventos_publicados": 2519,
+  "evento_mas_reciente_utc": "2026-12-30T13:24:14.920000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 27,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-30T07:24:36+00:00",
-      "antiguedad_evento_mas_reciente_min": 372.4
+      "antiguedad_evento_mas_reciente_min": 377.3
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2216,
-      "eventos_recibidos": 2217,
+      "eventos_validos": 2215,
+      "eventos_recibidos": 2216,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-30T13:24:14.800000+00:00",
-      "antiguedad_evento_mas_reciente_min": 12.8
+      "evento_mas_reciente_utc": "2026-12-30T13:24:14.920000+00:00",
+      "antiguedad_evento_mas_reciente_min": 17.6
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 537,
-      "eventos_recibidos": 537,
+      "eventos_validos": 535,
+      "eventos_recibidos": 535,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-30T13:20:49.701000+00:00",
-      "antiguedad_evento_mas_reciente_min": 16.2
+      "antiguedad_evento_mas_reciente_min": 21.1
     }
   },
   "ultimo_evento": {
@@ -54,11 +54,11 @@
     },
     "emsc": {
       "id": "20261230_0000186",
-      "fecha_hora_utc": "2026-12-30T13:24:14.800000+00:00",
-      "magnitud": 2.6,
-      "profundidad_km": 6.8,
-      "latitud": 38.9358,
-      "longitud": 43.6918,
+      "fecha_hora_utc": "2026-12-30T13:24:14.920000+00:00",
+      "magnitud": 2.7,
+      "profundidad_km": 7.0,
+      "latitud": 38.9547,
+      "longitud": 43.7083,
       "pais": "",
       "ciudad_referencia": "EASTERN TURKEY",
       "fuente": "EMSC",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-30T13:37:01.330401+00:00"
+    "hora_consulta_utc": "2026-12-30T13:41:53.072087+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-30T13:37:01.330401+00:00",
-  "combined_after_dedup": 2522
+  "updated_utc": "2026-12-30T13:41:53.072087+00:00",
+  "combined_after_dedup": 2519
 }
