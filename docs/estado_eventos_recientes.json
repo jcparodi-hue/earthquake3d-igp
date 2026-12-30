@@ -167633,7 +167633,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-899",
     "fecha_primera_recepcion": "2026-12-30T07:32:45.225325+00:00",
-    "fecha_ultima_observacion": "2026-12-30T15:22:39.332270+00:00"
+    "fecha_ultima_observacion": "2026-12-30T15:26:55.473364+00:00"
   },
   "EMSC:20261230_0000099": {
     "id": "20261230_0000099",
@@ -168249,6 +168249,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261230_0000213",
     "fecha_primera_recepcion": "2026-12-30T15:17:36.614424+00:00",
-    "fecha_ultima_observacion": "2026-12-30T15:22:39.332270+00:00"
+    "fecha_ultima_observacion": "2026-12-30T15:26:55.473364+00:00"
+  },
+  "USGS:aka2026zvqqyr": {
+    "id": "aka2026zvqqyr",
+    "fecha_hora_utc": "2026-12-30T15:21:06.890000+00:00",
+    "magnitud": 2.7,
+    "profundidad_km": 0.4,
+    "latitud": 58.028,
+    "longitud": -157.567,
+    "pais": "",
+    "ciudad_referencia": "23 km SSW of Egegik, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zvqqyr",
+    "fecha_primera_recepcion": "2026-12-30T15:26:55.473364+00:00",
+    "fecha_ultima_observacion": "2026-12-30T15:26:55.473364+00:00"
   }
 }
