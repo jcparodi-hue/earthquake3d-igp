@@ -167633,7 +167633,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-899",
     "fecha_primera_recepcion": "2026-12-30T07:32:45.225325+00:00",
-    "fecha_ultima_observacion": "2026-12-31T05:27:39.534516+00:00"
+    "fecha_ultima_observacion": "2026-12-31T05:33:22.289343+00:00"
   },
   "EMSC:20261230_0000099": {
     "id": "20261230_0000099",
@@ -169444,7 +169444,7 @@
   "EMSC:20261231_0000062": {
     "id": "20261231_0000062",
     "fecha_hora_utc": "2026-12-31T05:20:15+00:00",
-    "magnitud": 3.6,
+    "magnitud": 3.7,
     "profundidad_km": 7.0,
     "latitud": 38.8963,
     "longitud": 27.8217,
@@ -169453,6 +169453,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261231_0000062",
     "fecha_primera_recepcion": "2026-12-31T05:27:39.534516+00:00",
-    "fecha_ultima_observacion": "2026-12-31T05:27:39.534516+00:00"
+    "fecha_ultima_observacion": "2026-12-31T05:33:22.289343+00:00"
+  },
+  "USGS:aka2026zwsxek": {
+    "id": "aka2026zwsxek",
+    "fecha_hora_utc": "2026-12-31T05:27:52.973000+00:00",
+    "magnitud": 2.5,
+    "profundidad_km": 150.9,
+    "latitud": 60.338,
+    "longitud": -152.994,
+    "pais": "",
+    "ciudad_referencia": "74 km E of Port Alsworth, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwsxek",
+    "fecha_primera_recepcion": "2026-12-31T05:33:22.289343+00:00",
+    "fecha_ultima_observacion": "2026-12-31T05:33:22.289343+00:00"
   }
 }
