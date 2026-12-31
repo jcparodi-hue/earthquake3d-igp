@@ -1,14 +1,14 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-31T21:02:40.779636+00:00",
+  "actualizado_utc": "2026-12-31T21:07:37.182861+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 210,
   "actualizacion_minutos": 5,
   "igp": 210,
-  "emsc": 2263,
+  "emsc": 2262,
   "usgs": 589,
   "duplicados_eliminados": 455,
-  "eventos_publicados": 2607,
+  "eventos_publicados": 2606,
   "evento_mas_reciente_utc": "2026-12-31T20:58:10.878779+00:00",
   "salud_fuentes": {
     "igp": {
@@ -18,16 +18,16 @@
       "eventos_recibidos": 25,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-31T18:05:56+00:00",
-      "antiguedad_evento_mas_reciente_min": 176.7
+      "antiguedad_evento_mas_reciente_min": 181.7
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2263,
-      "eventos_recibidos": 2264,
+      "eventos_validos": 2262,
+      "eventos_recibidos": 2263,
       "invalidos_rechazados": 1,
       "evento_mas_reciente_utc": "2026-12-31T20:58:10.878779+00:00",
-      "antiguedad_evento_mas_reciente_min": 4.5
+      "antiguedad_evento_mas_reciente_min": 9.4
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -35,8 +35,8 @@
       "eventos_validos": 589,
       "eventos_recibidos": 589,
       "invalidos_rechazados": 0,
-      "evento_mas_reciente_utc": "2026-12-31T20:58:10.878000+00:00",
-      "antiguedad_evento_mas_reciente_min": 4.5
+      "evento_mas_reciente_utc": "2026-12-31T20:58:10.883000+00:00",
+      "antiguedad_evento_mas_reciente_min": 9.4
     }
   },
   "ultimo_evento": {
@@ -66,11 +66,11 @@
     },
     "usgs": {
       "id": "aka2026zxxxvf",
-      "fecha_hora_utc": "2026-12-31T20:58:10.878000+00:00",
+      "fecha_hora_utc": "2026-12-31T20:58:10.883000+00:00",
       "magnitud": 3.3,
       "profundidad_km": 11.0,
       "latitud": 55.374,
-      "longitud": -158.33,
+      "longitud": -158.331,
       "pais": "",
       "ciudad_referencia": "78 km SE of Perryville, Alaska",
       "fuente": "USGS",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-31T21:02:40.779636+00:00"
+    "hora_consulta_utc": "2026-12-31T21:07:37.182861+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-31T21:02:40.779636+00:00",
-  "combined_after_dedup": 2607
+  "updated_utc": "2026-12-31T21:07:37.182861+00:00",
+  "combined_after_dedup": 2606
 }
