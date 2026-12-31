@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-31T02:27:06.211704+00:00",
+  "actualizado_utc": "2026-12-31T02:32:40.770308+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 209,
   "actualizacion_minutos": 5,
   "igp": 209,
-  "emsc": 2264,
-  "usgs": 565,
-  "duplicados_eliminados": 460,
-  "eventos_publicados": 2578,
-  "evento_mas_reciente_utc": "2026-12-31T02:19:25.200000+00:00",
+  "emsc": 2266,
+  "usgs": 568,
+  "duplicados_eliminados": 463,
+  "eventos_publicados": 2580,
+  "evento_mas_reciente_utc": "2026-12-31T02:27:49.260000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 26,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-30T07:24:36+00:00",
-      "antiguedad_evento_mas_reciente_min": 1142.5
+      "antiguedad_evento_mas_reciente_min": 1148.1
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2264,
-      "eventos_recibidos": 2265,
+      "eventos_validos": 2266,
+      "eventos_recibidos": 2267,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-31T02:19:25.200000+00:00",
-      "antiguedad_evento_mas_reciente_min": 7.7
+      "evento_mas_reciente_utc": "2026-12-31T02:27:49.260000+00:00",
+      "antiguedad_evento_mas_reciente_min": 4.9
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 565,
-      "eventos_recibidos": 565,
+      "eventos_validos": 568,
+      "eventos_recibidos": 568,
       "invalidos_rechazados": 0,
-      "evento_mas_reciente_utc": "2026-12-31T00:53:09.521000+00:00",
-      "antiguedad_evento_mas_reciente_min": 93.9
+      "evento_mas_reciente_utc": "2026-12-31T02:27:49.260000+00:00",
+      "antiguedad_evento_mas_reciente_min": 4.9
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-899"
     },
     "emsc": {
-      "id": "20261231_0000019",
-      "fecha_hora_utc": "2026-12-31T02:19:25.200000+00:00",
-      "magnitud": 3.8,
-      "profundidad_km": 37.0,
-      "latitud": -3.87,
-      "longitud": -80.36,
+      "id": "20261231_0000021",
+      "fecha_hora_utc": "2026-12-31T02:27:49.260000+00:00",
+      "magnitud": 2.7,
+      "profundidad_km": 2.8,
+      "latitud": 38.7642,
+      "longitud": -122.7298,
       "pais": "",
-      "ciudad_referencia": "PERU-ECUADOR BORDER REGION",
+      "ciudad_referencia": "NORTHERN CALIFORNIA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261231_0000019"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261231_0000021"
     },
     "usgs": {
-      "id": "aka2026zwjsxw",
-      "fecha_hora_utc": "2026-12-31T00:53:09.521000+00:00",
-      "magnitud": 3.5,
-      "profundidad_km": 162.1,
-      "latitud": 58.437,
-      "longitud": -155.832,
+      "id": "nc75486026",
+      "fecha_hora_utc": "2026-12-31T02:27:49.260000+00:00",
+      "magnitud": 2.67,
+      "profundidad_km": 2.79999995231628,
+      "latitud": 38.7641677856445,
+      "longitud": -122.729835510254,
       "pais": "",
-      "ciudad_referencia": "55 km ESE of King Salmon, Alaska",
+      "ciudad_referencia": "3 km ESE of The Geysers, CA",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwjsxw"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486026"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-31T02:27:06.211704+00:00"
+    "hora_consulta_utc": "2026-12-31T02:32:40.770308+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-31T02:27:06.211704+00:00",
-  "combined_after_dedup": 2578
+  "updated_utc": "2026-12-31T02:32:40.770308+00:00",
+  "combined_after_dedup": 2580
 }
