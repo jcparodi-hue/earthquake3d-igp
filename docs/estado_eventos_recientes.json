@@ -170335,6 +170335,34 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20261231_0000257",
     "fecha_primera_recepcion": "2026-12-31T17:51:59.310728+00:00",
-    "fecha_ultima_observacion": "2026-12-31T18:07:31.147878+00:00"
+    "fecha_ultima_observacion": "2026-12-31T18:12:37.568485+00:00"
+  },
+  "IGP:2026-900": {
+    "id": "2026-900",
+    "fecha_hora_utc": "2026-12-31T18:05:56+00:00",
+    "magnitud": 4.3,
+    "profundidad_km": 145.0,
+    "latitud": -15.88,
+    "longitud": -71.48,
+    "pais": "Perú",
+    "ciudad_referencia": "30 km al SE de Chivay, Caylloma - Arequipa",
+    "fuente": "IGP",
+    "url": "https://ultimosismo.igp.gob.pe/evento/2026-900",
+    "fecha_primera_recepcion": "2026-12-31T18:12:37.568485+00:00",
+    "fecha_ultima_observacion": "2026-12-31T18:12:37.568485+00:00"
+  },
+  "USGS:aka2026zxsdwj": {
+    "id": "aka2026zxsdwj",
+    "fecha_hora_utc": "2026-12-31T18:05:16.719000+00:00",
+    "magnitud": 2.5,
+    "profundidad_km": 16.5,
+    "latitud": 60.996,
+    "longitud": -146.221,
+    "pais": "",
+    "ciudad_referencia": "16 km SSE of Valdez, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zxsdwj",
+    "fecha_primera_recepcion": "2026-12-31T18:12:37.568485+00:00",
+    "fecha_ultima_observacion": "2026-12-31T18:12:37.568485+00:00"
   }
 }
