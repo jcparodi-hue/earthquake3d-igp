@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2026-12-31T06:38:07.419816+00:00",
+  "actualizado_utc": "2026-12-31T06:43:11.944239+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 209,
   "actualizacion_minutos": 5,
   "igp": 209,
   "emsc": 2265,
-  "usgs": 566,
-  "duplicados_eliminados": 462,
+  "usgs": 567,
+  "duplicados_eliminados": 463,
   "eventos_publicados": 2578,
-  "evento_mas_reciente_utc": "2026-12-31T06:32:58.545860+00:00",
+  "evento_mas_reciente_utc": "2026-12-31T06:32:58.593672+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 26,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-30T07:24:36+00:00",
-      "antiguedad_evento_mas_reciente_min": 1393.5
+      "antiguedad_evento_mas_reciente_min": 1398.6
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,17 +26,17 @@
       "eventos_validos": 2265,
       "eventos_recibidos": 2266,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2026-12-31T06:32:58.545860+00:00",
-      "antiguedad_evento_mas_reciente_min": 5.1
+      "evento_mas_reciente_utc": "2026-12-31T06:32:58.593672+00:00",
+      "antiguedad_evento_mas_reciente_min": 10.2
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 566,
-      "eventos_recibidos": 566,
+      "eventos_validos": 567,
+      "eventos_recibidos": 567,
       "invalidos_rechazados": 0,
-      "evento_mas_reciente_utc": "2026-12-31T06:32:58.545000+00:00",
-      "antiguedad_evento_mas_reciente_min": 5.1
+      "evento_mas_reciente_utc": "2026-12-31T06:32:58.593000+00:00",
+      "antiguedad_evento_mas_reciente_min": 10.2
     }
   },
   "ultimo_evento": {
@@ -54,11 +54,11 @@
     },
     "emsc": {
       "id": "20261231_0000080",
-      "fecha_hora_utc": "2026-12-31T06:32:58.545860+00:00",
-      "magnitud": 3.8,
-      "profundidad_km": 18.2,
+      "fecha_hora_utc": "2026-12-31T06:32:58.593672+00:00",
+      "magnitud": 3.9,
+      "profundidad_km": 19.9,
       "latitud": 61.453,
-      "longitud": -146.574,
+      "longitud": -146.57,
       "pais": "",
       "ciudad_referencia": "SOUTHERN ALASKA",
       "fuente": "EMSC",
@@ -66,11 +66,11 @@
     },
     "usgs": {
       "id": "aka2026zwvbpq",
-      "fecha_hora_utc": "2026-12-31T06:32:58.545000+00:00",
-      "magnitud": 3.8,
-      "profundidad_km": 18.2,
+      "fecha_hora_utc": "2026-12-31T06:32:58.593000+00:00",
+      "magnitud": 3.9,
+      "profundidad_km": 19.9,
       "latitud": 61.453,
-      "longitud": -146.574,
+      "longitud": -146.57,
       "pais": "",
       "ciudad_referencia": "37 km NNW of Valdez, Alaska",
       "fuente": "USGS",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2026-12-31T06:38:07.419816+00:00"
+    "hora_consulta_utc": "2026-12-31T06:43:11.944239+00:00"
   },
   "status": "OK",
-  "updated_utc": "2026-12-31T06:38:07.419816+00:00",
+  "updated_utc": "2026-12-31T06:43:11.944239+00:00",
   "combined_after_dedup": 2578
 }
