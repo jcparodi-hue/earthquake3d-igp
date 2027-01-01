@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2027-01-01T11:32:02.774827+00:00",
+  "actualizado_utc": "2027-01-01T11:38:19.982746+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 211,
   "actualizacion_minutos": 5,
   "igp": 211,
   "emsc": 2251,
-  "usgs": 568,
-  "duplicados_eliminados": 445,
+  "usgs": 567,
+  "duplicados_eliminados": 444,
   "eventos_publicados": 2585,
-  "evento_mas_reciente_utc": "2027-01-01T11:28:11+00:00",
+  "evento_mas_reciente_utc": "2027-01-01T11:28:40+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 25,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2027-01-01T01:52:21+00:00",
-      "antiguedad_evento_mas_reciente_min": 579.7
+      "antiguedad_evento_mas_reciente_min": 586.0
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,17 +26,17 @@
       "eventos_validos": 2251,
       "eventos_recibidos": 2251,
       "invalidos_rechazados": 0,
-      "evento_mas_reciente_utc": "2027-01-01T11:28:11+00:00",
-      "antiguedad_evento_mas_reciente_min": 3.9
+      "evento_mas_reciente_utc": "2027-01-01T11:28:40+00:00",
+      "antiguedad_evento_mas_reciente_min": 9.7
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 568,
-      "eventos_recibidos": 568,
+      "eventos_validos": 567,
+      "eventos_recibidos": 567,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2027-01-01T08:21:52.777000+00:00",
-      "antiguedad_evento_mas_reciente_min": 190.2
+      "antiguedad_evento_mas_reciente_min": 196.5
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-901"
     },
     "emsc": {
-      "id": "20270101_0000148",
-      "fecha_hora_utc": "2027-01-01T11:28:11+00:00",
-      "magnitud": 3.1,
-      "profundidad_km": 108.0,
-      "latitud": -20.84,
-      "longitud": -69.24,
+      "id": "20270101_0000150",
+      "fecha_hora_utc": "2027-01-01T11:28:40+00:00",
+      "magnitud": 3.2,
+      "profundidad_km": 10.0,
+      "latitud": -9.09,
+      "longitud": 110.61,
       "pais": "",
-      "ciudad_referencia": "TARAPACA, CHILE",
+      "ciudad_referencia": "SOUTH OF JAVA, INDONESIA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20270101_0000148"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20270101_0000150"
     },
     "usgs": {
       "id": "us7000u9qy",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2027-01-01T11:32:02.774827+00:00"
+    "hora_consulta_utc": "2027-01-01T11:38:19.982746+00:00"
   },
   "status": "OK",
-  "updated_utc": "2027-01-01T11:32:02.774827+00:00",
+  "updated_utc": "2027-01-01T11:38:19.982746+00:00",
   "combined_after_dedup": 2585
 }

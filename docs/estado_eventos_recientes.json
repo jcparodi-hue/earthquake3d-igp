@@ -170937,7 +170937,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-901",
     "fecha_primera_recepcion": "2027-01-01T02:02:42.310584+00:00",
-    "fecha_ultima_observacion": "2027-01-01T11:32:02.774827+00:00"
+    "fecha_ultima_observacion": "2027-01-01T11:38:19.982746+00:00"
   },
   "EMSC:20270101_0000023": {
     "id": "20270101_0000023",
@@ -171455,7 +171455,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qy",
     "fecha_primera_recepcion": "2027-01-01T08:38:13.434711+00:00",
-    "fecha_ultima_observacion": "2027-01-01T11:32:02.774827+00:00"
+    "fecha_ultima_observacion": "2027-01-01T11:38:19.982746+00:00"
   },
   "EMSC:20270101_0000118": {
     "id": "20270101_0000118",
@@ -171624,5 +171624,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20270101_0000148",
     "fecha_primera_recepcion": "2027-01-01T11:32:02.774827+00:00",
     "fecha_ultima_observacion": "2027-01-01T11:32:02.774827+00:00"
+  },
+  "EMSC:20270101_0000150": {
+    "id": "20270101_0000150",
+    "fecha_hora_utc": "2027-01-01T11:28:40+00:00",
+    "magnitud": 3.2,
+    "profundidad_km": 10.0,
+    "latitud": -9.09,
+    "longitud": 110.61,
+    "pais": "",
+    "ciudad_referencia": "SOUTH OF JAVA, INDONESIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20270101_0000150",
+    "fecha_primera_recepcion": "2027-01-01T11:38:19.982746+00:00",
+    "fecha_ultima_observacion": "2027-01-01T11:38:19.982746+00:00"
   }
 }
