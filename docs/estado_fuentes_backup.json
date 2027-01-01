@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2027-01-01T21:57:37.969316+00:00",
+  "actualizado_utc": "2027-01-01T22:02:52.905669+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 211,
   "actualizacion_minutos": 5,
@@ -18,7 +18,7 @@
       "eventos_recibidos": 25,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2027-01-01T01:52:21+00:00",
-      "antiguedad_evento_mas_reciente_min": 1205.3
+      "antiguedad_evento_mas_reciente_min": 1210.5
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -27,7 +27,7 @@
       "eventos_recibidos": 2245,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2027-01-01T21:50:38+00:00",
-      "antiguedad_evento_mas_reciente_min": 7.0
+      "antiguedad_evento_mas_reciente_min": 12.2
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 562,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2027-01-01T21:31:38.686000+00:00",
-      "antiguedad_evento_mas_reciente_min": 26.0
+      "antiguedad_evento_mas_reciente_min": 31.2
     }
   },
   "ultimo_evento": {
@@ -56,9 +56,9 @@
       "id": "20270101_0000292",
       "fecha_hora_utc": "2027-01-01T21:50:38+00:00",
       "magnitud": 3.5,
-      "profundidad_km": 118.0,
-      "latitud": -32.5,
-      "longitud": -69.78,
+      "profundidad_km": 120.1,
+      "latitud": -32.52,
+      "longitud": -69.98,
       "pais": "",
       "ciudad_referencia": "MENDOZA, ARGENTINA",
       "fuente": "EMSC",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2027-01-01T21:57:37.969316+00:00"
+    "hora_consulta_utc": "2027-01-01T22:02:52.905669+00:00"
   },
   "status": "OK",
-  "updated_utc": "2027-01-01T21:57:37.969316+00:00",
+  "updated_utc": "2027-01-01T22:02:52.905669+00:00",
   "combined_after_dedup": 2578
 }
