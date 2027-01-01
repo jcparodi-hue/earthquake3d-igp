@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2027-01-01T20:02:53.204643+00:00",
+  "actualizado_utc": "2027-01-01T20:08:12.118069+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 211,
   "actualizacion_minutos": 5,
@@ -9,7 +9,7 @@
   "usgs": 562,
   "duplicados_eliminados": 441,
   "eventos_publicados": 2583,
-  "evento_mas_reciente_utc": "2027-01-01T19:55:19+00:00",
+  "evento_mas_reciente_utc": "2027-01-01T19:58:15+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 25,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2027-01-01T01:52:21+00:00",
-      "antiguedad_evento_mas_reciente_min": 1090.5
+      "antiguedad_evento_mas_reciente_min": 1095.9
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,8 +26,8 @@
       "eventos_validos": 2251,
       "eventos_recibidos": 2251,
       "invalidos_rechazados": 0,
-      "evento_mas_reciente_utc": "2027-01-01T19:55:19+00:00",
-      "antiguedad_evento_mas_reciente_min": 7.6
+      "evento_mas_reciente_utc": "2027-01-01T19:58:15+00:00",
+      "antiguedad_evento_mas_reciente_min": 10.0
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 562,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2027-01-01T19:53:07.193000+00:00",
-      "antiguedad_evento_mas_reciente_min": 9.8
+      "antiguedad_evento_mas_reciente_min": 15.1
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-901"
     },
     "emsc": {
-      "id": "20270101_0000254",
-      "fecha_hora_utc": "2027-01-01T19:55:19+00:00",
-      "magnitud": 4.2,
+      "id": "20270101_0000257",
+      "fecha_hora_utc": "2027-01-01T19:58:15+00:00",
+      "magnitud": 4.1,
       "profundidad_km": 10.0,
-      "latitud": -0.69,
-      "longitud": 123.52,
+      "latitud": -3.73,
+      "longitud": 127.35,
       "pais": "",
-      "ciudad_referencia": "SULAWESI, INDONESIA",
+      "ciudad_referencia": "SERAM, INDONESIA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20270101_0000254"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20270101_0000257"
     },
     "usgs": {
       "id": "us7000u9sw",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2027-01-01T20:02:53.204643+00:00"
+    "hora_consulta_utc": "2027-01-01T20:08:12.118069+00:00"
   },
   "status": "OK",
-  "updated_utc": "2027-01-01T20:02:53.204643+00:00",
+  "updated_utc": "2027-01-01T20:08:12.118069+00:00",
   "combined_after_dedup": 2583
 }
