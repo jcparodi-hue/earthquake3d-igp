@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2027-01-01T02:18:17.542929+00:00",
+  "actualizado_utc": "2027-01-01T02:23:14.525267+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 211,
   "actualizacion_minutos": 5,
   "igp": 211,
-  "emsc": 2265,
-  "usgs": 576,
-  "duplicados_eliminados": 446,
-  "eventos_publicados": 2606,
-  "evento_mas_reciente_utc": "2027-01-01T01:54:51+00:00",
+  "emsc": 2264,
+  "usgs": 575,
+  "duplicados_eliminados": 445,
+  "eventos_publicados": 2605,
+  "evento_mas_reciente_utc": "2027-01-01T02:20:15+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 25,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2027-01-01T01:52:21+00:00",
-      "antiguedad_evento_mas_reciente_min": 25.9
+      "antiguedad_evento_mas_reciente_min": 30.9
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2265,
-      "eventos_recibidos": 2266,
+      "eventos_validos": 2264,
+      "eventos_recibidos": 2265,
       "invalidos_rechazados": 1,
-      "evento_mas_reciente_utc": "2027-01-01T01:54:51+00:00",
-      "antiguedad_evento_mas_reciente_min": 23.4
+      "evento_mas_reciente_utc": "2027-01-01T02:20:15+00:00",
+      "antiguedad_evento_mas_reciente_min": 3.0
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 576,
-      "eventos_recibidos": 576,
+      "eventos_validos": 575,
+      "eventos_recibidos": 575,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2026-12-31T23:48:33.061000+00:00",
-      "antiguedad_evento_mas_reciente_min": 149.7
+      "antiguedad_evento_mas_reciente_min": 154.7
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-901"
     },
     "emsc": {
-      "id": "20270101_0000023",
-      "fecha_hora_utc": "2027-01-01T01:54:51+00:00",
-      "magnitud": 2.5,
-      "profundidad_km": 16.0,
-      "latitud": -8.32,
-      "longitud": 120.76,
+      "id": "20270101_0000029",
+      "fecha_hora_utc": "2027-01-01T02:20:15+00:00",
+      "magnitud": 4.4,
+      "profundidad_km": 30.0,
+      "latitud": -29.65,
+      "longitud": -72.07,
       "pais": "",
-      "ciudad_referencia": "FLORES REGION, INDONESIA",
+      "ciudad_referencia": "OFFSHORE COQUIMBO, CHILE",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20270101_0000023"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20270101_0000029"
     },
     "usgs": {
       "id": "us7000u9pg",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2027-01-01T02:18:17.542929+00:00"
+    "hora_consulta_utc": "2027-01-01T02:23:14.525267+00:00"
   },
   "status": "OK",
-  "updated_utc": "2027-01-01T02:18:17.542929+00:00",
-  "combined_after_dedup": 2606
+  "updated_utc": "2027-01-01T02:23:14.525267+00:00",
+  "combined_after_dedup": 2605
 }
