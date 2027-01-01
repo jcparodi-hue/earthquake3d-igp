@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2027-01-01T22:38:13.290004+00:00",
+  "actualizado_utc": "2027-01-01T22:42:45.658731+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 211,
   "actualizacion_minutos": 5,
   "igp": 211,
-  "emsc": 2244,
+  "emsc": 2245,
   "usgs": 564,
   "duplicados_eliminados": 442,
-  "eventos_publicados": 2577,
-  "evento_mas_reciente_utc": "2027-01-01T22:21:30+00:00",
+  "eventos_publicados": 2578,
+  "evento_mas_reciente_utc": "2027-01-01T22:38:15.328262+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 25,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2027-01-01T01:52:21+00:00",
-      "antiguedad_evento_mas_reciente_min": 1245.9
+      "antiguedad_evento_mas_reciente_min": 1250.4
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2244,
-      "eventos_recibidos": 2244,
+      "eventos_validos": 2245,
+      "eventos_recibidos": 2245,
       "invalidos_rechazados": 0,
-      "evento_mas_reciente_utc": "2027-01-01T22:21:30+00:00",
-      "antiguedad_evento_mas_reciente_min": 16.7
+      "evento_mas_reciente_utc": "2027-01-01T22:38:15.328262+00:00",
+      "antiguedad_evento_mas_reciente_min": 4.5
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 564,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2027-01-01T21:43:52.600000+00:00",
-      "antiguedad_evento_mas_reciente_min": 54.3
+      "antiguedad_evento_mas_reciente_min": 58.9
     }
   },
   "ultimo_evento": {
@@ -53,16 +53,16 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-901"
     },
     "emsc": {
-      "id": "20270101_0000297",
-      "fecha_hora_utc": "2027-01-01T22:21:30+00:00",
-      "magnitud": 2.8,
-      "profundidad_km": 18.0,
-      "latitud": -2.51,
-      "longitud": 121.33,
+      "id": "20270101_0000301",
+      "fecha_hora_utc": "2027-01-01T22:38:15.328262+00:00",
+      "magnitud": 3.2,
+      "profundidad_km": 10.0,
+      "latitud": -44.0383,
+      "longitud": 168.8031,
       "pais": "",
-      "ciudad_referencia": "SULAWESI, INDONESIA",
+      "ciudad_referencia": "SOUTH ISLAND OF NEW ZEALAND",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20270101_0000297"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20270101_0000301"
     },
     "usgs": {
       "id": "pr2027001001",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2027-01-01T22:38:13.290004+00:00"
+    "hora_consulta_utc": "2027-01-01T22:42:45.658731+00:00"
   },
   "status": "OK",
-  "updated_utc": "2027-01-01T22:38:13.290004+00:00",
-  "combined_after_dedup": 2577
+  "updated_utc": "2027-01-01T22:42:45.658731+00:00",
+  "combined_after_dedup": 2578
 }
