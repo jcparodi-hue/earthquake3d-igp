@@ -170937,7 +170937,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-901",
     "fecha_primera_recepcion": "2027-01-01T02:02:42.310584+00:00",
-    "fecha_ultima_observacion": "2027-01-01T03:28:11.269164+00:00"
+    "fecha_ultima_observacion": "2027-01-01T03:31:56.300666+00:00"
   },
   "EMSC:20270101_0000023": {
     "id": "20270101_0000023",
@@ -171007,7 +171007,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ps",
     "fecha_primera_recepcion": "2027-01-01T02:38:06.449895+00:00",
-    "fecha_ultima_observacion": "2027-01-01T03:28:11.269164+00:00"
+    "fecha_ultima_observacion": "2027-01-01T03:31:56.300666+00:00"
   },
   "EMSC:20270101_0000040": {
     "id": "20270101_0000040",
@@ -171036,5 +171036,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20270101_0000043",
     "fecha_primera_recepcion": "2027-01-01T03:11:57.909687+00:00",
     "fecha_ultima_observacion": "2027-01-01T03:28:11.269164+00:00"
+  },
+  "EMSC:20270101_0000048": {
+    "id": "20270101_0000048",
+    "fecha_hora_utc": "2027-01-01T03:21:56+00:00",
+    "magnitud": 3.7,
+    "profundidad_km": 10.0,
+    "latitud": -3.09,
+    "longitud": 101.24,
+    "pais": "",
+    "ciudad_referencia": "SOUTHERN SUMATRA, INDONESIA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20270101_0000048",
+    "fecha_primera_recepcion": "2027-01-01T03:31:56.300666+00:00",
+    "fecha_ultima_observacion": "2027-01-01T03:31:56.300666+00:00"
   }
 }
