@@ -170937,7 +170937,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-901",
     "fecha_primera_recepcion": "2027-01-01T02:02:42.310584+00:00",
-    "fecha_ultima_observacion": "2027-01-01T20:51:59.718180+00:00"
+    "fecha_ultima_observacion": "2027-01-01T20:57:43.937172+00:00"
   },
   "EMSC:20270101_0000023": {
     "id": "20270101_0000023",
@@ -172324,5 +172324,33 @@
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542763",
     "fecha_primera_recepcion": "2027-01-01T20:47:34.307243+00:00",
     "fecha_ultima_observacion": "2027-01-01T20:51:59.718180+00:00"
+  },
+  "EMSC:20270101_0000275": {
+    "id": "20270101_0000275",
+    "fecha_hora_utc": "2027-01-01T20:35:32.406000+00:00",
+    "magnitud": 5.2,
+    "profundidad_km": 10.0,
+    "latitud": -20.7776,
+    "longitud": -173.8909,
+    "pais": "",
+    "ciudad_referencia": "TONGA",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20270101_0000275",
+    "fecha_primera_recepcion": "2027-01-01T20:57:43.937172+00:00",
+    "fecha_ultima_observacion": "2027-01-01T20:57:43.937172+00:00"
+  },
+  "USGS:us7000u9t0": {
+    "id": "us7000u9t0",
+    "fecha_hora_utc": "2027-01-01T20:35:32.406000+00:00",
+    "magnitud": 5.2,
+    "profundidad_km": 10.0,
+    "latitud": -20.7776,
+    "longitud": -173.8909,
+    "pais": "",
+    "ciudad_referencia": "117 km SSE of Pangai, Tonga",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9t0",
+    "fecha_primera_recepcion": "2027-01-01T20:57:43.937172+00:00",
+    "fecha_ultima_observacion": "2027-01-01T20:57:43.937172+00:00"
   }
 }
