@@ -170937,7 +170937,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-901",
     "fecha_primera_recepcion": "2027-01-01T02:02:42.310584+00:00",
-    "fecha_ultima_observacion": "2027-01-01T14:42:25.150157+00:00"
+    "fecha_ultima_observacion": "2027-01-01T14:48:13.092951+00:00"
   },
   "EMSC:20270101_0000023": {
     "id": "20270101_0000023",
@@ -171820,5 +171820,33 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20270101_0000196",
     "fecha_primera_recepcion": "2027-01-01T14:32:46.388776+00:00",
     "fecha_ultima_observacion": "2027-01-01T14:42:25.150157+00:00"
+  },
+  "EMSC:20270101_0000198": {
+    "id": "20270101_0000198",
+    "fecha_hora_utc": "2027-01-01T14:43:09+00:00",
+    "magnitud": 2.5,
+    "profundidad_km": 20.0,
+    "latitud": 47.82,
+    "longitud": 7.68,
+    "pais": "",
+    "ciudad_referencia": "FRANCE-GERMANY BORDER REGION",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20270101_0000198",
+    "fecha_primera_recepcion": "2027-01-01T14:48:13.092951+00:00",
+    "fecha_ultima_observacion": "2027-01-01T14:48:13.092951+00:00"
+  },
+  "USGS:aka2027abdnek": {
+    "id": "aka2027abdnek",
+    "fecha_hora_utc": "2027-01-01T14:44:47.613000+00:00",
+    "magnitud": 2.6,
+    "profundidad_km": 1.3,
+    "latitud": 60.549,
+    "longitud": -151.164,
+    "pais": "",
+    "ciudad_referencia": "4 km WNW of Ridgeway, Alaska",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027abdnek",
+    "fecha_primera_recepcion": "2027-01-01T14:48:13.092951+00:00",
+    "fecha_ultima_observacion": "2027-01-01T14:48:13.092951+00:00"
   }
 }
