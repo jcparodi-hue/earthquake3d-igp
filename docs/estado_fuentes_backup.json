@@ -1,14 +1,14 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2027-01-01T15:07:38.010455+00:00",
+  "actualizado_utc": "2027-01-01T15:13:11.997203+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 211,
   "actualizacion_minutos": 5,
   "igp": 211,
-  "emsc": 2256,
-  "usgs": 565,
-  "duplicados_eliminados": 445,
-  "eventos_publicados": 2587,
+  "emsc": 2254,
+  "usgs": 563,
+  "duplicados_eliminados": 444,
+  "eventos_publicados": 2584,
   "evento_mas_reciente_utc": "2027-01-01T15:03:17+00:00",
   "salud_fuentes": {
     "igp": {
@@ -18,25 +18,25 @@
       "eventos_recibidos": 25,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2027-01-01T01:52:21+00:00",
-      "antiguedad_evento_mas_reciente_min": 795.3
+      "antiguedad_evento_mas_reciente_min": 800.8
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2256,
-      "eventos_recibidos": 2256,
+      "eventos_validos": 2254,
+      "eventos_recibidos": 2254,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2027-01-01T15:03:17+00:00",
-      "antiguedad_evento_mas_reciente_min": 4.4
+      "antiguedad_evento_mas_reciente_min": 9.9
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 565,
-      "eventos_recibidos": 565,
+      "eventos_validos": 563,
+      "eventos_recibidos": 563,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2027-01-01T14:44:47.613000+00:00",
-      "antiguedad_evento_mas_reciente_min": 22.8
+      "antiguedad_evento_mas_reciente_min": 28.4
     }
   },
   "ultimo_evento": {
@@ -56,9 +56,9 @@
       "id": "20270101_0000202",
       "fecha_hora_utc": "2027-01-01T15:03:17+00:00",
       "magnitud": 3.9,
-      "profundidad_km": 10.0,
-      "latitud": -22.75,
-      "longitud": -70.9,
+      "profundidad_km": 29.6,
+      "latitud": -22.76,
+      "longitud": -70.86,
       "pais": "",
       "ciudad_referencia": "OFFSHORE ANTOFAGASTA, CHILE",
       "fuente": "EMSC",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2027-01-01T15:07:38.010455+00:00"
+    "hora_consulta_utc": "2027-01-01T15:13:11.997203+00:00"
   },
   "status": "OK",
-  "updated_utc": "2027-01-01T15:07:38.010455+00:00",
-  "combined_after_dedup": 2587
+  "updated_utc": "2027-01-01T15:13:11.997203+00:00",
+  "combined_after_dedup": 2584
 }
