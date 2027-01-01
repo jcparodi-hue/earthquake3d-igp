@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2027-01-01T22:47:17.621927+00:00",
+  "actualizado_utc": "2027-01-01T22:52:01.349216+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 211,
   "actualizacion_minutos": 5,
   "igp": 211,
-  "emsc": 2246,
-  "usgs": 565,
-  "duplicados_eliminados": 443,
-  "eventos_publicados": 2579,
-  "evento_mas_reciente_utc": "2027-01-01T22:38:15.328262+00:00",
+  "emsc": 2248,
+  "usgs": 566,
+  "duplicados_eliminados": 444,
+  "eventos_publicados": 2581,
+  "evento_mas_reciente_utc": "2027-01-01T22:45:01.890000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,25 +18,25 @@
       "eventos_recibidos": 25,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2027-01-01T01:52:21+00:00",
-      "antiguedad_evento_mas_reciente_min": 1254.9
+      "antiguedad_evento_mas_reciente_min": 1259.7
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2246,
-      "eventos_recibidos": 2246,
+      "eventos_validos": 2248,
+      "eventos_recibidos": 2248,
       "invalidos_rechazados": 0,
-      "evento_mas_reciente_utc": "2027-01-01T22:38:15.328262+00:00",
-      "antiguedad_evento_mas_reciente_min": 9.0
+      "evento_mas_reciente_utc": "2027-01-01T22:45:01.890000+00:00",
+      "antiguedad_evento_mas_reciente_min": 7.0
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 565,
-      "eventos_recibidos": 565,
+      "eventos_validos": 566,
+      "eventos_recibidos": 566,
       "invalidos_rechazados": 0,
-      "evento_mas_reciente_utc": "2027-01-01T21:47:52.440000+00:00",
-      "antiguedad_evento_mas_reciente_min": 59.4
+      "evento_mas_reciente_utc": "2027-01-01T22:45:01.890000+00:00",
+      "antiguedad_evento_mas_reciente_min": 7.0
     }
   },
   "ultimo_evento": {
@@ -53,36 +53,36 @@
       "url": "https://ultimosismo.igp.gob.pe/evento/2026-901"
     },
     "emsc": {
-      "id": "20270101_0000301",
-      "fecha_hora_utc": "2027-01-01T22:38:15.328262+00:00",
-      "magnitud": 3.2,
-      "profundidad_km": 10.0,
-      "latitud": -44.0383,
-      "longitud": 168.8031,
+      "id": "20270101_0000303",
+      "fecha_hora_utc": "2027-01-01T22:45:01.890000+00:00",
+      "magnitud": 3.0,
+      "profundidad_km": 9.8,
+      "latitud": 33.8423,
+      "longitud": -118.4797,
       "pais": "",
-      "ciudad_referencia": "SOUTH ISLAND OF NEW ZEALAND",
+      "ciudad_referencia": "SANTA MONICA BAY, CALIFORNIA",
       "fuente": "EMSC",
-      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20270101_0000301"
+      "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20270101_0000303"
     },
     "usgs": {
-      "id": "us7000u9td",
-      "fecha_hora_utc": "2027-01-01T21:47:52.440000+00:00",
-      "magnitud": 4.9,
-      "profundidad_km": 10.0,
-      "latitud": 35.4575,
-      "longitud": 99.4624,
+      "id": "ci41382863",
+      "fecha_hora_utc": "2027-01-01T22:45:01.890000+00:00",
+      "magnitud": 2.96,
+      "profundidad_km": 9.84,
+      "latitud": 33.84233,
+      "longitud": -118.47967,
       "pais": "",
-      "ciudad_referencia": "202 km NW of Oula Xiuma, China",
+      "ciudad_referencia": "8 km WSW of Hermosa Beach, CA",
       "fuente": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9td"
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41382863"
     }
   },
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2027-01-01T22:47:17.621927+00:00"
+    "hora_consulta_utc": "2027-01-01T22:52:01.349216+00:00"
   },
   "status": "OK",
-  "updated_utc": "2027-01-01T22:47:17.621927+00:00",
-  "combined_after_dedup": 2579
+  "updated_utc": "2027-01-01T22:52:01.349216+00:00",
+  "combined_after_dedup": 2581
 }
