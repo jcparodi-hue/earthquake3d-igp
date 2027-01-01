@@ -170937,7 +170937,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-901",
     "fecha_primera_recepcion": "2027-01-01T02:02:42.310584+00:00",
-    "fecha_ultima_observacion": "2027-01-01T02:32:44.197592+00:00"
+    "fecha_ultima_observacion": "2027-01-01T02:38:06.449895+00:00"
   },
   "EMSC:20270101_0000023": {
     "id": "20270101_0000023",
@@ -170993,6 +170993,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20270101_0000031",
     "fecha_primera_recepcion": "2027-01-01T02:32:44.197592+00:00",
-    "fecha_ultima_observacion": "2027-01-01T02:32:44.197592+00:00"
+    "fecha_ultima_observacion": "2027-01-01T02:38:06.449895+00:00"
+  },
+  "USGS:us7000u9ps": {
+    "id": "us7000u9ps",
+    "fecha_hora_utc": "2027-01-01T02:20:14.656000+00:00",
+    "magnitud": 3.9,
+    "profundidad_km": 19.114,
+    "latitud": -29.6331,
+    "longitud": -72.1652,
+    "pais": "",
+    "ciudad_referencia": "87 km WNW of Coquimbo, Chile",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ps",
+    "fecha_primera_recepcion": "2027-01-01T02:38:06.449895+00:00",
+    "fecha_ultima_observacion": "2027-01-01T02:38:06.449895+00:00"
   }
 }
