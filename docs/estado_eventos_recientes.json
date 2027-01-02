@@ -170937,7 +170937,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-901",
     "fecha_primera_recepcion": "2027-01-01T02:02:42.310584+00:00",
-    "fecha_ultima_observacion": "2027-01-02T00:22:41.462328+00:00"
+    "fecha_ultima_observacion": "2027-01-02T00:28:22.685292+00:00"
   },
   "EMSC:20270101_0000023": {
     "id": "20270101_0000023",
@@ -172715,6 +172715,20 @@
     "fuente": "EMSC",
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20270101_0000323",
     "fecha_primera_recepcion": "2027-01-01T23:57:38.391585+00:00",
-    "fecha_ultima_observacion": "2027-01-02T00:22:41.462328+00:00"
+    "fecha_ultima_observacion": "2027-01-02T00:28:22.685292+00:00"
+  },
+  "USGS:us7000u9tz": {
+    "id": "us7000u9tz",
+    "fecha_hora_utc": "2027-01-01T23:45:11.201000+00:00",
+    "magnitud": 4.9,
+    "profundidad_km": 10.0,
+    "latitud": 28.9925,
+    "longitud": 105.0858,
+    "pais": "",
+    "ciudad_referencia": "19 km NNE of Nanxi, China",
+    "fuente": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tz",
+    "fecha_primera_recepcion": "2027-01-02T00:28:22.685292+00:00",
+    "fecha_ultima_observacion": "2027-01-02T00:28:22.685292+00:00"
   }
 }
