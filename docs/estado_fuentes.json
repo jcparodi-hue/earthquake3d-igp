@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2027-01-02T06:48:12.226306+00:00",
+  "actualizado_utc": "2027-01-02T06:51:56.514271+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 211,
   "actualizacion_minutos": 5,
   "igp": 211,
-  "emsc": 2269,
+  "emsc": 2268,
   "usgs": 561,
   "duplicados_eliminados": 442,
-  "eventos_publicados": 2599,
-  "evento_mas_reciente_utc": "2027-01-02T06:38:08.684000+00:00",
+  "eventos_publicados": 2598,
+  "evento_mas_reciente_utc": "2027-01-02T06:38:09.478000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,16 +18,16 @@
       "eventos_recibidos": 24,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2027-01-01T01:52:21+00:00",
-      "antiguedad_evento_mas_reciente_min": 1735.9
+      "antiguedad_evento_mas_reciente_min": 1739.6
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 2269,
-      "eventos_recibidos": 2269,
+      "eventos_validos": 2268,
+      "eventos_recibidos": 2268,
       "invalidos_rechazados": 0,
-      "evento_mas_reciente_utc": "2027-01-02T06:38:08.684000+00:00",
-      "antiguedad_evento_mas_reciente_min": 10.1
+      "evento_mas_reciente_utc": "2027-01-02T06:38:09.478000+00:00",
+      "antiguedad_evento_mas_reciente_min": 13.8
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -35,8 +35,8 @@
       "eventos_validos": 561,
       "eventos_recibidos": 561,
       "invalidos_rechazados": 0,
-      "evento_mas_reciente_utc": "2027-01-02T06:38:08.714000+00:00",
-      "antiguedad_evento_mas_reciente_min": 10.1
+      "evento_mas_reciente_utc": "2027-01-02T06:38:09.478000+00:00",
+      "antiguedad_evento_mas_reciente_min": 13.8
     }
   },
   "ultimo_evento": {
@@ -54,11 +54,11 @@
     },
     "emsc": {
       "id": "20270102_0000068",
-      "fecha_hora_utc": "2027-01-02T06:38:08.684000+00:00",
-      "magnitud": 3.9,
-      "profundidad_km": 4.7,
-      "latitud": 38.7404,
-      "longitud": -118.6188,
+      "fecha_hora_utc": "2027-01-02T06:38:09.478000+00:00",
+      "magnitud": 3.8,
+      "profundidad_km": 6.3,
+      "latitud": 38.7227,
+      "longitud": -118.629,
       "pais": "",
       "ciudad_referencia": "NEVADA",
       "fuente": "EMSC",
@@ -66,11 +66,11 @@
     },
     "usgs": {
       "id": "nn00928733",
-      "fecha_hora_utc": "2027-01-02T06:38:08.714000+00:00",
-      "magnitud": 3.98,
-      "profundidad_km": 2.478,
-      "latitud": 38.7156,
-      "longitud": -118.6278,
+      "fecha_hora_utc": "2027-01-02T06:38:09.478000+00:00",
+      "magnitud": 3.75,
+      "profundidad_km": 6.2933,
+      "latitud": 38.7227,
+      "longitud": -118.629,
       "pais": "",
       "ciudad_referencia": "13 km NE of Walker Lake, Nevada",
       "fuente": "USGS",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2027-01-02T06:48:12.226306+00:00"
+    "hora_consulta_utc": "2027-01-02T06:51:56.514271+00:00"
   },
   "status": "OK",
-  "updated_utc": "2027-01-02T06:48:12.226306+00:00",
-  "combined_after_dedup": 2599
+  "updated_utc": "2027-01-02T06:51:56.514271+00:00",
+  "combined_after_dedup": 2598
 }
