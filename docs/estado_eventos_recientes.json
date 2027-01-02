@@ -170937,7 +170937,7 @@
     "fuente": "IGP",
     "url": "https://ultimosismo.igp.gob.pe/evento/2026-901",
     "fecha_primera_recepcion": "2027-01-01T02:02:42.310584+00:00",
-    "fecha_ultima_observacion": "2027-01-02T04:02:01.959776+00:00"
+    "fecha_ultima_observacion": "2027-01-02T04:12:35.282652+00:00"
   },
   "EMSC:20270101_0000023": {
     "id": "20270101_0000023",
@@ -172855,7 +172855,7 @@
     "fuente": "USGS",
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027acasch",
     "fecha_primera_recepcion": "2027-01-02T02:28:11.448835+00:00",
-    "fecha_ultima_observacion": "2027-01-02T04:02:01.959776+00:00"
+    "fecha_ultima_observacion": "2027-01-02T04:12:35.282652+00:00"
   },
   "EMSC:20270102_0000022": {
     "id": "20270102_0000022",
@@ -172940,5 +172940,19 @@
     "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20270102_0000033",
     "fecha_primera_recepcion": "2027-01-02T03:53:14.827343+00:00",
     "fecha_ultima_observacion": "2027-01-02T04:02:01.959776+00:00"
+  },
+  "EMSC:20270102_0000037": {
+    "id": "20270102_0000037",
+    "fecha_hora_utc": "2027-01-02T03:58:21+00:00",
+    "magnitud": 2.7,
+    "profundidad_km": 45.3,
+    "latitud": -34.94,
+    "longitud": -72.0,
+    "pais": "",
+    "ciudad_referencia": "MAULE, CHILE",
+    "fuente": "EMSC",
+    "url": "https://www.emsc-csem.org/Earthquake_information/earthquake.php?id=20270102_0000037",
+    "fecha_primera_recepcion": "2027-01-02T04:12:35.282652+00:00",
+    "fecha_ultima_observacion": "2027-01-02T04:12:35.282652+00:00"
   }
 }
