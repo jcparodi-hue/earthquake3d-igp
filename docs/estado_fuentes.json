@@ -1,6 +1,6 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2027-01-02T07:02:00.815918+00:00",
+  "actualizado_utc": "2027-01-02T07:08:17.768071+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 211,
   "actualizacion_minutos": 5,
@@ -9,7 +9,7 @@
   "usgs": 562,
   "duplicados_eliminados": 442,
   "eventos_publicados": 2601,
-  "evento_mas_reciente_utc": "2027-01-02T06:57:26+00:00",
+  "evento_mas_reciente_utc": "2027-01-02T06:57:24+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 24,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2027-01-01T01:52:21+00:00",
-      "antiguedad_evento_mas_reciente_min": 1749.7
+      "antiguedad_evento_mas_reciente_min": 1755.9
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,8 +26,8 @@
       "eventos_validos": 2270,
       "eventos_recibidos": 2270,
       "invalidos_rechazados": 0,
-      "evento_mas_reciente_utc": "2027-01-02T06:57:26+00:00",
-      "antiguedad_evento_mas_reciente_min": 4.6
+      "evento_mas_reciente_utc": "2027-01-02T06:57:24+00:00",
+      "antiguedad_evento_mas_reciente_min": 10.9
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
@@ -36,7 +36,7 @@
       "eventos_recibidos": 562,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2027-01-02T06:54:56.625000+00:00",
-      "antiguedad_evento_mas_reciente_min": 7.1
+      "antiguedad_evento_mas_reciente_min": 13.4
     }
   },
   "ultimo_evento": {
@@ -54,11 +54,11 @@
     },
     "emsc": {
       "id": "20270102_0000070",
-      "fecha_hora_utc": "2027-01-02T06:57:26+00:00",
-      "magnitud": 3.5,
-      "profundidad_km": 222.5,
-      "latitud": -24.0,
-      "longitud": -67.23,
+      "fecha_hora_utc": "2027-01-02T06:57:24+00:00",
+      "magnitud": 3.7,
+      "profundidad_km": 219.4,
+      "latitud": -23.98,
+      "longitud": -67.04,
       "pais": "",
       "ciudad_referencia": "SALTA, ARGENTINA",
       "fuente": "EMSC",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2027-01-02T07:02:00.815918+00:00"
+    "hora_consulta_utc": "2027-01-02T07:08:17.768071+00:00"
   },
   "status": "OK",
-  "updated_utc": "2027-01-02T07:02:00.815918+00:00",
+  "updated_utc": "2027-01-02T07:08:17.768071+00:00",
   "combined_after_dedup": 2601
 }
