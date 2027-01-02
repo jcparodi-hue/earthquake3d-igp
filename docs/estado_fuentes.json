@@ -1,15 +1,15 @@
 {
   "estado": "OK",
-  "actualizado_utc": "2027-01-02T06:42:53.749941+00:00",
+  "actualizado_utc": "2027-01-02T06:48:12.226306+00:00",
   "periodo_mundial_dias": 10,
   "igp_historico": 211,
   "actualizacion_minutos": 5,
   "igp": 211,
   "emsc": 2269,
-  "usgs": 562,
+  "usgs": 561,
   "duplicados_eliminados": 442,
-  "eventos_publicados": 2600,
-  "evento_mas_reciente_utc": "2027-01-02T06:38:08.714000+00:00",
+  "eventos_publicados": 2599,
+  "evento_mas_reciente_utc": "2027-01-02T06:38:08.684000+00:00",
   "salud_fuentes": {
     "igp": {
       "estado_fuente": "DISPONIBLE",
@@ -18,7 +18,7 @@
       "eventos_recibidos": 24,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2027-01-01T01:52:21+00:00",
-      "antiguedad_evento_mas_reciente_min": 1730.5
+      "antiguedad_evento_mas_reciente_min": 1735.9
     },
     "emsc": {
       "estado_fuente": "DISPONIBLE",
@@ -26,17 +26,17 @@
       "eventos_validos": 2269,
       "eventos_recibidos": 2269,
       "invalidos_rechazados": 0,
-      "evento_mas_reciente_utc": "2027-01-02T06:38:08.714000+00:00",
-      "antiguedad_evento_mas_reciente_min": 4.8
+      "evento_mas_reciente_utc": "2027-01-02T06:38:08.684000+00:00",
+      "antiguedad_evento_mas_reciente_min": 10.1
     },
     "usgs": {
       "estado_fuente": "DISPONIBLE",
       "actividad": "EVENTO_RECIENTE",
-      "eventos_validos": 562,
-      "eventos_recibidos": 562,
+      "eventos_validos": 561,
+      "eventos_recibidos": 561,
       "invalidos_rechazados": 0,
       "evento_mas_reciente_utc": "2027-01-02T06:38:08.714000+00:00",
-      "antiguedad_evento_mas_reciente_min": 4.8
+      "antiguedad_evento_mas_reciente_min": 10.1
     }
   },
   "ultimo_evento": {
@@ -54,11 +54,11 @@
     },
     "emsc": {
       "id": "20270102_0000068",
-      "fecha_hora_utc": "2027-01-02T06:38:08.714000+00:00",
-      "magnitud": 4.0,
-      "profundidad_km": 2.5,
-      "latitud": 38.7156,
-      "longitud": -118.6278,
+      "fecha_hora_utc": "2027-01-02T06:38:08.684000+00:00",
+      "magnitud": 3.9,
+      "profundidad_km": 4.7,
+      "latitud": 38.7404,
+      "longitud": -118.6188,
       "pais": "",
       "ciudad_referencia": "NEVADA",
       "fuente": "EMSC",
@@ -80,9 +80,9 @@
   "auditoria": {
     "catalogo_emsc": "EMSC-RTS",
     "eventos_rechazados_registrados": 0,
-    "hora_consulta_utc": "2027-01-02T06:42:53.749941+00:00"
+    "hora_consulta_utc": "2027-01-02T06:48:12.226306+00:00"
   },
   "status": "OK",
-  "updated_utc": "2027-01-02T06:42:53.749941+00:00",
-  "combined_after_dedup": 2600
+  "updated_utc": "2027-01-02T06:48:12.226306+00:00",
+  "combined_after_dedup": 2599
 }
